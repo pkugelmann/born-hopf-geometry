@@ -122,7 +122,7 @@ def validate_anchors(anchor_map, records, files, build):
 
 
 def report_page(title, body, original, edition, template):
-    head, rest = template.split('<main id="main">', 1)
+    head, rest = re.split(r'<main id="main"(?: tabindex="-1")?>', template, maxsplit=1)
     foot = rest.split('</main>', 1)[1]
     head = head.replace('<head>', '<head><base href="../../">', 1)
     head = re.sub(r'<title>.*?</title>', f'<title>{H(title)} · Born–Hopf Geometry</title>', head)
@@ -132,7 +132,7 @@ def report_page(title, body, original, edition, template):
 <a class="btn btn-secondary" download href="{H(original)}">Original Markdown ↓</a>
 </div></section><div class="container page-section">
 <article class="prose report-prose">{body}</article></div>'''
-    return head + '<main id="main">' + main + '</main>' + foot
+    return head + '<main id="main" tabindex="-1">' + main + '</main>' + foot
 
 
 class ArchiveMarkdown(mistune.HTMLRenderer):

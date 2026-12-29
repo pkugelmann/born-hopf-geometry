@@ -1,0 +1,1434 @@
+{
+  "source": "Paper00-XPosts-v1_13-v4_119-Visuals.zip",
+  "sourceSha256": "adfa3d0d4eecb1b38320502c80ba52649db429ed472239673c117be25451631f",
+  "edition": "v4.119",
+  "series": "v1.13",
+  "topics": [
+    {
+      "slug": "cosmological-constant",
+      "title": "The cosmological constant",
+      "summary": "Start with the observed scale, the affine comparison and the current scalar law.",
+      "cards": [
+        {
+          "id": "01-cosmological-constant-01",
+          "title": "A tiny constant.",
+          "text": "A tiny constant shapes the Universe’s future.\n\nThe cosmological constant Λ acts like constant vacuum energy. In ΛCDM, its inferred value is ≈1.1 × 10⁻⁵² m⁻²—and it drives today’s accelerated cosmic expansion.",
+          "alt": "Thread 1, post 1 of 7. A tiny constant. A tiny constant shapes the Universe’s future. The cosmological constant Λ acts like constant vacuum energy. In ΛCDM, its inferred value is ≈1.1 × 10⁻⁵² m⁻²—and it drives today’s accelerated cosmic expansion.",
+          "src": "figures/xposts/01-cosmological-constant-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "0d8b6f8ddb408b20fc1f1bc709c96562889b4c41f4ec8aa29b51ec53d200e5bd"
+        },
+        {
+          "id": "01-cosmological-constant-02",
+          "title": "The current scalar law.",
+          "text": "Born–Hopf’s current G0-D scalar law uses a reciprocal curvature source. Its scalar reference stays regular at finite curvature. The Einstein limit with Λ = C₇/2 belongs to an earlier terminal comparison.",
+          "alt": "Thread 1, post 2 of 7. The current scalar law. Born–Hopf’s current G0-D scalar law uses a reciprocal curvature source. Its scalar reference stays regular at finite curvature. The Einstein limit with Λ = C₇/2 belongs to an earlier terminal comparison.",
+          "src": "figures/xposts/01-cosmological-constant-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "f26142e02b6c54660a6af766002003beb52d2569b8e66c587657e21e975fd182"
+        },
+        {
+          "id": "01-cosmological-constant-03",
+          "title": "The Legendre sign.",
+          "text": "For a metric action f(R), set F = df/dR and P = RF − f. Then f = FR − P.\n\nOn the terminal comparison with F = 1, the constant P = C₇ > 0 enters the action as −C₇ = −2Λ.",
+          "alt": "Thread 1, post 3 of 7. The Legendre sign. For a metric action f(R), set F = df/dR and P = RF − f. Then f = FR − P. On the terminal comparison with F = 1, the constant P = C₇ > 0 enters the action as −C₇ = −2Λ.",
+          "src": "figures/xposts/01-cosmological-constant-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "8a20cfd07ecaf00637287f6b7b257c850bd504bc703a4d736723b61cd347deb4"
+        },
+        {
+          "id": "01-cosmological-constant-04",
+          "title": "The terminal mode.",
+          "text": "In the terminal comparison, χ = f″(R) tends to zero from above and d²P/dF² = 1/χ on the regular side. At the endpoint the independent scalar response drops out. The current G0-D scalar reference has f″(R) > 0 at finite R.",
+          "alt": "Thread 1, post 4 of 7. The terminal mode. In the terminal comparison, χ = f″(R) tends to zero from above and d²P/dF² = 1/χ on the regular side. At the endpoint the independent scalar response drops out. The current G0-D scalar reference has f″(R) > 0 at finite R.",
+          "src": "figures/xposts/01-cosmological-constant-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "d3571e7ca8e5cf219080a0f4bc0ad53c740de7fb69942f6d0f45bf4c81d39329"
+        },
+        {
+          "id": "01-cosmological-constant-05",
+          "title": "The action constant.",
+          "text": "At the earlier boundary, f(C₇) = 0 and f′(C₇) = 1, so P(C₇) = C₇. The affine comparison gives f_term(R_g) = R_g − C₇ and Λ = C₇/2. Using this continuation in a physical history requires an actual handoff.",
+          "alt": "Thread 1, post 5 of 7. The action constant. At the earlier boundary, f(C₇) = 0 and f′(C₇) = 1, so P(C₇) = C₇. The affine comparison gives f_term(R_g) = R_g − C₇ and Λ = C₇/2. Using this continuation in a physical history requires an actual handoff.",
+          "src": "figures/xposts/01-cosmological-constant-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "b2d2c2dfabde751e7137f1598589079a40b6b4bb195d131b6f8d4424616d4d7a"
+        },
+        {
+          "id": "01-cosmological-constant-06",
+          "title": "What fixes vacuum curvature?",
+          "text": "The affine Einstein comparison gives vacuum curvature R_dS = 4Λ = 2C₇.\n\nThe active G0-D scalar reference has a regular positive stationary curvature R_v set by R_v f′(R_v) = 2f(R_v).",
+          "alt": "Thread 1, post 6 of 7. What fixes vacuum curvature? The affine Einstein comparison gives vacuum curvature R_dS = 4Λ = 2C₇. The active G0-D scalar reference has a regular positive stationary curvature R_v set by R_v f′(R_v) = 2f(R_v).",
+          "src": "figures/xposts/01-cosmological-constant-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5c41d0cb5aca795764a4b53e1ed353558b045669033c431f8f218bc86fd2017c"
+        },
+        {
+          "id": "01-cosmological-constant-07",
+          "title": "The comparison in SI units.",
+          "text": "With the earlier primitive-curvature metrology, the affine comparison gives C₇ ≈ 2.567 × 10⁻⁵² m⁻² and Λ ≈ 1.2835 × 10⁻⁵² m⁻². A current dark-energy prediction needs an actual common-action history and physical normalization.",
+          "alt": "Thread 1, post 7 of 7. The comparison in SI units. With the earlier primitive-curvature metrology, the affine comparison gives C₇ ≈ 2.567 × 10⁻⁵² m⁻² and Λ ≈ 1.2835 × 10⁻⁵² m⁻². A current dark-energy prediction needs an actual common-action history and physical normalization.",
+          "src": "figures/xposts/01-cosmological-constant-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "14d9d5d4d42dc694c4e35e6e86944ca1b3d90bf2b2a9a85af87b15171a5ae225"
+        }
+      ]
+    },
+    {
+      "slug": "mond-rar",
+      "title": "MOND and the radial acceleration relation",
+      "summary": "Develop the static deep-response law and its physical domain.",
+      "cards": [
+        {
+          "id": "02-mond-rar-01",
+          "title": "One relation. 153 galaxies.",
+          "text": "One relation, 153 galaxies.\n\nThe radial acceleration relation (RAR) links g_obs, measured from rotation curves, to g_b, the Newtonian acceleration predicted by stars and gas.\n\nThe 2016 SPARC analysis found a tight relation across 2,693 measurements.",
+          "alt": "Thread 2, post 1 of 9. One relation. 153 galaxies. One relation, 153 galaxies. The radial acceleration relation (RAR) links g_obs, measured from rotation curves, to g_b, the Newtonian acceleration predicted by stars and gas. The 2016 SPARC analysis found a tight relation across 2,693 measurements.",
+          "src": "figures/xposts/02-mond-rar-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "6245fc26a006c6ffd141636c29fe9ecd39db7dcc0f4cb3b869a00ecf908d6813"
+        },
+        {
+          "id": "02-mond-rar-02",
+          "title": "Two radial limits.",
+          "text": "MOND—Modified Newtonian Dynamics—has two familiar radial limits:\n\nHigh acceleration: g_obs ≈ g_b\nDeep MOND: g_obs² ≈ a₀g_b\n\nThe 2016 RAR fit gives a characteristic scale of about 1.2 × 10⁻¹⁰ m s⁻².",
+          "alt": "Thread 2, post 2 of 9. Two radial limits. MOND—Modified Newtonian Dynamics—has two familiar radial limits: High acceleration: g_obs ≈ g_b Deep MOND: g_obs² ≈ a₀g_b The 2016 RAR fit gives a characteristic scale of about 1.2 × 10⁻¹⁰ m s⁻².",
+          "src": "figures/xposts/02-mond-rar-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "24463a7c2ea38f66d5f50a77988823baa0559a52980b7699cb47c79a610ecf76"
+        },
+        {
+          "id": "02-mond-rar-03",
+          "title": "Two ratios balance.",
+          "text": "On the relaxed static cold-disk branch with floor C₇, the logarithmic imbalance between R_resp/C₇ and R_b/R_resp contracts to zero. This gives R_resp = √(C₇R_b). Here R_b is the curvature readout associated with baryonic acceleration.",
+          "alt": "Thread 2, post 3 of 9. Two ratios balance. On the relaxed static cold-disk branch with floor C₇, the logarithmic imbalance between R_resp/C₇ and R_b/R_resp contracts to zero. This gives R_resp = √(C₇R_b). Here R_b is the curvature readout associated with baryonic acceleration.",
+          "src": "figures/xposts/02-mond-rar-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "d711dacdd95ab6c45bb6342c79350b7fdfd143c7befb896200b50e5d5c479166"
+        },
+        {
+          "id": "02-mond-rar-04",
+          "title": "From curvature to acceleration.",
+          "text": "The static lapse readout is\n\na(R) = c²√R/(4π).\n\nWith g_b = a(R_b), g_obs = a(R_resp) and a₀ = a(C₇), the relaxed cold-disk branch gives g_obs² = a₀g_b. A galaxy calculation needs the physical source and detector to realize this response.",
+          "alt": "Thread 2, post 4 of 9. From curvature to acceleration. The static lapse readout is a(R) = c²√R/(4π). With g_b = a(R_b), g_obs = a(R_resp) and a₀ = a(C₇), the relaxed cold-disk branch gives g_obs² = a₀g_b. A galaxy calculation needs the physical source and detector to realize this response.",
+          "src": "figures/xposts/02-mond-rar-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "634b68aa9f0e7f1e0de91ca34629b49bd1e76e1ec5c5bbdc34d1be2262301adc"
+        },
+        {
+          "id": "02-mond-rar-05",
+          "title": "Why radius cancels.",
+          "text": "Far outside a localized baryonic mass, g_b ≈ GM_b/r² and g_obs = v²/r. The terminal deep law g_obs² = a₀g_b gives v⁴ ≈ GM_ba₀. Radius cancels on this branch, giving an asymptotically flat rotation curve.",
+          "alt": "Thread 2, post 5 of 9. Why radius cancels. Far outside a localized baryonic mass, g_b ≈ GM_b/r² and g_obs = v²/r. The terminal deep law g_obs² = a₀g_b gives v⁴ ≈ GM_ba₀. Radius cancels on this branch, giving an asymptotically flat rotation curve.",
+          "src": "figures/xposts/02-mond-rar-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "9de314354a9ccb6f535e0e3ce3935d4b52607f76b8aad6ac934784d3912b7bde"
+        },
+        {
+          "id": "02-mond-rar-06",
+          "title": "Why the factor 4π?",
+          "text": "The static zero mode has total acceleration trace c²√R. The invariant Hopf-base density dΩ/(4π) gives the local readout. On the affine Einstein comparison, C₇ = 2Λ gives a₀ = c²√(2Λ)/(4π).",
+          "alt": "Thread 2, post 6 of 9. Why the factor 4π? The static zero mode has total acceleration trace c²√R. The invariant Hopf-base density dΩ/(4π) gives the local readout. On the affine Einstein comparison, C₇ = 2Λ gives a₀ = c²√(2Λ)/(4π).",
+          "src": "figures/xposts/02-mond-rar-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "51de99a80eca5d07c4086305ea4309a202c210d61e40495d00fce59a4757054b"
+        },
+        {
+          "id": "02-mond-rar-07",
+          "title": "The environment sets the floor.",
+          "text": "On the admitted static branch, the selected curvature is R_sel = max(C₇, R_env). The relaxed deep response is g_obs² = [c²√R_sel/(4π)]g_b. The cold-disk coefficient a₀ applies when C₇ sets the floor.",
+          "alt": "Thread 2, post 7 of 9. The environment sets the floor. On the admitted static branch, the selected curvature is R_sel = max(C₇, R_env). The relaxed deep response is g_obs² = [c²√R_sel/(4π)]g_b. The cold-disk coefficient a₀ applies when C₇ sets the floor.",
+          "src": "figures/xposts/02-mond-rar-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "11d280c0b4421b3657e222fc4c4b69d0bb9d6513fd6aaf1e7a672fb42ba2c38f"
+        },
+        {
+          "id": "02-mond-rar-08",
+          "title": "A whole rotation curve.",
+          "text": "The full static boundary response depends on a stationary solution, its baryonic source and environment, and the detector’s coupling. The terminal square-root law gives the deep limit. A complete rotation curve requires evaluating that response.",
+          "alt": "Thread 2, post 8 of 9. A whole rotation curve. The full static boundary response depends on a stationary solution, its baryonic source and environment, and the detector’s coupling. The terminal square-root law gives the deep limit. A complete rotation curve requires evaluating that response.",
+          "src": "figures/xposts/02-mond-rar-08.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "a520a0c2e23a2d8697b28773dc4484bcab2064e9aed8bf8d77bbe265da12e6bc"
+        },
+        {
+          "id": "02-mond-rar-09",
+          "title": "Comparing the scales.",
+          "text": "The 2016 SPARC fit gave a characteristic scale ≈1.2 × 10⁻¹⁰ m s⁻². The static branch gives a₀ ≈ 1.146 × 10⁻¹⁰ m s⁻² with the earlier primitive-curvature metrology. Comparing the scales leaves the rotation-curve test open.",
+          "alt": "Thread 2, post 9 of 9. Comparing the scales. The 2016 SPARC fit gave a characteristic scale ≈1.2 × 10⁻¹⁰ m s⁻². The static branch gives a₀ ≈ 1.146 × 10⁻¹⁰ m s⁻² with the earlier primitive-curvature metrology. Comparing the scales leaves the rotation-curve test open.",
+          "src": "figures/xposts/02-mond-rar-09.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5a4676e5a43e66a97b30a60e767d189f148f7dc8266e6578d3f2f5699a20efa0"
+        }
+      ]
+    },
+    {
+      "slug": "principles",
+      "title": "Guiding principles",
+      "summary": "Introduce G0 and GP1–GP3.",
+      "cards": [
+        {
+          "id": "03-principles-01",
+          "title": "What guides the geometry?",
+          "text": "What guides Born–Hopf geometry?\n\nPaper 2A calls it Geometric Primacy and Minimal Constitution:\n\nG0: actualized/distinguishable\nGP1: finite/bounded\nGP2: exact/faithful\nGP3: irreducible/least\n\nThese are the framework’s guiding axioms.",
+          "alt": "Thread 3, post 1 of 12. What guides the geometry? What guides Born–Hopf geometry? Paper 2A calls it Geometric Primacy and Minimal Constitution: G0: actualized/distinguishable GP1: finite/bounded GP2: exact/faithful GP3: irreducible/least These are the framework’s guiding axioms.",
+          "src": "figures/xposts/03-principles-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "a4852509c38d39cb42e9218f99949344bf270bfe9a9c910b2c19756f25a9abbd"
+        },
+        {
+          "id": "03-principles-02",
+          "title": "G0 Actualized. Distinct.",
+          "text": "G0—actualized and distinguishable.\n\nA physical claim needs an actual geometric occurrence and an invariant comparison that distinguishes the alternatives being claimed.\n\nIts meaning survives changes of coordinates or mathematical presentation.",
+          "alt": "Thread 3, post 2 of 12. G0 Actualized. Distinct. G0—actualized and distinguishable. A physical claim needs an actual geometric occurrence and an invariant comparison that distinguishes the alternatives being claimed. Its meaning survives changes of coordinates or mathematical presentation.",
+          "src": "figures/xposts/03-principles-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "64d9fdd84f158270a93ad2bf3ddd71006ccee6b7cc052f8140cdc922dadc9552"
+        },
+        {
+          "id": "03-principles-03",
+          "title": "Geometry first.",
+          "text": "Geometry comes before the reported number.\n\nThe comparison, calibration standard and readout map are fixed before the result is known. A measured outcome instantiates an admissible possibility; it cannot retroactively choose the geometry explaining it.",
+          "alt": "Thread 3, post 3 of 12. Geometry first. Geometry comes before the reported number. The comparison, calibration standard and readout map are fixed before the result is known. A measured outcome instantiates an admissible possibility; it cannot retroactively choose the geometry explaining it.",
+          "src": "figures/xposts/03-principles-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "c2ec1162a0dfe5eceee0c39c348cd1b5dc168298aa75082fe7de8612c5d1afca"
+        },
+        {
+          "id": "03-principles-04",
+          "title": "GP1 Finite and bounded.",
+          "text": "GP1 gives each realized stage and region finite capacity for states, represented operations and retained compositions. Constituted families of comparisons, scalar readouts, real-valued operation parameters and timed rates have totally bounded images.",
+          "alt": "Thread 3, post 4 of 12. GP1 Finite and bounded. GP1 gives each realized stage and region finite capacity for states, represented operations and retained compositions. Constituted families of comparisons, scalar readouts, real-valued operation parameters and timed rates have totally bounded images.",
+          "src": "figures/xposts/03-principles-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "a840f1c7a54b83693c01751172683277a4b6ec10cba950656dc8ffb22e2a0f05"
+        },
+        {
+          "id": "03-principles-05",
+          "title": "Finite realization. Continuous geometry.",
+          "text": "Finite realization can have continuous geometry.\n\nContinuous phases and compact operation groups may act through finite physical carriers. GP1 constrains realized capacity; by itself it fixes neither a smallest length nor a numerical energy cutoff.",
+          "alt": "Thread 3, post 5 of 12. Finite realization. Continuous geometry. Finite realization can have continuous geometry. Continuous phases and compact operation groups may act through finite physical carriers. GP1 constrains realized capacity; by itself it fixes neither a smallest length nor a numerical energy cutoff.",
+          "src": "figures/xposts/03-principles-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "4af1f8692edae7b5422a916ef91c45d1a9bf9680167efccc54eb1c8a4b16796a"
+        },
+        {
+          "id": "03-principles-06",
+          "title": "GP2 Exact. Faithful.",
+          "text": "GP2—exact and faithful.\n\nNo insertion: every retained structure needs a geometric origin.\nNo omission: every generated structure must be retained.\n\nThe candidate must realize exactly what its licensed geometric constructions generate.",
+          "alt": "Thread 3, post 6 of 12. GP2 Exact. Faithful. GP2—exact and faithful. No insertion: every retained structure needs a geometric origin. No omission: every generated structure must be retained. The candidate must realize exactly what its licensed geometric constructions generate.",
+          "src": "figures/xposts/03-principles-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "7d4f4474010af8c3c7c0ae96e6d093ca7c0e117e1ceaf0cef3170df4974fba8f"
+        },
+        {
+          "id": "03-principles-07",
+          "title": "Preserve the roles.",
+          "text": "Faithfulness preserves physical roles.\n\nA generated operation remains an operation; a generated state remains a state. Similar mathematics does not make them interchangeable. Their relations and distinctions must survive every faithful realization.",
+          "alt": "Thread 3, post 7 of 12. Preserve the roles. Faithfulness preserves physical roles. A generated operation remains an operation; a generated state remains a state. Similar mathematics does not make them interchangeable. Their relations and distinctions must survive every faithful realization.",
+          "src": "figures/xposts/03-principles-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "8e68fe08f9360ecb161e653a6b357d9f1e580544cd116853c7e7988cca739a23"
+        },
+        {
+          "id": "03-principles-08",
+          "title": "Generation carries an obligation.",
+          "text": "Generation carries an obligation.\n\nWhen a licensed geometric construction has all its required inputs, its nonredundant output must be retained in the correct role.\n\nMathematical availability alone does not license a new physical construction.",
+          "alt": "Thread 3, post 8 of 12. Generation carries an obligation. Generation carries an obligation. When a licensed geometric construction has all its required inputs, its nonredundant output must be retained in the correct role. Mathematical availability alone does not license a new physical construction.",
+          "src": "figures/xposts/03-principles-08.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "fb55f6031b810a0c14349c6187ad92e4fedd1cc1a376c3d3d8189f1efd778b95"
+        },
+        {
+          "id": "03-principles-09",
+          "title": "GP3 Irreducible. Least.",
+          "text": "GP3—irreducible and least.\n\nIrreducible: no further faithful structural reduction.\nLeast: no more independent structure than any admissible realization of the same role.\n\nThe carrier and its full operation content are compared together.",
+          "alt": "Thread 3, post 9 of 12. GP3 Irreducible. Least. GP3—irreducible and least. Irreducible: no further faithful structural reduction. Least: no more independent structure than any admissible realization of the same role. The carrier and its full operation content are compared together.",
+          "src": "figures/xposts/03-principles-09.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "3a3f1d5fd6998d15be8344cd069df9c8cd6bba72b707ab971a11a9bfe0c88710"
+        },
+        {
+          "id": "03-principles-10",
+          "title": "When does GP3 select?",
+          "text": "GP3 selects a unique least class when one exists. A nonempty irreducible family without one stays unresolved, even with one member. Only prior and provably shared content is fixed. An empty irreducible family yields no GP3-closed successor.",
+          "alt": "Thread 3, post 10 of 12. When does GP3 select? GP3 selects a unique least class when one exists. A nonempty irreducible family without one stays unresolved, even with one member. Only prior and provably shared content is fixed. An empty irreducible family yields no GP3-closed successor.",
+          "src": "figures/xposts/03-principles-10.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "6aca4fd60d6b7b531d8507943fe05821530b7ab0f3f3f65610a570ada853588c"
+        },
+        {
+          "id": "03-principles-11",
+          "title": "Selection is cumulative.",
+          "text": "Selection is cumulative.\n\nOnce a realization is selected, its complete generated structure is fixed. Every later construction must preserve it.\n\nA later particle mass, cosmological result or measurement cannot be used to rewrite that earlier geometry.",
+          "alt": "Thread 3, post 11 of 12. Selection is cumulative. Selection is cumulative. Once a realization is selected, its complete generated structure is fixed. Every later construction must preserve it. A later particle mass, cosmological result or measurement cannot be used to rewrite that earlier geometry.",
+          "src": "figures/xposts/03-principles-11.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "98fe73bd803d3d1d1621dff626c5a87c3884767eeb001bab0841d6a409a89bfa"
+        },
+        {
+          "id": "03-principles-12",
+          "title": "From geometry to observable.",
+          "text": "The guiding question is: which observable follows from the geometry?\n\nG0 fixes physical meaning; GP1 bounds realization; GP2 preserves generated content; GP3 selects least structure.\n\nTheorems derive the consequences. Measurements test their physical readouts.",
+          "alt": "Thread 3, post 12 of 12. From geometry to observable. The guiding question is: which observable follows from the geometry? G0 fixes physical meaning; GP1 bounds realization; GP2 preserves generated content; GP3 selects least structure. Theorems derive the consequences. Measurements test their physical readouts.",
+          "src": "figures/xposts/03-principles-12.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "2283d48e6e65712cf2a424f6dc4c02dc9f0368f15fe31f879f74cbece535aecf"
+        }
+      ]
+    },
+    {
+      "slug": "reciprocal-geometry",
+      "title": "The reciprocal product and the FLAC flag",
+      "summary": "Follow the naming posts with the reciprocal labels and the compatible sharp-context flag.",
+      "cards": [
+        {
+          "id": "04-reciprocal-geometry-01",
+          "title": "Why Born? Reciprocal roles.",
+          "text": "“Born” refers to Max Born’s reciprocity idea. Position and momentum have paired S³ roles, and clock and energy have paired phase roles. M₈ organizes their reciprocal labels. The FLAC flag describes compatible sharp contexts.",
+          "alt": "Thread 4, post 1 of 17. Why Born? Reciprocal roles. “Born” refers to Max Born’s reciprocity idea. Position and momentum have paired S³ roles, and clock and energy have paired phase roles. M₈ organizes their reciprocal labels. The FLAC flag describes compatible sharp contexts.",
+          "src": "figures/xposts/04-reciprocal-geometry-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5849dda8917ab0ef658f19db11853661a0618808b727b932602bea561fa4d511"
+        },
+        {
+          "id": "04-reciprocal-geometry-02",
+          "title": "Why Hopf? Linked circles.",
+          "text": "Why “Hopf”?\n\n“Hopf” refers to Heinz Hopf’s fibration:\n\nS¹ ↪ S³ → S².\n\nEach point of S² labels a circular fibre in S³; distinct fibres link once. The framework uses this Hopf/contact geometry for its connection, curvature and phase holonomy.",
+          "alt": "Thread 4, post 2 of 17. Why Hopf? Linked circles. Why “Hopf”? “Hopf” refers to Heinz Hopf’s fibration: S¹ ↪ S³ → S². Each point of S² labels a circular fibre in S³; distinct fibres link once. The framework uses this Hopf/contact geometry for its connection, curvature and phase holonomy.",
+          "src": "figures/xposts/04-reciprocal-geometry-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "71cff0d0d646a33c01984003da66d04fdbb1e71b83bd4b197d969a63ad63f045"
+        },
+        {
+          "id": "04-reciprocal-geometry-03",
+          "title": "The reciprocal product and the flag.",
+          "text": "The reciprocal operation labels form the compact product\n\nM₈ = S³_x × S³_p × S¹_t × S¹_E.\n\nThe factors label position, momentum, clock phase and energy phase. Compatible sharp contexts form the symplectic flag Sp(2)/T².",
+          "alt": "Thread 4, post 3 of 17. The reciprocal product and the flag. The reciprocal operation labels form the compact product M₈ = S³_x × S³_p × S¹_t × S¹_E. The factors label position, momentum, clock phase and energy phase. Compatible sharp contexts form the symplectic flag Sp(2)/T².",
+          "src": "figures/xposts/04-reciprocal-geometry-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "304a61cee4341f9fefb4d1b124a38c0de905741f5ead25cee34758c645f0794b"
+        },
+        {
+          "id": "04-reciprocal-geometry-04",
+          "title": "The least role parents.",
+          "text": "Within Paper 2A’s primitive endpoint domain, the least role parents are:\n\nnoncommutative: SU(2) ≅ S³\nscalar: U(1) ≅ S¹\n\nEach vector–scalar pair has dimension 3 + 1 = 4.",
+          "alt": "Thread 4, post 4 of 17. The least role parents. Within Paper 2A’s primitive endpoint domain, the least role parents are: noncommutative: SU(2) ≅ S³ scalar: U(1) ≅ S¹ Each vector–scalar pair has dimension 3 + 1 = 4.",
+          "src": "figures/xposts/04-reciprocal-geometry-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "a68d4f28eefaa8129a0947a4cf3158912980c8b186ef52d14cec026f2bfea968"
+        },
+        {
+          "id": "04-reciprocal-geometry-05",
+          "title": "The position role.",
+          "text": "The position role is generated by evaluating the momentum sphere’s intrinsic first coordinate functions.\n\nTheir evaluations separate points and carry the dual operation law, producing an autonomous reciprocal sphere S³_x.",
+          "alt": "Thread 4, post 5 of 17. The position role. The position role is generated by evaluating the momentum sphere’s intrinsic first coordinate functions. Their evaluations separate points and carry the dual operation law, producing an autonomous reciprocal sphere S³_x.",
+          "src": "figures/xposts/04-reciprocal-geometry-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "bac402e6c1cd2b26b37e3b201e78413d0025e2d280495c3907c3efef38815da4"
+        },
+        {
+          "id": "04-reciprocal-geometry-06",
+          "title": "Joint reciprocal labels.",
+          "text": "Position and momentum have a generated pairing. When joint admissibility is coordinatewise and licensed constructions impose no joint constraint, GP2 retains the full product of their labels, S³_x × S³_p.",
+          "alt": "Thread 4, post 6 of 17. Joint reciprocal labels. Position and momentum have a generated pairing. When joint admissibility is coordinatewise and licensed constructions impose no joint constraint, GP2 retains the full product of their labels, S³_x × S³_p.",
+          "src": "figures/xposts/04-reciprocal-geometry-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "27568c4f388e1b576ff35e653cd9f541c42b405277c41335b242538732051dd3"
+        },
+        {
+          "id": "04-reciprocal-geometry-07",
+          "title": "The scalar pair.",
+          "text": "The scalar pair has its own origin.\n\nThe clock circle’s loop lattice generates a dual energy-phase circle. GP2 retains both as S¹_t × S¹_E.\n\nA Hopf fibre inside either sphere does not replace these independent scalar roles.",
+          "alt": "Thread 4, post 7 of 17. The scalar pair. The scalar pair has its own origin. The clock circle’s loop lattice generates a dual energy-phase circle. GP2 retains both as S¹_t × S¹_E. A Hopf fibre inside either sphere does not replace these independent scalar roles.",
+          "src": "figures/xposts/04-reciprocal-geometry-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "04c42e187270f6f238d76089123b3d2dac5865fb1cfc6ad243f0ca0374de6fab"
+        },
+        {
+          "id": "04-reciprocal-geometry-08",
+          "title": "Compact phases. Unbounded evolution.",
+          "text": "Compact phases can encode unbounded evolution.\n\nS¹_t and S¹_E are the scalar phase roles. Elapsed time and unbounded generator values use their real universal covers.\n\nThe circle topology alone does not select a history or Hamiltonian.",
+          "alt": "Thread 4, post 8 of 17. Compact phases. Unbounded evolution. Compact phases can encode unbounded evolution. S¹_t and S¹_E are the scalar phase roles. Elapsed time and unbounded generator values use their real universal covers. The circle topology alone does not select a history or Hamiltonian.",
+          "src": "figures/xposts/04-reciprocal-geometry-08.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "f49b656868a7dd2ad9802397dd845d87aaaf34d30ee7f663238ea347dcfb9fda"
+        },
+        {
+          "id": "04-reciprocal-geometry-09",
+          "title": "The S³₁ momentum package.",
+          "text": "On the round three-sphere S³_p, the notation S³₁ denotes the enriched physical momentum package at representation level one. Its finite carrier has complex dimension 15.",
+          "alt": "Thread 4, post 9 of 17. The S³₁ momentum package. On the round three-sphere S³_p, the notation S³₁ denotes the enriched physical momentum package at representation level one. Its finite carrier has complex dimension 15.",
+          "src": "figures/xposts/04-reciprocal-geometry-09.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "f9269a8c12de748e63be30bdf1b8ccf1df7f7c69eeb0bbcdbf7318bfe64c1992"
+        },
+        {
+          "id": "04-reciprocal-geometry-10",
+          "title": "Born reciprocity.",
+          "text": "Born reciprocity is an exchange:\n\nB(a,b) = (b,a), B² = 1,\nwith a = (g_x,z_t), b = (g_p,z_E).\n\nAt the identity, the tangent space splits into four even directions (A,A) and four odd directions (A,−A).",
+          "alt": "Thread 4, post 10 of 17. Born reciprocity. Born reciprocity is an exchange: B(a,b) = (b,a), B² = 1, with a = (g_x,z_t), b = (g_p,z_E). At the identity, the tangent space splits into four even directions (A,A) and four odd directions (A,−A).",
+          "src": "figures/xposts/04-reciprocal-geometry-10.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "c9543c3eeb44f5c1bcdb98e248dfae2505d1db1831c2bf86aa4d6b4cab4d1dd8"
+        },
+        {
+          "id": "04-reciprocal-geometry-11",
+          "title": "Four relative dimensions.",
+          "text": "Relative geometry has four dimensions.\n\nr(a,b) = ab⁻¹ is unchanged by (a,b) → (ah,bh).\n\nIts fibres are diagonal K = SU(2) × U(1) orbits; the quotient has smooth support K. Born exchange sends r to r⁻¹.",
+          "alt": "Thread 4, post 11 of 17. Four relative dimensions. Relative geometry has four dimensions. r(a,b) = ab⁻¹ is unchanged by (a,b) → (ah,bh). Its fibres are diagonal K = SU(2) × U(1) orbits; the quotient has smooth support K. Born exchange sends r to r⁻¹.",
+          "src": "figures/xposts/04-reciprocal-geometry-11.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "78cbaf7d0885b8977fa70a7a72614aefe1935673d41c360d532261907a52e2a9"
+        },
+        {
+          "id": "04-reciprocal-geometry-12",
+          "title": "The intrinsic parts.",
+          "text": "Two parts are intrinsic:\n\n[M₈,M₈] = SU(2)_x × SU(2)_p: a six-dimensional commutator core.\n\nZ(M₈)⁰ = U(1)_t × U(1)_E: a two-dimensional scalar torus.\n\nEvery continuous scalar character factors through that torus.",
+          "alt": "Thread 4, post 12 of 17. The intrinsic parts. Two parts are intrinsic: [M₈,M₈] = SU(2)_x × SU(2)_p: a six-dimensional commutator core. Z(M₈)⁰ = U(1)_t × U(1)_E: a two-dimensional scalar torus. Every continuous scalar character factors through that torus.",
+          "src": "figures/xposts/04-reciprocal-geometry-12.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "137ce206bcb0a38ea66770fb49d0874f0f3eaf28453afb3978d333669d5e32ed"
+        },
+        {
+          "id": "04-reciprocal-geometry-13",
+          "title": "The scalar-diagonal quotient.",
+          "text": "Removing the common scalar phase from the reciprocal operation product gives\n\nX₇ = M₈/U(1)_diag\n≅ S³_x × S³_p × S¹_rel,\nz_rel = z_t/z_E.\n\nThe quotient is a seven-dimensional readout of the reciprocal labels.",
+          "alt": "Thread 4, post 13 of 17. The scalar-diagonal quotient. Removing the common scalar phase from the reciprocal operation product gives X₇ = M₈/U(1)_diag ≅ S³_x × S³_p × S¹_rel, z_rel = z_t/z_E. The quotient is a seven-dimensional readout of the reciprocal labels.",
+          "src": "figures/xposts/04-reciprocal-geometry-13.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "2aacfa799f52d444f032308dcfa067d1fbde643d0db25c8f7a8030c6f13a7d96"
+        },
+        {
+          "id": "04-reciprocal-geometry-14",
+          "title": "Reciprocal group geometry.",
+          "text": "The reciprocal group defines the diagonal connection A and relative form E.\n\nθ_x = a⁻¹da, θ_p = b⁻¹db\nA = (θ_x + θ_p)/2\nE = (θ_x − θ_p)/2\n\nThe Maurer–Cartan equations give F_A = −E ∧ E.",
+          "alt": "Thread 4, post 14 of 17. Reciprocal group geometry. The reciprocal group defines the diagonal connection A and relative form E. θ_x = a⁻¹da, θ_p = b⁻¹db A = (θ_x + θ_p)/2 E = (θ_x − θ_p)/2 The Maurer–Cartan equations give F_A = −E ∧ E.",
+          "src": "figures/xposts/04-reciprocal-geometry-14.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5a5632fe665e7ea0899449ed2fa0c6f9441900b5a3cc7ea1ec7973ff64440085"
+        },
+        {
+          "id": "04-reciprocal-geometry-15",
+          "title": "Symplectic geometry of the product and flag.",
+          "text": "On the reciprocal operation product M₈, degree-two cohomology classes come from the scalar torus. Their fourth powers vanish, giving a global symplectic obstruction.\n\nThe compatible sharp-context flag Sp(2)/T² carries a global symplectic form.",
+          "alt": "Thread 4, post 15 of 17. Symplectic geometry of the product and flag. On the reciprocal operation product M₈, degree-two cohomology classes come from the scalar torus. Their fourth powers vanish, giving a global symplectic obstruction. The compatible sharp-context flag Sp(2)/T² carries a global symplectic form.",
+          "src": "figures/xposts/04-reciprocal-geometry-15.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "0c2b12de705a6f6b23bff3e21e764de6f595c3fbec30825b7e51490d8aa4d143"
+        },
+        {
+          "id": "04-reciprocal-geometry-16",
+          "title": "Three Clifford generators.",
+          "text": "On the nondegenerate protected branch, the three native relative vector directions have an exact Clifford realization, Cl(0,3). Its eight real dimensions split into the scalar unit and seven non-scalar channels. This gives the 3 → 8 → 7 count.",
+          "alt": "Thread 4, post 16 of 17. Three Clifford generators. On the nondegenerate protected branch, the three native relative vector directions have an exact Clifford realization, Cl(0,3). Its eight real dimensions split into the scalar unit and seven non-scalar channels. This gives the 3 → 8 → 7 count.",
+          "src": "figures/xposts/04-reciprocal-geometry-16.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "477eae5d8c3b24ee9278232f70006f92d1e172e7f5dd4683e9de1012e137a51b"
+        },
+        {
+          "id": "04-reciprocal-geometry-17",
+          "title": "The product and the hierarchy.",
+          "text": "The reciprocal operation product M₈ has 3+3+1+1 dimensions.\n\n4 even + 4 odd tangent directions at the identity\n6 commutator + 2 scalar directions\n8 → 7 → 4 in relative quotients\n\nThe protected Clifford count is 3 → 8 → 7.",
+          "alt": "Thread 4, post 17 of 17. The product and the hierarchy. The reciprocal operation product M₈ has 3+3+1+1 dimensions. 4 even + 4 odd tangent directions at the identity 6 commutator + 2 scalar directions 8 → 7 → 4 in relative quotients The protected Clifford count is 3 → 8 → 7.",
+          "src": "figures/xposts/04-reciprocal-geometry-17.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "d63e4815ae9357c4a2e671e1d15da19d239faf27d05e195f2d7625c555c7f717"
+        }
+      ]
+    },
+    {
+      "slug": "local-phase-space",
+      "title": "Local phase space",
+      "summary": "Explain the cotangent target, its physical coframe match and the finite quantum domain.",
+      "cards": [
+        {
+          "id": "05-local-phase-space-01",
+          "title": "Where does local phase space live?",
+          "text": "The reciprocal product M₈ organizes compact operation labels. For local Hamiltonian mechanics, Paper III-F constructs the cotangent target T*U over a reciprocal-position chart U, with its own canonical symplectic form.",
+          "alt": "Thread 5, post 1 of 5. Where does local phase space live? The reciprocal product M₈ organizes compact operation labels. For local Hamiltonian mechanics, Paper III-F constructs the cotangent target T*U over a reciprocal-position chart U, with its own canonical symplectic form.",
+          "src": "figures/xposts/05-local-phase-space-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "66aab2fa6adc028ad41528417fc6af5806da0fa9a259e44ecee0a2ac538c488a"
+        },
+        {
+          "id": "05-local-phase-space-02",
+          "title": "From covectors to phase space.",
+          "text": "A local momentum generator is a covector that pairs with tangent operations. The doubled operation bundle is TU⊕T*U.\n\nT*U gives the physical phase space on a chart when the generator evaluation is matched to the physical coframe.",
+          "alt": "Thread 5, post 2 of 5. From covectors to phase space. A local momentum generator is a covector that pairs with tangent operations. The doubled operation bundle is TU⊕T*U. T*U gives the physical phase space on a chart when the generator evaluation is matched to the physical coframe.",
+          "src": "figures/xposts/05-local-phase-space-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "b669f4567a3b122cc299c2e2619ed45da0ee761d7324463c1ecab64a48ac19a2"
+        },
+        {
+          "id": "05-local-phase-space-03",
+          "title": "The canonical two-form.",
+          "text": "The cotangent bundle has its canonical one-form and symplectic form:\n\nθ=p_i dqⁱ\nΩ=dθ=Σ_i dp_i∧dqⁱ.\n\nThese are generated local phase-space structures. Their existence is compatible with M₈’s global topological constraint.",
+          "alt": "Thread 5, post 3 of 5. The canonical two-form. The cotangent bundle has its canonical one-form and symplectic form: θ=p_i dqⁱ Ω=dθ=Σ_i dp_i∧dqⁱ. These are generated local phase-space structures. Their existence is compatible with M₈’s global topological constraint.",
+          "src": "figures/xposts/05-local-phase-space-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "7f2ca6421c1b0102d113b957152b6194b30b360bd7a26154e8d518981741b902"
+        },
+        {
+          "id": "05-local-phase-space-04",
+          "title": "How the charts glue.",
+          "text": "Reciprocal-position chart changes act on covectors by the cotangent lift. On overlaps the lift preserves the canonical one-form and its exterior derivative. These transition maps glue the local symplectic description.",
+          "alt": "Thread 5, post 4 of 5. How the charts glue. Reciprocal-position chart changes act on covectors by the cotangent lift. On overlaps the lift preserves the canonical one-form and its exterior derivative. These transition maps glue the local symplectic description.",
+          "src": "figures/xposts/05-local-phase-space-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "4b91f60ca613298291c543176bf754e04608788c8a9e0837d77e85ff821aca63"
+        },
+        {
+          "id": "05-local-phase-space-05",
+          "title": "Finite quantum boundaries.",
+          "text": "Finite matrices cannot obey [X,P]=iℏI globally: a commutator has zero trace.\n\nPaper 4 retains finite bosonic boundary corrections. Exact finite quantum mechanics and canonical continuum relations keep their respective domains.",
+          "alt": "Thread 5, post 5 of 5. Finite quantum boundaries. Finite matrices cannot obey [X,P]=iℏI globally: a commutator has zero trace. Paper 4 retains finite bosonic boundary corrections. Exact finite quantum mechanics and canonical continuum relations keep their respective domains.",
+          "src": "figures/xposts/05-local-phase-space-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "f476a1a0b3de494251dcb5be5b424d9286c391542fdea4a23f6adb54e3ee8cbf"
+        }
+      ]
+    },
+    {
+      "slug": "hierarchy",
+      "title": "Seven-step hierarchy",
+      "summary": "Show the structural ratio and the seven calibrated shell coordinates.",
+      "cards": [
+        {
+          "id": "06-hierarchy-01",
+          "title": "The 10¹²⁰ comparison.",
+          "text": "The “10¹²⁰ problem” compares a Planck-scale vacuum estimate with the observed dark-energy scale. Born–Hopf’s hierarchy gives a structural action-density ratio of similar order. Vacuum renormalization requires its own calculation.",
+          "alt": "Thread 6, post 1 of 15. The 10¹²⁰ comparison. The “10¹²⁰ problem” compares a Planck-scale vacuum estimate with the observed dark-energy scale. Born–Hopf’s hierarchy gives a structural action-density ratio of similar order. Vacuum renormalization requires its own calculation.",
+          "src": "figures/xposts/06-hierarchy-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5e1da9c4c4a11c193c668191601674658c933e52c4d78654bbc2793316650a14"
+        },
+        {
+          "id": "06-hierarchy-02",
+          "title": "Three generators. Seven steps.",
+          "text": "On the protected FLAC branch, three native relative directions generate Cl(0,3), of real dimension 2³ = 8. Splitting off the scalar line leaves seven directions. The structural labels are K = 8j, from 8 to 56.",
+          "alt": "Thread 6, post 2 of 15. Three generators. Seven steps. On the protected FLAC branch, three native relative directions generate Cl(0,3), of real dimension 2³ = 8. Splitting off the scalar line leaves seven directions. The structural labels are K = 8j, from 8 to 56.",
+          "src": "figures/xposts/06-hierarchy-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "2a6fc64adcb8dbaaa912ab39ac677b641e6c72670b79eeda25352c54d7e9885e"
+        },
+        {
+          "id": "06-hierarchy-03",
+          "title": "One geometric factor.",
+          "text": "The same-owner Hurwitz/Hopf branch (REG₀) fixes the factor\n\nα_hier = exp[4π² + 1/(6√2)] ≈ 1.572 × 10¹⁷.\n\nThe first term is the Hopf contact integral. The correction comes from the normalized octahedral shell comparison.",
+          "alt": "Thread 6, post 3 of 15. One geometric factor. The same-owner Hurwitz/Hopf branch (REG₀) fixes the factor α_hier = exp[4π² + 1/(6√2)] ≈ 1.572 × 10¹⁷. The first term is the Hopf contact integral. The correction comes from the normalized octahedral shell comparison.",
+          "src": "figures/xposts/06-hierarchy-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "3ad3c9df749251be534ffb8fb790e63798937481c5918da0249636b9edaeff8a"
+        },
+        {
+          "id": "06-hierarchy-04",
+          "title": "The hierarchy law.",
+          "text": "Root curvature U fixes the structural levels\n\nC_j = Uα_hier^(−j)\nI_j = UC_j.\n\nOn the admitted energy branch, E(8j) = ℏc_op√U α_hier^(−j/4). Each step lowers the energy coordinate by a factor of about 19,912.",
+          "alt": "Thread 6, post 4 of 15. The hierarchy law. Root curvature U fixes the structural levels C_j = Uα_hier^(−j) I_j = UC_j. On the admitted energy branch, E(8j) = ℏc_op√U α_hier^(−j/4). Each step lowers the energy coordinate by a factor of about 19,912.",
+          "src": "figures/xposts/06-hierarchy-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "eaeaa98cf421e8c4752446c549084fffa997ce2531802f82702a8501ff2c07fb"
+        },
+        {
+          "id": "06-hierarchy-05",
+          "title": "A 120-order structural ratio.",
+          "text": "The root and terminal action-density coordinates obey\n\nI₀/I₇ = U/C₇ = α_hier⁷ ≈ 2.372 × 10¹²⁰.\n\nHere C₇ is the endpoint at structural level K = 56.",
+          "alt": "Thread 6, post 5 of 15. A 120-order structural ratio. The root and terminal action-density coordinates obey I₀/I₇ = U/C₇ = α_hier⁷ ≈ 2.372 × 10¹²⁰. Here C₇ is the endpoint at structural level K = 56.",
+          "src": "figures/xposts/06-hierarchy-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "315c1d254d40003cf419c1a152da72985a9ca403227c4bd8c57713889a36e927"
+        },
+        {
+          "id": "06-hierarchy-06",
+          "title": "A 30-order energy gap.",
+          "text": "The energy gap is the fourth root of the density gap:\n\nE₀/E₅₆ = α_hier^(7/4) ≈ 1.241 × 10³⁰.\n\nIts fourth power gives I₀/I₇≈2.372×10¹²⁰. From the first landmark E₈ to E₅₆, the span is ≈25.795 orders in energy.",
+          "alt": "Thread 6, post 6 of 15. A 30-order energy gap. The energy gap is the fourth root of the density gap: E₀/E₅₆ = α_hier^(7/4) ≈ 1.241 × 10³⁰. Its fourth power gives I₀/I₇≈2.372×10¹²⁰. From the first landmark E₈ to E₅₆, the span is ≈25.795 orders in energy.",
+          "src": "figures/xposts/06-hierarchy-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "bc84b2b73b5e3df1a4e4534687399ded2b3ac364882b6c48ce6680f7113983d3"
+        },
+        {
+          "id": "06-hierarchy-07",
+          "title": "The ratio in the scalar reference.",
+          "text": "The G0-D scalar reference carries the same hierarchy in the dimensionless ratio\n\n−f(0)/f′(0)² = α_hier⁻⁷.\n\nA physical dark-energy readout requires the complete action and a realized cosmological solution.",
+          "alt": "Thread 6, post 7 of 15. The ratio in the scalar reference. The G0-D scalar reference carries the same hierarchy in the dimensionless ratio −f(0)/f′(0)² = α_hier⁻⁷. A physical dark-energy readout requires the complete action and a realized cosmological solution.",
+          "src": "figures/xposts/06-hierarchy-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "059dee5bfa62560879fa4ef98fe30d80b649826ec1ccf19b5de4fb11545e7512"
+        },
+        {
+          "id": "06-hierarchy-08",
+          "title": "K = 8 First crossover.",
+          "text": "K = 8 is the first protected crossover. Its inflationary interpretation requires a history that realizes the corresponding curvature event. On the calibrated ladder, its energy coordinate is E₈ ≈ 2.446 × 10¹⁴ GeV.",
+          "alt": "Thread 6, post 8 of 15. K = 8 First crossover. K = 8 is the first protected crossover. Its inflationary interpretation requires a history that realizes the corresponding curvature event. On the calibrated ladder, its energy coordinate is E₈ ≈ 2.446 × 10¹⁴ GeV.",
+          "src": "figures/xposts/06-hierarchy-08.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "6184021e651116de550b41223f44782e0ba8410d452865db397b69510aeea70e"
+        },
+        {
+          "id": "06-hierarchy-09",
+          "title": "K = 16 Particle interface.",
+          "text": "K = 16 marks a structural particle-production interface. A physical reheating event requires an actual crossing, energy transfer and mode occupations from the same action. Its ladder coordinate is E₁₆ ≈ 1.228 × 10¹⁰ GeV.",
+          "alt": "Thread 6, post 9 of 15. K = 16 Particle interface. K = 16 marks a structural particle-production interface. A physical reheating event requires an actual crossing, energy transfer and mode occupations from the same action. Its ladder coordinate is E₁₆ ≈ 1.228 × 10¹⁰ GeV.",
+          "src": "figures/xposts/06-hierarchy-09.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "46d22855b76aa77b0e7baaa7a1e683ce04908c8b63c326b20cec2d48fc2f188e"
+        },
+        {
+          "id": "06-hierarchy-10",
+          "title": "K = 24 B−L bridge.",
+          "text": "At K = 24 the 24-cell supplies a structural bridge to B−L, or baryon minus lepton number. A matter asymmetry needs an actual charge-changing source, CP dynamics and washout. The hierarchy coordinate is E₂₄ ≈ 6.170 × 10⁵ GeV.",
+          "alt": "Thread 6, post 10 of 15. K = 24 B−L bridge. At K = 24 the 24-cell supplies a structural bridge to B−L, or baryon minus lepton number. A matter asymmetry needs an actual charge-changing source, CP dynamics and washout. The hierarchy coordinate is E₂₄ ≈ 6.170 × 10⁵ GeV.",
+          "src": "figures/xposts/06-hierarchy-10.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "34b40bf81fa28dc36cae54498fe15e9cbaf85ce2c673f476e41674e8df7fb0bd"
+        },
+        {
+          "id": "06-hierarchy-11",
+          "title": "K = 32 Heavy anchor.",
+          "text": "K = 32 anchors the heavy Hurwitz response. The selected W, Z, Higgs and heavy-quark shell coordinates use E₃₂ ≈ 30.985 GeV. The same scale is the ladder midpoint between E₈ and E₅₆: E₃₂² = E₈E₅₆.",
+          "alt": "Thread 6, post 11 of 15. K = 32 Heavy anchor. K = 32 anchors the heavy Hurwitz response. The selected W, Z, Higgs and heavy-quark shell coordinates use E₃₂ ≈ 30.985 GeV. The same scale is the ladder midpoint between E₈ and E₅₆: E₃₂² = E₈E₅₆.",
+          "src": "figures/xposts/06-hierarchy-11.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "f9cc46166d86d4b58a339ff09df5bf4c19823f1d09fdcb9715ea8d68b7377122"
+        },
+        {
+          "id": "06-hierarchy-12",
+          "title": "K = 40 Light charged anchor.",
+          "text": "K = 40 is the light charged anchor. Its internal sixfold interface gives diagnostic shell constructions for the electron and light quarks, with distinct operators. The calibrated ladder coordinate is E₄₀ ≈ 1.5561 MeV.",
+          "alt": "Thread 6, post 12 of 15. K = 40 Light charged anchor. K = 40 is the light charged anchor. Its internal sixfold interface gives diagnostic shell constructions for the electron and light quarks, with distinct operators. The calibrated ladder coordinate is E₄₀ ≈ 1.5561 MeV.",
+          "src": "figures/xposts/06-hierarchy-12.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "63ac444bde7bae3a428681c8f22b98230e7d3c1800ce2215ac2dc2da0fbd1b69"
+        },
+        {
+          "id": "06-hierarchy-13",
+          "title": "K = 48 A response scale.",
+          "text": "K = 48 reflects K = 16 under K ↔ 64 − K. The selected finite particle projector is zero here. E₄₈ ≈ 78.149 eV labels a response scale. Connecting its homogeneous response to cosmic matter requires an actual source history.",
+          "alt": "Thread 6, post 13 of 15. K = 48 A response scale. K = 48 reflects K = 16 under K ↔ 64 − K. The selected finite particle projector is zero here. E₄₈ ≈ 78.149 eV labels a response scale. Connecting its homogeneous response to cosmic matter requires an actual source history.",
+          "src": "figures/xposts/06-hierarchy-13.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "34d4cbeccd33d7077c44da4e8b0fd94a9120f1cf9cb0a8bb6d5f7e9df8902606"
+        },
+        {
+          "id": "06-hierarchy-14",
+          "title": "K = 56 Neutral completion.",
+          "text": "K = 56 is maximum protected resolution. E₅₆ ≈ 3.9248 meV is the neutral hierarchy scale. Individual neutrino readouts require their own operator and source coefficients. A late-time curvature follows from its gravitational history.",
+          "alt": "Thread 6, post 14 of 15. K = 56 Neutral completion. K = 56 is maximum protected resolution. E₅₆ ≈ 3.9248 meV is the neutral hierarchy scale. Individual neutrino readouts require their own operator and source coefficients. A late-time curvature follows from its gravitational history.",
+          "src": "figures/xposts/06-hierarchy-14.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "4f8aa674d2527cd5e13573593af35a2df435c978c2992bace2d8e929d1788f88"
+        },
+        {
+          "id": "06-hierarchy-15",
+          "title": "Seven landmarks. One energy law.",
+          "text": "The REG₀ shell calibration uses\n\nE_K = E₀α_hier^(−K/32).\n\nE₈ ≈ 2.446 × 10¹⁴ GeV\nE₁₆ ≈ 1.228 × 10¹⁰ GeV\nE₂₄ ≈ 6.170 × 10⁵ GeV\nE₃₂ ≈ 30.985 GeV\nE₄₀ ≈ 1.5561 MeV\nE₄₈ ≈ 78.149 eV\nE₅₆ ≈ 3.9248 meV",
+          "alt": "Thread 6, post 15 of 15. Seven landmarks. One energy law. The REG₀ shell calibration uses E_K = E₀α_hier^(−K/32). E₈ ≈ 2.446 × 10¹⁴ GeV E₁₆ ≈ 1.228 × 10¹⁰ GeV E₂₄ ≈ 6.170 × 10⁵ GeV E₃₂ ≈ 30.985 GeV E₄₀ ≈ 1.5561 MeV E₄₈ ≈ 78.149 eV E₅₆ ≈ 3.9248 meV",
+          "src": "figures/xposts/06-hierarchy-15.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "50794989775d7ed9e17d2f8dad9851dbc2dc47590b7c40c0735e9a6b68aabf7b"
+        }
+      ]
+    },
+    {
+      "slug": "scalaron",
+      "title": "The scalaron and the G0-D reference",
+      "summary": "Build the current scalar action, Legendre coordinate and response domains.",
+      "cards": [
+        {
+          "id": "07-scalaron-01",
+          "title": "Gravity carries a scalar mode.",
+          "text": "A regular nonlinear metric f(R) action carries a spin-0 mode called the scalaron. Here R is spacetime scalar curvature. In the Legendre chart, F = df/dR is the curvature coefficient that can evolve.",
+          "alt": "Thread 7, post 1 of 19. Gravity carries a scalar mode. A regular nonlinear metric f(R) action carries a spin-0 mode called the scalaron. Here R is spacetime scalar curvature. In the Legendre chart, F = df/dR is the curvature coefficient that can evolve.",
+          "src": "figures/xposts/07-scalaron-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "0e08a3a60abc8f6ae2383de37af95326e267eb121eefc93fc52616995aa78bda"
+        },
+        {
+          "id": "07-scalaron-02",
+          "title": "The pinned-carrier comparison.",
+          "text": "In the unfolded comparison, the momentum package stays at m_p=1 while position-space spectral resolution grows to m_x≫1. The fixed momentum carrier supplies a scalar comparison response. The position metric has its own dynamics.",
+          "alt": "Thread 7, post 2 of 19. The pinned-carrier comparison. In the unfolded comparison, the momentum package stays at m_p=1 while position-space spectral resolution grows to m_x≫1. The fixed momentum carrier supplies a scalar comparison response. The position metric has its own dynamics.",
+          "src": "figures/xposts/07-scalaron-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "41f544bc1ee6ef980a9fd77d8972581192b960161f4bff8c1cf62a197f5107e3"
+        },
+        {
+          "id": "07-scalaron-03",
+          "title": "The momentum scale response.",
+          "text": "On the pinned maximally symmetric momentum carrier, the symmetry-preserving metric response is the homothety g_mom → e^(2u)g_mom. This scalar comparison has a specific domain. Its physical source and the metric tensor dynamics have separate equations.",
+          "alt": "Thread 7, post 3 of 19. The momentum scale response. On the pinned maximally symmetric momentum carrier, the symmetry-preserving metric response is the homothety g_mom → e^(2u)g_mom. This scalar comparison has a specific domain. Its physical source and the metric tensor dynamics have separate equations.",
+          "src": "figures/xposts/07-scalaron-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "6ef685e7c6ce3346c3b84d5dc66757a9ad964f45bc534ed6f8612cd721808cfe"
+        },
+        {
+          "id": "07-scalaron-04",
+          "title": "Bulk and boundary.",
+          "text": "The normalized metric f(R) constituent in ℏ=c=1 units has bulk action\n\nS_g = (M²/2)∫d⁴x√(−g)f(R).\n\nIts non-null Dirichlet term is M²∑ε∫d³x√|h|FK with fixed induced metric h and F=f′(R). K is the extrinsic-curvature trace.",
+          "alt": "Thread 7, post 4 of 19. Bulk and boundary. The normalized metric f(R) constituent in ℏ=c=1 units has bulk action S_g = (M²/2)∫d⁴x√(−g)f(R). Its non-null Dirichlet term is M²∑ε∫d³x√|h|FK with fixed induced metric h and F=f′(R). K is the extrinsic-curvature trace.",
+          "src": "figures/xposts/07-scalaron-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "cade41aab1afaafe8b1fed03943ade724a864b438d67ff6111deb11f0f9c0c42"
+        },
+        {
+          "id": "07-scalaron-05",
+          "title": "The G0-D scalar reference.",
+          "text": "On the complete common-source G0-D chart, p = U = 6/a_p². The scalar reference density is f(R)/8, with\n\nf(R) = B(R)R² + pR − p²/[32B(R)²].\n\nThe complete action also carries the boundary, reference, material and tensor terms.",
+          "alt": "Thread 7, post 5 of 19. The G0-D scalar reference. On the complete common-source G0-D chart, p = U = 6/a_p². The scalar reference density is f(R)/8, with f(R) = B(R)R² + pR − p²/[32B(R)²]. The complete action also carries the boundary, reference, material and tensor terms.",
+          "src": "figures/xposts/07-scalaron-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "1a2246f9d1605a9cee67c64009ce8230628036c75de60acf43825f47a8a08b53"
+        },
+        {
+          "id": "07-scalaron-06",
+          "title": "Two limits of B.",
+          "text": "On the anchored hierarchy, let ξ = α_hier^(−7/2) and r = pξ. The scalar reference uses\n\nB_I = √2/(8ξ)\nB_U = 8√(2α_hier).\n\nThe even coefficient B(R) takes B_I at R=0 and tends to B_U as |R| grows.",
+          "alt": "Thread 7, post 6 of 19. Two limits of B. On the anchored hierarchy, let ξ = α_hier^(−7/2) and r = pξ. The scalar reference uses B_I = √2/(8ξ) B_U = 8√(2α_hier). The even coefficient B(R) takes B_I at R=0 and tends to B_U as |R| grows.",
+          "src": "figures/xposts/07-scalaron-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "cd7608dd01ff44c664e22c4fba517ea05f819e0493fb1bfea5118ce46f9b036e"
+        },
+        {
+          "id": "07-scalaron-07",
+          "title": "The running curvature coefficient.",
+          "text": "With r = pα_hier^(−7/2), the G0-D scalar reference uses the interpolating coefficient\n\nB(R) = B_U + 2(B_I − B_U)/[1 + √(1+(R/r)²)].\n\nThe reference equations use derivatives of this same function.",
+          "alt": "Thread 7, post 7 of 19. The running curvature coefficient. With r = pα_hier^(−7/2), the G0-D scalar reference uses the interpolating coefficient B(R) = B_U + 2(B_I − B_U)/[1 + √(1+(R/r)²)]. The reference equations use derivatives of this same function.",
+          "src": "figures/xposts/07-scalaron-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "cae5be60ef28febcaea247767ba99a380180003d3f718f7ce480d2f1ebba3d28"
+        },
+        {
+          "id": "07-scalaron-08",
+          "title": "The Legendre coordinate.",
+          "text": "The regular scalar metric chart has the Legendre relations\n\nF = df/dR\nP(F) = RF − f\nf = FR − P.\n\nThe conjugate F multiplies curvature. Where f″(R)>0, the Legendre stiffness is d²P/dF² = 1/f″(R).",
+          "alt": "Thread 7, post 8 of 19. The Legendre coordinate. The regular scalar metric chart has the Legendre relations F = df/dR P(F) = RF − f f = FR − P. The conjugate F multiplies curvature. Where f″(R)>0, the Legendre stiffness is d²P/dF² = 1/f″(R).",
+          "src": "figures/xposts/07-scalaron-08.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5c5c117810c674d720911eb2550a49d6e530be93c4df27358b91357891119723"
+        },
+        {
+          "id": "07-scalaron-09",
+          "title": "The Einstein-frame chart.",
+          "text": "For the normalized scalar-only action with prefactor M²/2, use the dimensionless F=f′(R)>0. Then\n\nφ = √(3/2)M ln F\nV_E = M²(RF−f)/(2F²).\n\nThe Einstein-frame scalar and potential describe the same metric action.",
+          "alt": "Thread 7, post 9 of 19. The Einstein-frame chart. For the normalized scalar-only action with prefactor M²/2, use the dimensionless F=f′(R)>0. Then φ = √(3/2)M ln F V_E = M²(RF−f)/(2F²). The Einstein-frame scalar and potential describe the same metric action.",
+          "src": "figures/xposts/07-scalaron-09.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "145a68d392f81adcf867b3b6ec36a318827957b9bef1b2927ee762425471bc5a"
+        },
+        {
+          "id": "07-scalaron-10",
+          "title": "Curvature and material response.",
+          "text": "On the constant material-reference chart of the common action, the curvature coefficient is\n\nF = f_R − 4(q−q_v)/3.\n\nHere q is the material magnitude coordinate. A moving reference or curvature-dependent source contributes its own derivatives.",
+          "alt": "Thread 7, post 10 of 19. Curvature and material response. On the constant material-reference chart of the common action, the curvature coefficient is F = f_R − 4(q−q_v)/3. Here q is the material magnitude coordinate. A moving reference or curvature-dependent source contributes its own derivatives.",
+          "src": "figures/xposts/07-scalaron-10.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "654219e095e29e42bb1cd4acd13f6370db02033fe58906edd359f3ee76e37c95"
+        },
+        {
+          "id": "07-scalaron-11",
+          "title": "The scalar trace mass.",
+          "text": "For a scalar-only constant-curvature solution, with F=f′ and χ=f″,\n\nm_s² = (F−Rχ)/(3χ).\n\nThe regular positive G0-D reference has m_s²>0. Coupled material fluctuations use the joint scalar mass matrix.",
+          "alt": "Thread 7, post 11 of 19. The scalar trace mass. For a scalar-only constant-curvature solution, with F=f′ and χ=f″, m_s² = (F−Rχ)/(3χ). The regular positive G0-D reference has m_s²>0. Coupled material fluctuations use the joint scalar mass matrix.",
+          "src": "figures/xposts/07-scalaron-11.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "538d0ce5ef8f5ffa41ab8fc146ef06dcf040376d5b3a1ca64243bed558ec4154"
+        },
+        {
+          "id": "07-scalaron-12",
+          "title": "Homogeneous trace dynamics.",
+          "text": "The normalized homogeneous metric f(R) trace equation has the form\n\nF̈ + 3HḞ + (c²/3)(2f−RF) = S_T.\n\nH is the Hubble rate and S_T the trace forcing. A coupled G0-D history uses the complete source variation and curvature momentum.",
+          "alt": "Thread 7, post 12 of 19. Homogeneous trace dynamics. The normalized homogeneous metric f(R) trace equation has the form F̈ + 3HḞ + (c²/3)(2f−RF) = S_T. H is the Hubble rate and S_T the trace forcing. A coupled G0-D history uses the complete source variation and curvature momentum.",
+          "src": "figures/xposts/07-scalaron-12.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "3bbca1d52d648d3d3c26322c0b5c981782359eb8e4298b78ca91b3f8169cb4e0"
+        },
+        {
+          "id": "07-scalaron-13",
+          "title": "What K = 16 marks today.",
+          "text": "Under G0-D, K = 16 labels a structural particle interface. Identifying a physical event requires an occurring crossing and particle occupations from the complete action. The coefficient kink belongs to the historical comparison.",
+          "alt": "Thread 7, post 13 of 19. What K = 16 marks today. Under G0-D, K = 16 labels a structural particle interface. Identifying a physical event requires an occurring crossing and particle occupations from the complete action. The coefficient kink belongs to the historical comparison.",
+          "src": "figures/xposts/07-scalaron-13.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "177a644e728571fd06c55915eeb2d15fee22ba49cf0cc75750fcba39d1006b0f"
+        },
+        {
+          "id": "07-scalaron-14",
+          "title": "Four response forms.",
+          "text": "Paper VI distinguishes H (homogeneous evolution), L (local trace), S (static boundary response) and T (terminal evaluation). Each has its own domain. Finite quantum modes use the separately specified Paper IV realization.",
+          "alt": "Thread 7, post 14 of 19. Four response forms. Paper VI distinguishes H (homogeneous evolution), L (local trace), S (static boundary response) and T (terminal evaluation). Each has its own domain. Finite quantum modes use the separately specified Paper IV realization.",
+          "src": "figures/xposts/07-scalaron-14.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "d6e97eaf7f5939a635745e75edab3fbb0c0c729e0b13c0fa71da5578bca147c5"
+        },
+        {
+          "id": "07-scalaron-15",
+          "title": "The trace work balance.",
+          "text": "On the normalized homogeneous trace chart, E_F=½Ḟ²+W(F), with W′=(c²/3)(2f−RF). Then\n\ndE_F/dt = −3HḞ² + S_TḞ.\n\nThe physical stress tensor follows from the full metric variation.",
+          "alt": "Thread 7, post 15 of 19. The trace work balance. On the normalized homogeneous trace chart, E_F=½Ḟ²+W(F), with W′=(c²/3)(2f−RF). Then dE_F/dt = −3HḞ² + S_TḞ. The physical stress tensor follows from the full metric variation.",
+          "src": "figures/xposts/07-scalaron-15.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "311170f7d09a7736073722650733117a0b0a8599f1a041b01cb78f64fe46102c"
+        },
+        {
+          "id": "07-scalaron-16",
+          "title": "A regular susceptibility.",
+          "text": "The adopted G0-D scalar reference is uniformly convex, with\n\nf_RR ≥ 2B_U − d > 0, d = 1 − B_U/B_I.\n\nIts Legendre stiffness stays finite at finite curvature. The old infinite-stiffness limit belongs to the affine terminal comparison.",
+          "alt": "Thread 7, post 16 of 19. A regular susceptibility. The adopted G0-D scalar reference is uniformly convex, with f_RR ≥ 2B_U − d > 0, d = 1 − B_U/B_I. Its Legendre stiffness stays finite at finite curvature. The old infinite-stiffness limit belongs to the affine terminal comparison.",
+          "src": "figures/xposts/07-scalaron-16.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "22e994fefa9e475f1453c23cc46ece584abf23e3229fdcbc1d6ea0cc72789c77"
+        },
+        {
+          "id": "07-scalaron-17",
+          "title": "A stationary curvature.",
+          "text": "The regular G0-D scalar reference has a unique positive stationary curvature R_v, fixed by\n\n2f(R_v) = R_vf_R(R_v).\n\nThe restoring trace mass is positive there. Physical Newton normalization and cosmological history have separate matching conditions.",
+          "alt": "Thread 7, post 17 of 19. A stationary curvature. The regular G0-D scalar reference has a unique positive stationary curvature R_v, fixed by 2f(R_v) = R_vf_R(R_v). The restoring trace mass is positive there. Physical Newton normalization and cosmological history have separate matching conditions.",
+          "src": "figures/xposts/07-scalaron-17.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "75c8759f036c25180c1d36e543fa083e805d5a27055e9b0c10a31aa83957ba01"
+        },
+        {
+          "id": "07-scalaron-18",
+          "title": "A conditional expanding basin.",
+          "text": "On the source-free, closed, fixed-orientation radial branch, use constrained Einstein-frame data with H̃₀>0, ã₀>√(12/R_v) and ρ₀<ρ_esc. The reduced solution then tends to R_v. Preparing those physical data is a separate step.",
+          "alt": "Thread 7, post 18 of 19. A conditional expanding basin. On the source-free, closed, fixed-orientation radial branch, use constrained Einstein-frame data with H̃₀>0, ã₀>√(12/R_v) and ρ₀<ρ_esc. The reduced solution then tends to R_v. Preparing those physical data is a separate step.",
+          "src": "figures/xposts/07-scalaron-18.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "c3571d549063feb8811656b11f2f75bd4ff82126006635fbc5d4ffa3fd32f9b2"
+        },
+        {
+          "id": "07-scalaron-19",
+          "title": "From reference to a history.",
+          "text": "G0-D fixes the scalar reference on its complete rooted domain. Computing gravity on a realized history also needs the state, the material and tensor variations, matched boundary data and a calibrated clock.",
+          "alt": "Thread 7, post 19 of 19. From reference to a history. G0-D fixes the scalar reference on its complete rooted domain. Computing gravity on a realized history also needs the state, the material and tensor variations, matched boundary data and a calibrated clock.",
+          "src": "figures/xposts/07-scalaron-19.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "0e54167536c7a57caf4f45693848ffc31dba831a285897d8cf9e2b3405634fa8"
+        }
+      ]
+    },
+    {
+      "slug": "inflation-starobinsky",
+      "title": "Starobinsky inflation and the current scalar law",
+      "summary": "Connect the quadratic comparison to the required history and CMB transfer.",
+      "cards": [
+        {
+          "id": "08-inflation-starobinsky-01",
+          "title": "Why inflation?",
+          "text": "Why add inflation before the hot Big Bang? Accelerated expansion can account for the large-scale uniformity and small spatial curvature. Born–Hopf’s current scalar law has a high-curvature comparison with the quadratic structure of Starobinsky’s model.",
+          "alt": "Thread 8, post 1 of 15. Why inflation? Why add inflation before the hot Big Bang? Accelerated expansion can account for the large-scale uniformity and small spatial curvature. Born–Hopf’s current scalar law has a high-curvature comparison with the quadratic structure of Starobinsky’s model.",
+          "src": "figures/xposts/08-inflation-starobinsky-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "56c11e6021fade970755aa7bf2aa79cec815e8a8d15b896b3f88a33458ac470b"
+        },
+        {
+          "id": "08-inflation-starobinsky-02",
+          "title": "One causal past. A much larger sky.",
+          "text": "The horizon problem: distant CMB regions have nearly the same temperature, although an ordinary decelerating hot-Big-Bang history gives them no shared causal past.\n\nInflation can stretch one earlier causally connected region across our observable sky.",
+          "alt": "Thread 8, post 2 of 15. One causal past. A much larger sky. The horizon problem: distant CMB regions have nearly the same temperature, although an ordinary decelerating hot-Big-Bang history gives them no shared causal past. Inflation can stretch one earlier causally connected region across our observable sky.",
+          "src": "figures/xposts/08-inflation-starobinsky-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "41048807cf69bbf416b3e2226c54b19242206b3626dd6775fd7f18fe7c535512"
+        },
+        {
+          "id": "08-inflation-starobinsky-03",
+          "title": "Nearly flat. Still a closed S³.",
+          "text": "Inflation suppresses spatial curvature relative to expansion:\n\n|Ω_k|=c²/(a²H²) for k=+1.\n\nAs aH grows, |Ω_k| falls. The framework’s closed S³ space can therefore look locally almost flat while retaining its compact topology.",
+          "alt": "Thread 8, post 3 of 15. Nearly flat. Still a closed S³. Inflation suppresses spatial curvature relative to expansion: |Ω_k|=c²/(a²H²) for k=+1. As aH grows, |Ω_k| falls. The framework’s closed S³ space can therefore look locally almost flat while retaining its compact topology.",
+          "src": "figures/xposts/08-inflation-starobinsky-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "86967cfd3cac188d7f7897009d4f4c9721683b1c874827486d7b8a19a6272615"
+        },
+        {
+          "id": "08-inflation-starobinsky-04",
+          "title": "Accelerated expansion.",
+          "text": "Inflation means accelerated expansion:\n\nä>0, ε_H=−Ḣ/H²<1.\n\nDuring expansion, the comoving Hubble length c/(aH) shrinks. This lets fixed comoving modes move outside the Hubble scale; it does not require matter to outrun light.",
+          "alt": "Thread 8, post 4 of 15. Accelerated expansion. Inflation means accelerated expansion: ä>0, ε_H=−Ḣ/H²<1. During expansion, the comoving Hubble length c/(aH) shrinks. This lets fixed comoving modes move outside the Hubble scale; it does not require matter to outrun light.",
+          "src": "figures/xposts/08-inflation-starobinsky-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "86c9532d1943d9d28eca0894d9e4e1ab69e2396037de6b3c15f432a1bde99a31"
+        },
+        {
+          "id": "08-inflation-starobinsky-05",
+          "title": "Modes and their initial state.",
+          "text": "Scalar and metric fluctuations can seed the CMB and large-scale structure. Born–Hopf supplies a finite mode interface on its stated domain. A primordial spectrum needs the physical perturbation history, initial covariance and source-to-mode map.",
+          "alt": "Thread 8, post 5 of 15. Modes and their initial state. Scalar and metric fluctuations can seed the CMB and large-scale structure. Born–Hopf supplies a finite mode interface on its stated domain. A primordial spectrum needs the physical perturbation history, initial covariance and source-to-mode map.",
+          "src": "figures/xposts/08-inflation-starobinsky-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "8284937443f58ea88e17e65cf95ad5ec0d0e77c9eee05a68e63f1c66e1f69eb8"
+        },
+        {
+          "id": "08-inflation-starobinsky-06",
+          "title": "Starobinsky: the R + R² action.",
+          "text": "Starobinsky inflation starts from the metric action (ℏ=c=1):\n\nS_g=(M²/2)∫d⁴x√(−g)[R+R²/(6m²)].\n\nM is the reduced Planck mass; m sets the quadratic curvature scale. The scalaron supplies the inflationary degree of freedom.",
+          "alt": "Thread 8, post 6 of 15. Starobinsky: the R + R² action. Starobinsky inflation starts from the metric action (ℏ=c=1): S_g=(M²/2)∫d⁴x√(−g)[R+R²/(6m²)]. M is the reduced Planck mass; m sets the quadratic curvature scale. The scalaron supplies the inflationary degree of freedom.",
+          "src": "figures/xposts/08-inflation-starobinsky-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "d5f95e787a7c7e226e98abf99c934efb754fe2f49f570a342a8623ef24ae1c88"
+        },
+        {
+          "id": "08-inflation-starobinsky-07",
+          "title": "The scalaron is already there.",
+          "text": "Where is the inflaton in f(R) gravity?\n\nF=df/dR,\nφ=√(3/2) M ln F,\nV_E=M²(RF−f)/(2F²).\n\nFor F>0 and f″>0, this Einstein-frame chart exposes the scalaron already carried by the metric action. Its potential follows from f(R).",
+          "alt": "Thread 8, post 7 of 15. The scalaron is already there. Where is the inflaton in f(R) gravity? F=df/dR, φ=√(3/2) M ln F, V_E=M²(RF−f)/(2F²). For F>0 and f″>0, this Einstein-frame chart exposes the scalaron already carried by the metric action. Its potential follows from f(R).",
+          "src": "figures/xposts/08-inflation-starobinsky-07.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "658bcfc9c30e1761762cf0f80347d49dbea496beeb5c6f1713839f2d9dd98f69"
+        },
+        {
+          "id": "08-inflation-starobinsky-08",
+          "title": "A plateau from curvature.",
+          "text": "The pure Starobinsky comparison has the potential:\n\nV_E(φ)=(3/4)M²m²[1−exp(−√(2/3)φ/M)]².\n\nAt large positive φ it approaches a plateau. Slow evolution on that plateau supports accelerated expansion and a controlled exit.",
+          "alt": "Thread 8, post 8 of 15. A plateau from curvature. The pure Starobinsky comparison has the potential: V_E(φ)=(3/4)M²m²[1−exp(−√(2/3)φ/M)]². At large positive φ it approaches a plateau. Slow evolution on that plateau supports accelerated expansion and a controlled exit.",
+          "src": "figures/xposts/08-inflation-starobinsky-08.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "b05e529755d578543c22ab5adbcbee8dab73c130b28a0cd2febcc36a1411d48d"
+        },
+        {
+          "id": "08-inflation-starobinsky-09",
+          "title": "The quadratic term.",
+          "text": "In the current common-source G0-D reference, B(R) tends to B_U = 8√(2α_hier) as curvature grows. The quadratic term dominates there. A Starobinsky-type comparison uses the positive scalar-only chart. Physical inflation needs an expanding history.",
+          "alt": "Thread 8, post 9 of 15. The quadratic term. In the current common-source G0-D reference, B(R) tends to B_U = 8√(2α_hier) as curvature grows. The quadratic term dominates there. A Starobinsky-type comparison uses the positive scalar-only chart. Physical inflation needs an expanding history.",
+          "src": "figures/xposts/08-inflation-starobinsky-09.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "7882cf892dedcff9c170cd0c95daf1dde72e0e7d829dc717fe8b1fdee6dbca85"
+        },
+        {
+          "id": "08-inflation-starobinsky-10",
+          "title": "The current scalar reference.",
+          "text": "The common-source G0-D scalar reference has the form\n\nf(R) = B(R)R² + pR − p²/[32B(R)²],\n\nwith p = 6/a_p² and B running with R. The full common action retains the reference, material, tensor and boundary response.",
+          "alt": "Thread 8, post 10 of 15. The current scalar reference. The common-source G0-D scalar reference has the form f(R) = B(R)R² + pR − p²/[32B(R)²], with p = 6/a_p² and B running with R. The full common action retains the reference, material, tensor and boundary response.",
+          "src": "figures/xposts/08-inflation-starobinsky-10.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "68a92bd5831f31aed2fff48973342a6e1f44675136529bf025c147b15ac67860"
+        },
+        {
+          "id": "08-inflation-starobinsky-11",
+          "title": "Tilt and tensors.",
+          "text": "For the pure Starobinsky model, leading large-N slow-roll predictions are:\n\nn_s≈1−2/N,\nr≈12/N².\n\nHere N counts e-folds from a mode’s Hubble exit to inflation’s end. n_s measures scalar spectral tilt; r measures tensor power relative to scalar power.",
+          "alt": "Thread 8, post 11 of 15. Tilt and tensors. For the pure Starobinsky model, leading large-N slow-roll predictions are: n_s≈1−2/N, r≈12/N². Here N counts e-folds from a mode’s Hubble exit to inflation’s end. n_s measures scalar spectral tilt; r measures tensor power relative to scalar power.",
+          "src": "figures/xposts/08-inflation-starobinsky-11.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "270dc2bc6b1708601a03b2b49fa7ffb6a4572ced5c7103651f3e430913c1ced7"
+        },
+        {
+          "id": "08-inflation-starobinsky-12",
+          "title": "What fixes the start?",
+          "text": "On the adopted closed-FLRW domain, compatible constrained data determine subsequent evolution. A physical preparation supplies the starting state and the clock. The e-fold count follows from the actual expanding history.",
+          "alt": "Thread 8, post 12 of 15. What fixes the start? On the adopted closed-FLRW domain, compatible constrained data determine subsequent evolution. A physical preparation supplies the starting state and the clock. The e-fold count follows from the actual expanding history.",
+          "src": "figures/xposts/08-inflation-starobinsky-12.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "03adfcb96997c55dda12ba623eb1e39b0c06d7b443ca4a99a34dcc73412208e0"
+        },
+        {
+          "id": "08-inflation-starobinsky-13",
+          "title": "From slow roll to observables.",
+          "text": "A local scalar potential gives slow-roll diagnostics. A physical scalar tilt or tensor fraction needs a history connecting the mode’s Hubble exit to the end of inflation, and the actual scalar and tensor perturbation states.",
+          "alt": "Thread 8, post 13 of 15. From slow roll to observables. A local scalar potential gives slow-roll diagnostics. A physical scalar tilt or tensor fraction needs a history connecting the mode’s Hubble exit to the end of inflation, and the actual scalar and tensor perturbation states.",
+          "src": "figures/xposts/08-inflation-starobinsky-13.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "62e70e50ec576668456006c205533fb524f3b26263c75de2512467dc575acf02"
+        },
+        {
+          "id": "08-inflation-starobinsky-14",
+          "title": "Exit and reheating.",
+          "text": "On an expanding history, acceleration ends at ε_H = 1. Slow roll estimates the exit using ε_V = 1. Reheating needs energy transfer, mode production and backreaction. Assigning a temperature also requires thermalization.",
+          "alt": "Thread 8, post 14 of 15. Exit and reheating. On an expanding history, acceleration ends at ε_H = 1. Slow roll estimates the exit using ε_V = 1. Reheating needs energy transfer, mode production and backreaction. Assigning a temperature also requires thermalization.",
+          "src": "figures/xposts/08-inflation-starobinsky-14.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "60c3c31e716ccc34798b6ce90106ebe21483b57e3d53948aa701c0e0c350e794"
+        },
+        {
+          "id": "08-inflation-starobinsky-15",
+          "title": "From modes to the CMB sky.",
+          "text": "The closed S³ harmonics constrain the angular support on a rotationally equivariant sky response. A CMB prediction also needs a physical pivot, primordial covariance, radiation and opacity histories, and the transfer to the observer’s window.",
+          "alt": "Thread 8, post 15 of 15. From modes to the CMB sky. The closed S³ harmonics constrain the angular support on a rotationally equivariant sky response. A CMB prediction also needs a physical pivot, primordial covariance, radiation and opacity histories, and the transfer to the observer’s window.",
+          "src": "figures/xposts/08-inflation-starobinsky-15.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "b02b9b6265a752be0f01a63707427537c4ed215b0ee85481f4f2fde5e8c159fb"
+        }
+      ]
+    },
+    {
+      "slug": "three-generations",
+      "title": "Three generations from the complementary trimer",
+      "summary": "Introduce the family carrier and its Weyl algebra.",
+      "cards": [
+        {
+          "id": "09-three-generations-01",
+          "title": "Why three families?",
+          "text": "On the occurring oriented Hurwitz branch, one of two alternating trimers supplies the color triplet. Its complement gives the native family carrier.\n\nG ≅ ℂ[Z₃] ≅ ℂ³",
+          "alt": "Thread 9, post 1 of 5. Why three families? On the occurring oriented Hurwitz branch, one of two alternating trimers supplies the color triplet. Its complement gives the native family carrier. G ≅ ℂ[Z₃] ≅ ℂ³",
+          "src": "figures/xposts/09-three-generations-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "de721bde91ecef074003e08cb277c4e516a834ddb464fc403d78949f0916b938"
+        },
+        {
+          "id": "09-three-generations-02",
+          "title": "Color and replication.",
+          "text": "Color and family replication have different geometric roles.\n\nQ=ℓ⊕C≅1⊕3\nG≅ℂ³.\n\nC is the color triplet. The complementary G carries the three copies. Their distinct incidence maps keep these two threes separate.",
+          "alt": "Thread 9, post 2 of 5. Color and replication. Color and family replication have different geometric roles. Q=ℓ⊕C≅1⊕3 G≅ℂ³. C is the color triplet. The complementary G carries the three copies. Their distinct incidence maps keep these two threes separate.",
+          "src": "figures/xposts/09-three-generations-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "d8a422362b746d659ee55f233f87449291aecdb3bdef6755eb36e87775d301d3"
+        },
+        {
+          "id": "09-three-generations-03",
+          "title": "Three copies. One action.",
+          "text": "The generated gauge action extends as the identity on G.\n\nEach family therefore carries the same weak/color/hypercharge representation. GP2 retains each generated copy; GP3 removes hidden duplicate multiplicities.",
+          "alt": "Thread 9, post 3 of 5. Three copies. One action. The generated gauge action extends as the identity on G. Each family therefore carries the same weak/color/hypercharge representation. GP2 retains each generated copy; GP3 removes hidden duplicate multiplicities.",
+          "src": "figures/xposts/09-three-generations-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "e80b9c9b993c2eb40079265b6a7dfccea176b6c10a96744bfb9260692bdc8056"
+        },
+        {
+          "id": "09-three-generations-04",
+          "title": "A full family algebra.",
+          "text": "Three families still carry a full coefficient algebra.\n\nFor the trimer clock Z and shift X:\nX³=Z³=1, ZX=ωXZ\nω=e^(2πi/3).\n\nThe nine XᵃZᵇ form a basis of End(G)≅M₃(ℂ). Family coefficients need not be identical.",
+          "alt": "Thread 9, post 4 of 5. A full family algebra. Three families still carry a full coefficient algebra. For the trimer clock Z and shift X: X³=Z³=1, ZX=ωXZ ω=e^(2πi/3). The nine XᵃZᵇ form a basis of End(G)≅M₃(ℂ). Family coefficients need not be identical.",
+          "src": "figures/xposts/09-three-generations-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "693a2633d1fa007d69e7bff679d5fd35c84971c5dc5e00f5fe4d3a307aad37fb"
+        },
+        {
+          "id": "09-three-generations-05",
+          "title": "What exactly is fixed?",
+          "text": "Exactly three copies belong to the minimal native replication carrier. A fourth requires enlarging or replacing G.\n\nThis fixes the structural family count. Mass values and weak-current mixing have their own generated source and readout calculations.",
+          "alt": "Thread 9, post 5 of 5. What exactly is fixed? Exactly three copies belong to the minimal native replication carrier. A fourth requires enlarging or replacing G. This fixes the structural family count. Mass values and weak-current mixing have their own generated source and readout calculations.",
+          "src": "figures/xposts/09-three-generations-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "473094ff92c2c8260eab207d36dc0a50761e6a2ce6bf4d3f2f229f81a8276e36"
+        }
+      ]
+    },
+    {
+      "slug": "electroweak-geometry",
+      "title": "Electroweak geometry and the gauge stabilizer",
+      "summary": "Show the chiral solder, kinetic whitening and the gauge null direction.",
+      "cards": [
+        {
+          "id": "10-electroweak-geometry-01",
+          "title": "Electroweak geometry.",
+          "text": "On an occurring rooted branch, the generated chiral solder fixes the electroweak stabilizer. The positive gauge Gram uses that source and its action. Scalar equilibrium enters only for claims that need it.",
+          "alt": "Thread 10, post 1 of 6. Electroweak geometry. On an occurring rooted branch, the generated chiral solder fixes the electroweak stabilizer. The positive gauge Gram uses that source and its action. Scalar equilibrium enters only for claims that need it.",
+          "src": "figures/xposts/10-electroweak-geometry-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "466cd4201bd223237e224ece501b1f50d712798ac704b8c33a4202cc0b6d0e28"
+        },
+        {
+          "id": "10-electroweak-geometry-02",
+          "title": "A positive gauge Gram.",
+          "text": "The same source and action give a positive gauge Gram:\n\nM²_gauge=2C Qρ^(−1/2)J†JQρ^(−1/2), C>0.\n\nJ is the gauge action on that source; Qρ is the positive kinetic metric. Invertible kinetic whitening preserves nullity.",
+          "alt": "Thread 10, post 2 of 6. A positive gauge Gram. The same source and action give a positive gauge Gram: M²_gauge=2C Qρ^(−1/2)J†JQρ^(−1/2), C>0. J is the gauge action on that source; Qρ is the positive kinetic metric. Invertible kinetic whitening preserves nullity.",
+          "src": "figures/xposts/10-electroweak-geometry-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "c2a3d33a61fb62905c2cb812b9f557e4ddb6a25975965a6bc3e048aa60e8b61f"
+        },
+        {
+          "id": "10-electroweak-geometry-03",
+          "title": "The surviving direction.",
+          "text": "The raw electroweak stabilizer is one-dimensional. In the solder-aligned weak frame it is generated by Q=T_L³+Y.\n\nKinetic whitening transports this direction to the null space of the mass Gram.",
+          "alt": "Thread 10, post 3 of 6. The surviving direction. The raw electroweak stabilizer is one-dimensional. In the solder-aligned weak frame it is generated by Q=T_L³+Y. Kinetic whitening transports this direction to the null space of the mass Gram.",
+          "src": "figures/xposts/10-electroweak-geometry-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "10724a98bd8d07eec41238bbd5caea597cec127027aef0ef68e066c1e0aa16d7"
+        },
+        {
+          "id": "10-electroweak-geometry-04",
+          "title": "Four directions. Rank three.",
+          "text": "The electroweak Gram has rank 3 on this source and action. Two charged W directions and one neutral direction have positive quadratic stiffness. The electromagnetic direction lies in its one-dimensional kernel.",
+          "alt": "Thread 10, post 4 of 6. Four directions. Rank three. The electroweak Gram has rank 3 on this source and action. Two charged W directions and one neutral direction have positive quadratic stiffness. The electromagnetic direction lies in its one-dimensional kernel.",
+          "src": "figures/xposts/10-electroweak-geometry-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "644ff2054ae720f478a13761d2c1511341be7c7c3a547ffb31b0de496d7ad496"
+        },
+        {
+          "id": "10-electroweak-geometry-05",
+          "title": "Color and electromagnetism.",
+          "text": "Color and electromagnetism span the raw stabilizer h=su(3)_c⊕u(1)_Q in the solder-aligned frame.\n\nThe canonical mass Gram has ker M²_SM=Qρ^(1/2)h. This kernel has dimension nine.",
+          "alt": "Thread 10, post 5 of 6. Color and electromagnetism. Color and electromagnetism span the raw stabilizer h=su(3)_c⊕u(1)_Q in the solder-aligned frame. The canonical mass Gram has ker M²_SM=Qρ^(1/2)h. This kernel has dimension nine.",
+          "src": "figures/xposts/10-electroweak-geometry-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "b4b12c7c0a7ee17fd4fc5d0475b88aae96ff4b2e0c382638a3565c6100366211"
+        },
+        {
+          "id": "10-electroweak-geometry-06",
+          "title": "The precise native claim.",
+          "text": "The native result is a rank-three electroweak Gram with a one-dimensional kernel on the occurring source and positive kinetic branch. Scalar equilibrium, physical pole masses and Higgs vertices have their own action and readout conditions.",
+          "alt": "Thread 10, post 6 of 6. The precise native claim. The native result is a rank-three electroweak Gram with a one-dimensional kernel on the occurring source and positive kinetic branch. Scalar equilibrium, physical pole masses and Higgs vertices have their own action and readout conditions.",
+          "src": "figures/xposts/10-electroweak-geometry-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "2a37c4ff3686c5cc94e2770a970b13eed383806bcab1b7e4e34cc09bf0808dc6"
+        }
+      ]
+    },
+    {
+      "slug": "mass-operators",
+      "title": "Mass operators and geometric radicals",
+      "summary": "Explain the typed operator magnitudes, inverse words and Higgs rank.",
+      "cards": [
+        {
+          "id": "11-mass-operators-01",
+          "title": "Why square roots?",
+          "text": "Take a nonzero orthogonal projector P of rank d. The map N_P(z)=zP uses the inherited Hilbert–Schmidt metric.\n\nN_P†N_P=dI\nσ(N_P)=√d\n\nThe radical is the singular value of the map.",
+          "alt": "Thread 11, post 1 of 6. Why square roots? Take a nonzero orthogonal projector P of rank d. The map N_P(z)=zP uses the inherited Hilbert–Schmidt metric. N_P†N_P=dI σ(N_P)=√d The radical is the singular value of the map.",
+          "src": "figures/xposts/11-mass-operators-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "8ccd70a88e30350962c0fc0be415a817adfd033b2ea402414409ca52f5d14402"
+        },
+        {
+          "id": "11-mass-operators-02",
+          "title": "The inverse readout.",
+          "text": "The inverse operation has its own readout.\n\nσ(N_P⁺)=1/√d.\n\nThe dimensionless factor is inverted before its energy unit is attached. Muon and strange use the inverse 4- and 6-owner nodes, giving 1/√4 and 1/√6.",
+          "alt": "Thread 11, post 2 of 6. The inverse readout. The inverse operation has its own readout. σ(N_P⁺)=1/√d. The dimensionless factor is inverted before its energy unit is attached. Muon and strange use the inverse 4- and 6-owner nodes, giving 1/√4 and 1/√6.",
+          "src": "figures/xposts/11-mass-operators-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "74d0ca738b80018daff78aaae2ed64314ee15a3dbc1b16697a2ca6f013cc9f0e"
+        },
+        {
+          "id": "11-mass-operators-03",
+          "title": "A sum is an operation.",
+          "text": "Top uses a positive sum of two support magnitudes:\n\ns_t=√7+√9.\n\nA single joined rank-16 column instead has magnitude √(7+9)=4. The typed operation determines which readout the same support counts produce.",
+          "alt": "Thread 11, post 3 of 6. A sum is an operation. Top uses a positive sum of two support magnitudes: s_t=√7+√9. A single joined rank-16 column instead has magnitude √(7+9)=4. The typed operation determines which readout the same support counts produce.",
+          "src": "figures/xposts/11-mass-operators-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5e40a076432eaa75f817a6863767237d9cd9717c311a90d5cae3dd782ee4b20f"
+        },
+        {
+          "id": "11-mass-operators-04",
+          "title": "Bottom keeps the unit.",
+          "text": "The bottom word retains the scalar unit:\n\ns_b=(√8+√16+1)⁻¹.\n\nIts inputs are the outer 8,16 support magnitudes and the unit 1. The reciprocal precedes energy scaling. That unit is already retained on the 24-carrier.",
+          "alt": "Thread 11, post 4 of 6. Bottom keeps the unit. The bottom word retains the scalar unit: s_b=(√8+√16+1)⁻¹. Its inputs are the outer 8,16 support magnitudes and the unit 1. The reciprocal precedes energy scaling. That unit is already retained on the 24-carrier.",
+          "src": "figures/xposts/11-mass-operators-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "edddc7b5a8420eb0ce1e283fc9e6aed10d7f26e29d78a445ca7a22574202996f"
+        },
+        {
+          "id": "11-mass-operators-05",
+          "title": "Higgs reads rank 17.",
+          "text": "The Higgs word is a completed column:\n\nP₁₇=P₁₆+Π₁⁽⁸⁾\nrank P₁₇=16+1=17\ns_H=√17.\n\nThe added rank-one line lies inside local 8. The completed projector’s Hilbert–Schmidt norm gives the raw factor.",
+          "alt": "Thread 11, post 5 of 6. Higgs reads rank 17. The Higgs word is a completed column: P₁₇=P₁₆+Π₁⁽⁸⁾ rank P₁₇=16+1=17 s_H=√17. The added rank-one line lies inside local 8. The completed projector’s Hilbert–Schmidt norm gives the raw factor.",
+          "src": "figures/xposts/11-mass-operators-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "e4475c35da839382dc1ab512d3f3622fedd7ff0e4025b9bc19d842f1625eead3"
+        },
+        {
+          "id": "11-mass-operators-06",
+          "title": "From support to coordinates.",
+          "text": "The selected finite comparison uses\n\nm_raw=E_K s_p\nm_fin=E_K η_Hⁿ s_p\n\nHere η_H=24/25 is the overlap on the declared orthogonal cell-label carrier. Physical pole and rest comparisons require their own normalization and reporting definitions.",
+          "alt": "Thread 11, post 6 of 6. From support to coordinates. The selected finite comparison uses m_raw=E_K s_p m_fin=E_K η_Hⁿ s_p Here η_H=24/25 is the overlap on the declared orthogonal cell-label carrier. Physical pole and rest comparisons require their own normalization and reporting definitions.",
+          "src": "figures/xposts/11-mass-operators-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "816ff284c8268051e2fdc85314dc4e2ef58adc1198a48cbdcab0a923d91c10a4"
+        }
+      ]
+    },
+    {
+      "slug": "input-ledger",
+      "title": "Derived geometry, calibration and comparison",
+      "summary": "Define the historical comparison coordinates before the split cards.",
+      "cards": [
+        {
+          "id": "12-input-ledger-01",
+          "title": "What is fixed first?",
+          "text": "Which numbers are derived, calibrated or conditional? Start with a specified geometric construction, independent unit calibrations and a stated branch. Each proposed observable needs its own readout map.",
+          "alt": "Thread 12, post 1 of 6. What is fixed first? Which numbers are derived, calibrated or conditional? Start with a specified geometric construction, independent unit calibrations and a stated branch. Each proposed observable needs its own readout map.",
+          "src": "figures/xposts/12-input-ledger-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "4e51db93cba975932565a2bf8c0e9d99f97faa9347409803607ed653a5ba3861"
+        },
+        {
+          "id": "12-input-ledger-02",
+          "title": "Dimensionless geometry.",
+          "text": "On the anchored REG₀ hierarchy, α_hier=exp(4π²+1/√72).\n\nIn the orthogonal 25-cell label carrier, the uniform state has weight η_H=24/25 on the 24 retained labels.",
+          "alt": "Thread 12, post 2 of 6. Dimensionless geometry. On the anchored REG₀ hierarchy, α_hier=exp(4π²+1/√72). In the orthogonal 25-cell label carrier, the uniform state has weight η_H=24/25 on the 24 retained labels.",
+          "src": "figures/xposts/12-input-ledger-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "2087c3a47c74ce51df3c73261f8d9b87638ad10fab3dc7a2da71ebe615a5165d"
+        },
+        {
+          "id": "12-input-ledger-03",
+          "title": "Physical unit calibration.",
+          "text": "The papers explicitly name physical-unit calibrations for reciprocal distance, primitive action phase and clock-turn duration.\n\nFor the scalar phase cell:\nh_Born=2πℏ.\n\nMetrology supplies a dimensionful representative of the geometric structure.",
+          "alt": "Thread 12, post 3 of 6. Physical unit calibration. The papers explicitly name physical-unit calibrations for reciprocal distance, primitive action phase and clock-turn duration. For the scalar phase cell: h_Born=2πℏ. Metrology supplies a dimensionful representative of the geometric structure.",
+          "src": "figures/xposts/12-input-ledger-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "1a1fee376e504c720c4782c0b9e968ad765610952893000c848f6019a70e657c"
+        },
+        {
+          "id": "12-input-ledger-04",
+          "title": "Name the mass coordinate.",
+          "text": "The historical REG₀ ledger gives raw shell masses and overlap-normalized finite coordinates. Its charged-lepton rows are support diagnostics. A quark comparison needs renormalization-group transport to the reported scheme and scale.",
+          "alt": "Thread 12, post 4 of 6. Name the mass coordinate. The historical REG₀ ledger gives raw shell masses and overlap-normalized finite coordinates. Its charged-lepton rows are support diagnostics. A quark comparison needs renormalization-group transport to the reported scheme and scale.",
+          "src": "figures/xposts/12-input-ledger-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "e4644b8ab42cdb2f0abfb8e6f428e1f36d5942c4d01de51d28dede744fb5225e"
+        },
+        {
+          "id": "12-input-ledger-05",
+          "title": "The historical lepton comparison.",
+          "text": "Paper V-B also prints a historical fourth-order comparison on its selected [4] branch.\n\ne ≈ 1.251549 MeV\nμ ≈ 252.257466 MeV\nτ ≈ 4.252031 GeV\n\nThese figures belong to that polynomial model. A remainder bound for the full completion remains open.",
+          "alt": "Thread 12, post 5 of 6. The historical lepton comparison. Paper V-B also prints a historical fourth-order comparison on its selected [4] branch. e ≈ 1.251549 MeV μ ≈ 252.257466 MeV τ ≈ 4.252031 GeV These figures belong to that polynomial model. A remainder bound for the full completion remains open.",
+          "src": "figures/xposts/12-input-ledger-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "639f5a288df408f1c0af3ef93dc828d79e15a11ba585bca10a1f9f44ec731a74"
+        },
+        {
+          "id": "12-input-ledger-06",
+          "title": "Compare one observable.",
+          "text": "An experimental comparison needs common units, mass definition, scheme and scale. Cosmology also needs the matching curvature and mode normalization.\n\nReport residuals with their branch conditions. A structural result and a precision fit are different claims.",
+          "alt": "Thread 12, post 6 of 6. Compare one observable. An experimental comparison needs common units, mass definition, scheme and scale. Cosmology also needs the matching curvature and mode normalization. Report residuals with their branch conditions. A structural result and a precision fit are different claims.",
+          "src": "figures/xposts/12-input-ledger-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "0ce9911968b7f9740e9d3dcdddb053d8fcf15183cd70c3a9a1725831123e8e7f"
+        }
+      ]
+    },
+    {
+      "slug": "particle-carrier",
+      "title": "The 2O particle carrier and its splits",
+      "summary": "Open with 2O, then show the heavy core, middle response and light interface.",
+      "cards": [
+        {
+          "id": "13-particle-carrier-01",
+          "title": "One 48-point carrier.",
+          "text": "The complete binary octahedral group 2O is the working particle-response carrier. It has a 24-point Hurwitz core at E₃₂ and a 24-point coset for the E₃₆ transition. The E₄₀ interface is internal. Physical use requires an occurring source.",
+          "alt": "Thread 13, post 1 of 4. One 48-point carrier. The complete binary octahedral group 2O is the working particle-response carrier. It has a 24-point Hurwitz core at E₃₂ and a 24-point coset for the E₃₆ transition. The E₄₀ interface is internal. Physical use requires an occurring source. The core is grouped into Q₈ and its 16-point complement. The other coset has layers of six, twelve and six. Six highlighted points on each side mark C₆ and B₆ at the internal E₄₀ interface. E₃₆² = E₃₂E₄₀. The next card uses the separate radial nearest-eight grouping.",
+          "src": "figures/xposts/13-particle-carrier-01.png",
+          "width": 1440,
+          "height": 2040,
+          "sha256": "ddb641ac3968bd7df2ec04a230a201efa5a5c749d937f232136a42f7ee9c58b9",
+          "diagram": true
+        },
+        {
+          "id": "13-particle-carrier-02",
+          "title": "Heavy · W, Z, H, t, b",
+          "text": "The E₃₂ Hurwitz core has the rooted radial splits 24=8+16 and 16=7+9. The magnitudes √7 and √9 give the W and Z factors. Their sum gives top. Bottom inverts √8+√16+1. The unital 16+1 completion gives Higgs’s √17.",
+          "alt": "Thread 13, post 2 of 4. Heavy · W, Z, H, t, b. The E₃₂ Hurwitz core has the rooted radial splits 24=8+16 and 16=7+9. The magnitudes √7 and √9 give the W and Z factors. Their sum gives top. Bottom inverts √8+√16+1. The unital 16+1 completion gives Higgs’s √17. The rooted nearest eight and outer sixteen feed the heavy readouts. The Higgs completion uses a scalar line inside the local eight. Quark reporting needs RG matching. Values give raw shell, historical finite and PDG 2026 in that order. W (GeV) 81.977514 / 80.321232 / 80.3625. Z (GeV) 92.953764 / 91.075717 / 91.1879. H (GeV) 127.752729 / 125.171600 / 125.13. t (GeV) 174.931279 / 171.396949 / 172.6. b (GeV) 3.957958 / 4.207890 / 4.186.",
+          "src": "figures/xposts/13-particle-carrier-02.png",
+          "width": 1440,
+          "height": 2040,
+          "sha256": "3a114d91846ae28ce0f1725d3a421b009995161fbab4f5d201cd2e252c45a82e",
+          "diagram": true
+        },
+        {
+          "id": "13-particle-carrier-03",
+          "title": "Middle · μ, s, c, τ",
+          "text": "The complementary 24-point response carries the E₃₆ transition weight. Tau uses dual-facet incidence (6,12,6). Charm uses three tetrads of antipodal axes. Muon and strange invert primitive rank-4 and rank-6 operators.",
+          "alt": "Thread 13, post 3 of 4. Middle · μ, s, c, τ. The complementary 24-point response carries the E₃₆ transition weight. Tau uses dual-facet incidence (6,12,6). Charm uses three tetrads of antipodal axes. Muon and strange invert primitive rank-4 and rank-6 operators. Tau uses dual vertices and charm uses separate antipodal axes. Muon and tau finite values are support diagnostics. Their separate historical [4] values are 252.257466 MeV and 4.252031 GeV. Values give raw shell, historical finite and PDG 2026 in that order. μ (MeV) 109.789449 / 105.397871 / 105.6583755. s (MeV) 89.642709 / 93.377822 / 92.9. c (GeV) 1.317473 / 1.264774 / 1.2729. τ (GeV) 1.836356 / 1.762902 / 1.77693.",
+          "src": "figures/xposts/13-particle-carrier-03.png",
+          "width": 1440,
+          "height": 2040,
+          "sha256": "a59ce169127655f145ebe34319fec2f1b738a6b552c31227388fbf7b331e14e1",
+          "diagram": true
+        },
+        {
+          "id": "13-particle-carrier-04",
+          "title": "Light · e, u, d",
+          "text": "The E₄₀ interface has a sixfold attachment. The C₆ split 6=5+1 gives the electron’s inverse sum of magnitudes. The 5=3+2 split gives down’s positive sum. Up uses its primitive rank-two operator.",
+          "alt": "Thread 13, post 4 of 4. Light · e, u, d. The E₄₀ interface has a sixfold attachment. The C₆ split 6=5+1 gives the electron’s inverse sum of magnitudes. The 5=3+2 split gives down’s positive sum. Up uses its primitive rank-two operator. Up has its own primitive rank-two plane. The electron finite value is a support diagnostic. Its separate historical [4] value is 1.251549 MeV. Quark reporting needs RG matching. Values give raw shell, historical finite and PDG 2026 in that order. e (MeV) 0.480859 / 0.511224 / 0.51099895069. u (MeV) 2.200647 / 2.156185 / 2.16. d (MeV) 4.895879 / 4.700044 / 4.7.",
+          "src": "figures/xposts/13-particle-carrier-04.png",
+          "width": 1440,
+          "height": 2040,
+          "sha256": "da84325dbe8e8539532530c6a5d78e6428d9d7dd1fe94ba499fb05c3036cfbb8",
+          "diagram": true
+        }
+      ]
+    },
+    {
+      "slug": "observable-electroweak-scale",
+      "title": "The observable electroweak scale",
+      "summary": "Close with the physical tests of the electroweak construction.",
+      "cards": [
+        {
+          "id": "14-observable-electroweak-scale-01",
+          "title": "What becomes of v?",
+          "text": "What replaces the observable role of v?\n\nBorn–Hopf derives its native electroweak kernel from source geometry and the kinetic metric. A quantity called v can still enter a conventional comparison chart; its observable meaning must be checked.",
+          "alt": "Thread 14, post 1 of 6. What becomes of v? What replaces the observable role of v? Born–Hopf derives its native electroweak kernel from source geometry and the kinetic metric. A quantity called v can still enter a conventional comparison chart; its observable meaning must be checked.",
+          "src": "figures/xposts/14-observable-electroweak-scale-01.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "3497f897cf3e3d00a3729421c10364e6dc14da7e8d7f1ade0a67f1c0cbe243e5"
+        },
+        {
+          "id": "14-observable-electroweak-scale-02",
+          "title": "Muon decay measures a scale.",
+          "text": "Muon decay supplies the conventional electroweak benchmark. In natural units, define:\n\nv_F=(√2 G_F)^(−1/2)≈246 GeV.\n\nG_F is the measured Fermi constant. This readout gives a concrete target for the framework’s charged-current calculation.",
+          "alt": "Thread 14, post 2 of 6. Muon decay measures a scale. Muon decay supplies the conventional electroweak benchmark. In natural units, define: v_F=(√2 G_F)^(−1/2)≈246 GeV. G_F is the measured Fermi constant. This readout gives a concrete target for the framework’s charged-current calculation.",
+          "src": "figures/xposts/14-observable-electroweak-scale-02.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "54e44adbc2fd5269c5cebfef1f2d15b1ca5d9bc0d0d0e31796483244c3c97d54"
+        },
+        {
+          "id": "14-observable-electroweak-scale-03",
+          "title": "A mass-to-coupling readout.",
+          "text": "A second comparison uses the W mass and weak coupling. In the conventional tree-level normalization:\n\nv_W=2m_W/g₂.\n\nComparing v_W with v_F requires consistent mass/coupling definitions and the applicable radiative matching.",
+          "alt": "Thread 14, post 3 of 6. A mass-to-coupling readout. A second comparison uses the W mass and weak coupling. In the conventional tree-level normalization: v_W=2m_W/g₂. Comparing v_W with v_F requires consistent mass/coupling definitions and the applicable radiative matching.",
+          "src": "figures/xposts/14-observable-electroweak-scale-03.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "bee4bb934e210fcd7fa001d24aa5522a7addd0792bb6c602e49a5d0dc955becf"
+        },
+        {
+          "id": "14-observable-electroweak-scale-04",
+          "title": "Higgs vertices test the map.",
+          "text": "Higgs interactions test more than the mass spectrum. The usual tree-level benchmark is:\n\ng_HWW=2m_W²/v\ng_Hff=m_f/v.\n\nThe framework must compute its scalar vertices from the same action and compare the resulting amplitudes and rates.",
+          "alt": "Thread 14, post 4 of 6. Higgs vertices test the map. Higgs interactions test more than the mass spectrum. The usual tree-level benchmark is: g_HWW=2m_W²/v g_Hff=m_f/v. The framework must compute its scalar vertices from the same action and compare the resulting amplitudes and rates.",
+          "src": "figures/xposts/14-observable-electroweak-scale-04.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "f6d1d7d706a2579890658ba64ec3dd13b3f95231aec4d21d55d2cabb448b19f6"
+        },
+        {
+          "id": "14-observable-electroweak-scale-05",
+          "title": "One action for scattering.",
+          "text": "Ward identities and longitudinal W/Z scattering provide another consistency test.\n\nMasses and interaction vertices must descend from one action. The corresponding quantum and scattering claims consume their stated state, normalization and limiting domains.",
+          "alt": "Thread 14, post 5 of 6. One action for scattering. Ward identities and longitudinal W/Z scattering provide another consistency test. Masses and interaction vertices must descend from one action. The corresponding quantum and scattering claims consume their stated state, normalization and limiting domains.",
+          "src": "figures/xposts/14-observable-electroweak-scale-05.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "b6a9277f151bfe35b4f9a3a8bcd27fc2976e16801d2f1988d2322ded5b629f07"
+        },
+        {
+          "id": "14-observable-electroweak-scale-06",
+          "title": "The physical comparison.",
+          "text": "The native electroweak Gram has rank three and one electromagnetic null direction. A comparison with measured G_F, Higgs rates and physical pole masses requires normalized currents and vertices, RG matching and process readouts.",
+          "alt": "Thread 14, post 6 of 6. The physical comparison. The native electroweak Gram has rank three and one electromagnetic null direction. A comparison with measured G_F, Higgs rates and physical pole masses requires normalized currents and vertices, RG matching and process readouts.",
+          "src": "figures/xposts/14-observable-electroweak-scale-06.png",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "e68616cc403d34af2994d035ab1c11c802b98e644e1e33a1e20a45c15923b8e1"
+        }
+      ]
+    }
+  ],
+  "massTable": {
+    "src": "figures/xposts/Particle-mass-comparison.csv",
+    "sha256": "d4037ad9f19bca64c66b4e130fd65f3fdfd692ff11c3c672c6a85ff810e8e12f"
+  }
+}

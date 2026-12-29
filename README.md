@@ -22,7 +22,8 @@ The v4.119 production record covers the revised manuscripts, source anchors and 
 
 ## Read and browse
 
-- [Start](https://pkugelmann.github.io/born-hopf-geometry/) — the research question in clear, technically serious language.
+- [Start here](https://pkugelmann.github.io/born-hopf-geometry/start.html) — a plain-language introduction with examples from geometry and particle physics.
+- [Visual guide](https://pkugelmann.github.io/born-hopf-geometry/visuals.html) — 132 cards across 14 topics, with readable captions and links to the research.
 - [Framework explained](https://pkugelmann.github.io/born-hopf-geometry/framework.html) — from G0/GP1–3 to S³, FLAC, dynamics, particles, gravity and QCD.
 - [Guided reading paths](https://pkugelmann.github.io/born-hopf-geometry/pathways.html) — follow a question to the relevant proofs and physical bridges.
 - [Search the research index](https://pkugelmann.github.io/born-hopf-geometry/research.html) — source labels, inherited graph nodes, recorded issues, archive documents and diagrams.
@@ -47,7 +48,7 @@ Use the exact manuscript and version when citing a result. Edition-level metadat
 
 ## Key ideas
 
-[Question-led research explanations](https://pkugelmann.github.io/born-hopf-geometry/ideas.html) adapted from Paper00-XPosts-v1_12. Edit `content/ideas.md` to revise the public prose without altering the scientific manuscripts.
+[Question-led research explanations](https://pkugelmann.github.io/born-hopf-geometry/ideas.html) accompany the author’s Paper00-XPosts-v1_13 visual series for v4.119. Edit `content/ideas.md` to revise the public prose.
 
 
 ## Exceptional particle and hadron geometry (v1.4)

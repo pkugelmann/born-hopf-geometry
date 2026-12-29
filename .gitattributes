@@ -4,3 +4,4 @@
 *.tex text
 *.md text
 *.json text
+/docs/figures/xposts/Particle-mass-comparison.csv -text

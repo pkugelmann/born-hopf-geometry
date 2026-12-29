@@ -18,4 +18,4 @@ For the full explanation, start with the [guided framework](framework.html). For
 
 ## A shorter route into the ideas
 
-The [key ideas guide](ideas.html) uses questions from the 15-thread X-post series to explain why the framework is called Born–Hopf, what the seven hierarchy levels mean, how its cosmological and particle constructions are supposed to reach observations, and which tests are still open. It adapts the text for the current scientific source; it is not a catalogue of social-media claims.
+The [illustrated introduction](start.html) explains the linked circles behind the name, follows a particle example, and shows what it would take to reach a measurement. The [visual guide](visuals.html) brings together the author’s current diagrams and cards with readable captions. [Key ideas](ideas.html) explains the terminology and connects the topics to the papers.

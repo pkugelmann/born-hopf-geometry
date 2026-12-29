@@ -32,31 +32,33 @@ The first **24 = 8 + 16** is the original Hurwitz core, with the established E�
 
 This is a sharper statement than saying that the octahedron merely “resembles” a particle classification. It ties the response assignment to finite operators and to the retained heavy/light anchors. But the paper explicitly calls the identification of **physical elementary-particle response with all of 2O** a **working realization**: it still needs a licensed physical source-occurrence certificate under G0, not just the exact group normalizer.
 
+{{visual:13-particle-carrier-01}}
+
 **Paper anchors:** `p5b:def:v5200-full-octahedral-particle-role`, `p5b:rem:v5200-full-octahedral-physical-gate` in [V-B](paper.html?paper=Paper5B).
 
 ## Where the three Hurwitz split families fit
 
 The heavy, middle and light particle formulas do not use interchangeable partitions. Each uses a **different typed operator**—a positive sum, inverse support magnitude, or completed projector—on a declared geometric support. The numbers are not a free list of fitted square roots.
 
+Read each diagram from the geometric split to the operator it supplies. The tables give the **raw shell coordinate**, the **historical finite coordinate** with the overlap normalization used in [Paper V-D, Table 6](paper.html?paper=Paper5D), and the **PDG 2026 benchmark**. The finite charged-lepton entries are support diagnostics. Quark comparisons require matching the reporting scheme and scale. A physical pole or rest-mass calculation requires the corresponding occurring source and readout. The [comparison table (CSV)](figures/xposts/Particle-mass-comparison.csv) includes the reporting definitions.
+
 ### Heavy sector: E₃₂, the 8 + 16 split
 
-The 24-cell supplies **24 = 8 + 16**. The 16-sector contains the **7 + 9** refinement used in the heavy W/Z/top grammar, while the Higgs column uses the retained rank-one completion **16 + 1 = 17**. The bottom's inverse support word uses **8, 16, and the scalar unit 1**. The rank-one addition is on the existing carrier—not a newly added 25th geometric vertex.
+The diagram uses the 24-cell’s rooted radial nearest-eight partition, **24 = 8 + 16**. The quaternion subgroup Q₈ supplies a separate group partition of the same sizes. The **7 + 9** refinement supplies the W and Z factors and their sum for top. The Higgs column uses the rank-one completion **16 + 1 = 17** within the carrier, and bottom’s inverse support word uses **8, 16 and the scalar unit 1**.
 
-![X-post diagram: heavy Hurwitz splitting with W, Z, Higgs, top and bottom operator supports and numerical comparisons.](figures/hurwitz-heavy.png)
+{{visual:13-particle-carrier-02}}
 
 ### Middle sector: alternative Hurwitz incidence
 
-A different face/incidence decomposition of the *same* Hurwitz support is **24 = 6 + 6 + 12**, with **12 = 4 + 4 + 4** triality. The middle-family operator words for muon, strange, charm and tau are built from those owned supports. This partition is an alternative supported geometric reading, not a claim that the 8+16 partition has disappeared.
+The complementary 24-point coset carries the E₃₆ transition weight. Tau uses its ordered dual-facet incidence **6 + 12 + 6**. Charm uses three tetrads of antipodal axes. Muon and strange use inverse magnitudes from their primitive rank-four and rank-six operators.
 
-![X-post diagram: middle Hurwitz splitting with muon, strange, charm and tau.](figures/hurwitz-middle.png)
+{{visual:13-particle-carrier-03}}
 
 ### Light sector: the sixfold attachment
 
-The retained sixfold construction provides **6 = 5 + 1** and **5 = 3 + 2**, supporting the electron, down and up operator grammar. This is where the C₆ interface makes the connection to the **E₄₀** anchor concrete. In the current full-2O picture it is **inside the same 48-element response support**, not a separate additional carrier.
+The core’s C₆ and the paired six-point B₆ in the complementary zero layer form the sixfold attachment inside 2O. At the E₄₀ interface, **6 = 5 + 1** supplies the electron’s inverse sum of magnitudes, and **5 = 3 + 2** supplies down’s positive sum. Up uses its own primitive rank-two operator.
 
-![X-post diagram: light Hurwitz splitting with electron, up and down operator supports and numerical comparisons.](figures/hurwitz-light.png)
-
-*The three illustrations come from the supplied **X Posts v1.12** visual archive. They show the original operator and raw/finite comparison ledgers. Nearness to a measured mass is not, by itself, a derived physical pole or rest-mass prediction. Paper V-B distinguishes diagnostic coordinates, retained absolute branches, and physical normalization/scale requirements.*
+{{visual:13-particle-carrier-04}}
 
 **Operator source:** [Paper V-B: Terminal Spectrum](paper.html?paper=Paper5B) · [Paper V-A: Finite Matter](paper.html?paper=Paper5A).
 

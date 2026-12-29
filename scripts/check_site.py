@@ -310,6 +310,38 @@ def check_historical_assets(manifest):
              f'Historical asset bytes differ from the archive: {row["path"]}')
 
 
+def check_visual_guide():
+    index = json.loads((ROOT / 'content' / 'visuals.json').read_text(encoding='utf-8'))
+    asset_dir = DOC / 'figures' / 'xposts'
+    topics = index['topics']
+    slugs = {topic['slug'] for topic in topics}
+    cards = [card for topic in topics for card in topic['cards']]
+    need(len(slugs) == len(topics), 'Duplicate visual topic')
+    need(len({card['id'] for card in cards}) == len(cards), 'Duplicate visual card ID')
+    need((DOC / 'visuals.html').is_file(), 'Missing visual guide index')
+    for topic in topics:
+        page = DOC / f'visuals-{topic["slug"]}.html'
+        need(page.is_file(), f'Missing visual topic page: {topic["slug"]}')
+        if page.is_file():
+            markup = page.read_text(encoding='utf-8')
+            for card in topic['cards']:
+                need(f'id="{card["id"]}"' in markup, f'Missing visual in its published topic: {card["id"]}')
+    for card in cards:
+        path = (DOC / card['src']).resolve()
+        need(path.parent == asset_dir and path.name == f'{card["id"]}.png', f'Unexpected visual path: {card["src"]}')
+        need(bool(card['title'].strip() and card['text'].strip() and card['alt'].strip()),
+             f'Visual lacks readable text: {card["id"]}')
+        with path.open('rb') as asset:
+            header = asset.read(24)
+        size = (int.from_bytes(header[16:20], 'big'), int.from_bytes(header[20:24], 'big'))
+        need(header[:8] == b'\x89PNG\r\n\x1a\n' and size == (card['width'], card['height']),
+             f'Visual dimensions differ from the source: {card["id"]}')
+        need(sha(path) == card['sha256'], f'Visual bytes differ from the source: {card["id"]}')
+    table = index['massTable']
+    need(sha(DOC / table['src']) == table['sha256'], 'Particle comparison CSV differs from the source')
+    return len(cards), len(topics)
+
+
 def main():
     manifest = json.loads((DOC / 'data/manifest.json').read_text(encoding='utf-8'))
     archives = check_archives(manifest['archives'])
@@ -317,12 +349,13 @@ def main():
     canonical_nodes = verify_companions(manifest, archives, book)
     check_indices(manifest, active_anchors, canonical_nodes)
     check_historical_assets(manifest)
+    visual_count, topic_count = check_visual_guide()
     for visual in manifest.get('newVisuals', []):
         path = DOC / visual['path']
         need(sha(path) == visual['sha256'], f'Visual digest mismatch: {path}')
     html_pages = check_html_links()
     for name in (
-        'index.html', 'ideas.html', 'matter.html', 'papers.html', 'paper.html', 'framework.html',
+        'index.html', 'start.html', 'visuals.html', 'ideas.html', 'matter.html', 'papers.html', 'paper.html', 'framework.html',
         'observables.html', 'pathways.html', 'updates.html', 'research.html', 'geometry.html',
         'verification.html', 'downloads.html', 'about.html', 'glossary.html', '.nojekyll',
     ):
@@ -330,7 +363,7 @@ def main():
     need((ROOT / '.github/workflows/pages.yml').is_file(), 'GitHub Pages workflow absent')
     print(f"Checked {len(manifest['papers'])} current paper pairs, {len(manifest['audits'])} reports, "
           f"{html_pages} HTML pages, {len(manifest['diagrams'])} SVGs, {len(active_anchors)} exact active anchors "
-          f"and {len(archives)} archive records")
+          f"and {len(archives)} archive records. Checked {visual_count} visual cards across {topic_count} topics.")
 
 
 if __name__ == '__main__':

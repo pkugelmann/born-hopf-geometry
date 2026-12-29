@@ -1,0 +1,13 @@
+p,kind,K,s,n,unit,raw_mass,finite_mass,pdg,unc,pdg_definition,status,pdg_source
+W,boson,32,2.6457513110645907,0.5,GeV,81.97751449282055,80.3212323556093,80.3625,0.0077,PDG W mass average; excludes CDF 2022,historical finite coordinate,https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf
+Z,boson,32,3,0.5,GeV,92.95376419165561,91.07571677621867,91.1879,0.002,Breit–Wigner resonance parameter,historical finite coordinate,https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf
+H,boson,32,4.123105625617661,0.5,GeV,127.75272935365089,125.17160006572931,125.13,0.11,PDG Higgs mass average; scale factor 1.5,historical finite coordinate,https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf
+t,quark,32,5.645751311064591,0.5,GeV,174.93127868447615,171.39694913182797,172.6,0.27,Direct mass from event kinematics; distinct from pole mass,historical finite coordinate; QRG pending,https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf
+b,quark,32,0.12773958089728293,-1.5,GeV,3.957958293555651,4.207889862165008,4.186,0.006,MSbar running mass m_b(m_b); 90% CL,historical finite coordinate; QRG pending,https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf
+mu,lepton,36,0.5,1,MeV,109.789448634595,105.3978706892112,105.6583755,2.3e-06,Muon rest mass,historical finite support diagnostic,https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf
+s,quark,36,0.4082482904638631,-1,MeV,89.64270943208703,93.37782232509066,92.9,0.7,MSbar running mass m_s(2 GeV); 90% CL,historical finite coordinate; QRG pending,https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf
+c,quark,36,6,1,GeV,1.31747338361514,1.2647744482705343,1.2729,0.0045,MSbar running mass m_c(m_c); 90% CL,historical finite coordinate; QRG pending,https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf
+tau,lepton,36,8.363081100704111,1,GeV,1.8363561258654124,1.762901880830796,1.77693,9e-05,Tau rest mass,historical finite support diagnostic,https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf
+e,lepton,40,0.3090169943749474,-1.5,MeV,0.480859097373014,0.5112237095222115,0.51099895069,1.6e-10,Electron rest mass,historical finite support diagnostic,https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf
+u,quark,40,1.4142135623730951,0.5,MeV,2.2006474384068153,2.1561853311438277,2.16,0.07,MSbar running mass m_u(2 GeV); 90% CL,historical finite coordinate; QRG pending,https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf
+d,quark,40,3.1462643699419726,1,MeV,4.8958791023365995,4.700043938243136,4.7,0.07,MSbar running mass m_d(2 GeV); 90% CL,historical finite coordinate; QRG pending,https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf

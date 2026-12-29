@@ -1,6 +1,10 @@
 # What would count as a physical explanation?
 
-A geometric pattern may be beautiful and exact without explaining nature. The physical test is sharper: **which measured quantity follows from the geometry, by what operator and action, and with which independent checks?** Born–Hopf Geometry is organized to work toward answers to that question.
+A physical explanation connects a mathematical model to a quantity someone can measure. In this programme the chain starts with a **geometric construction**, then specifies a **source and how it evolves**, and finally gives a **measurement rule**. That rule says what a detector or an astronomical observation would read and how to compare it with data.
+
+{{visual:12-input-ledger-01}}
+
+For a quick example, muon decay provides a measured weak-interaction benchmark. To reach it, the framework would have to calculate the decay from its own current and normalization. [See the muon-decay benchmark and the tests that follow](visuals-observable-electroweak-scale.html#14-observable-electroweak-scale-02).
 
 ## Particle identity and mass
 
@@ -27,6 +31,8 @@ A symmetry group describes possible transformations. To explain a measured inter
 The gravitational test is not simply whether a curvature expression can be written down. It is whether one native action yields the correct weak-field response and the observed gravitational coupling, with the same normalization used elsewhere. The cosmological extension must then account for expansion, perturbations, structure growth and other astronomical data.
 
 [Paper VI-A](paper.html?paper=Paper6A) uses a specified working action and studies its geometric consequences. The **microscopic action identification and physical Newton-coupling match remain open**. [Paper VI-B](paper.html?paper=Paper6B) contains observational pushforwards on their declared branches and source conditions. Inferring a CMB angular band also requires a source-to-mode map and a sky-transfer map, with physical wavenumber evaluated at Hubble crossing as specified in [Paper VI-C](paper.html?paper=Paper6C).
+
+[See the illustrated path from closed-universe modes to sky measurements](visuals-inflation-starobinsky.html#08-inflation-starobinsky-15).
 
 ## Hadrons, confinement and quantum fields
 

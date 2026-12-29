@@ -1,8 +1,8 @@
 # Key ideas, explained through questions
 
-Born–Hopf Geometry is easiest to understand when each mathematical construction is connected to the **physical question it is supposed to answer**. This guide adapts the project's *X Posts v1.12* series and links to the relevant papers in the **v4.119 author edition**.
+This guide explains the questions that motivate Born–Hopf Geometry. It draws on the [v1.13 illustrated series](visuals.html) and links to the relevant papers in the **v4.119 author edition**. Use [Start here](start.html) for a shorter introduction.
 
-Three statements must be kept separate: **a mathematical structure exists within the stated assumptions; a physical source or history actually realizes it; an experiment agrees with its predicted readout**. A result can be rigorous at the first level while remaining conditional at the next two.
+A mathematical result establishes what follows from stated assumptions. A physical explanation also needs a source or history that realizes the result and a measurement that can test it.
 
 ## Why is it called Born–Hopf Geometry?
 
@@ -16,7 +16,7 @@ The circles are not separate little objects placed inside ordinary three-dimensi
 
 The framework develops reciprocal operations alongside Hopf geometry. The current Paper I-C derives the Clifford-compatible flag, which it calls **FLAC**, for compatible quantum tests. The names credit Born and Hopf as mathematical inspirations for the programme.
 
-**Explore the sources:** [Hopf geometry, I-A](paper.html?paper=Paper1A) · [FLAC and the projective clock, I-C](paper.html?paper=Paper1C) · [Constitution, II-A](paper.html?paper=Paper2A) · [S³ diagrams](geometry.html).
+**Explore the sources.** [Geometry and reciprocity illustrations](visuals-reciprocal-geometry.html) · [Hopf geometry, I-A](paper.html?paper=Paper1A) · [FLAC and the projective clock, I-C](paper.html?paper=Paper1C) · [Constitution, II-A](paper.html?paper=Paper2A) · [S³ diagrams](geometry.html).
 
 ## Why start with G0 and GP1–GP3?
 
@@ -33,7 +33,7 @@ A practical consequence is that geometry cannot be rewritten after seeing a meas
 
 These are the framework's **axioms**. Their consequences can be proved relative to them; the axioms themselves are not experimental discoveries.
 
-**Source:** [Paper II-A: Geometric Constitution](paper.html?paper=Paper2A) · [Verification](verification.html).
+**Read.** [Guiding principles illustrations](visuals-principles.html) · [Paper II-A: Geometric Constitution](paper.html?paper=Paper2A) · [Verification](verification.html).
 
 ## What does FLAC describe?
 
@@ -53,31 +53,31 @@ The framework adopted FLAC for compatible sharp contexts in v3.093. The previous
 
 ## Why does a seven-step hierarchy appear?
 
-The origin is an algebraic count, but not an arbitrary numerology. Three protected relative vector directions generate the real Clifford algebra **Cl(0,3)**, which has **2³ = 8** independent channels. Remove its scalar unit, and the remaining scalar-free part has dimension **seven**. The protected hierarchy is built on that eight-to-seven structure.
+On the protected branch, three geometric directions generate a Clifford algebra **Cl(0,3)**. A basis has eight components, including the scalar unit. The seven remaining components give the seven hierarchy steps.
+
+{{visual:06-hierarchy-02}}
 
 On the selected hierarchy convention, its common factor is
 
 **αₕᵢₑᵣ = exp(4π² + 1/√72) ≈ 1.572 × 10¹⁷.**
 
-The 4π² term comes from the normalized Hopf/contact geometry; the additional term belongs to the stated finite comparison/normalizer convention. With that factor, the root-to-terminal action-density ratio is **αₕᵢₑᵣ⁷ ≈ 2.372 × 10¹²⁰**. This provides a geometric scale hierarchy of the order familiar from the cosmological-constant problem.
+The 4π² term comes from the normalized Hopf geometry. The additional term comes from the stated finite normalizer comparison. After seven steps the ratio of the first to the last action-density coordinate is **αₕᵢₑᵣ⁷ ≈ 2.372 × 10¹²⁰**.
 
-The seven rungs have **both** curvature and energy coordinates. Write **Rₚ ≡ U ≈ 6.09 × 10⁶⁸ m⁻²** for the primitive/root curvature (not the momentum-sphere radius), and **Cⱼ = Rₚ αₕᵢₑᵣ⁻ʲ** for the rung at **K = 8j**. The energy uses the same action-density owner: **E₈ⱼ = ℏc · (Rₚ Cⱼ)¹⁄⁴**. Thus energy scales with the fourth root of the curvature product, not with √Cⱼ alone.
+Each step has a curvature and, on the stated energy branch, an energy coordinate. With root curvature **Rₚ ≡ U**, step **K = 8j** has curvature **Cⱼ = Rₚ αₕᵢₑᵣ⁻ʲ**. Its energy coordinate uses the fourth root of the product **Rₚ Cⱼ**, giving **E₈ⱼ = ℏc · (Rₚ Cⱼ)¹⁄⁴** in the stated units.
 
-| Hierarchy index | Curvature Cⱼ (m⁻²) | Energy coordinate | Proposed physical role |
+| Hierarchy index | Curvature Cⱼ (m⁻²) | Energy coordinate | Structural role |
 | --- | ---: | ---: | --- |
-| K = 8 | ≈ 3.87 × 10⁵¹ | ≈ 2.45 × 10¹⁴ GeV | Inflationary boundary |
-| K = 16 | ≈ 2.46 × 10³⁴ | ≈ 1.23 × 10¹⁰ GeV | Reheating interface |
+| K = 8 | ≈ 3.87 × 10⁵¹ | ≈ 2.45 × 10¹⁴ GeV | First protected crossover |
+| K = 16 | ≈ 2.46 × 10³⁴ | ≈ 1.23 × 10¹⁰ GeV | Particle-production interface |
 | K = 24 | ≈ 1.57 × 10¹⁷ | ≈ 6.17 × 10⁵ GeV | B−L / baryogenesis bridge |
 | K = 32 | ≈ 0.997 | ≈ 30.98 GeV | Electroweak and heavy-particle anchor |
 | K = 40 | ≈ 6.34 × 10⁻¹⁸ | ≈ 1.556 MeV | Light charged-matter anchor |
-| K = 48 | ≈ 4.04 × 10⁻³⁵ | ≈ 78.15 eV | Cosmic-response separator, **not** a particle mass |
-| K = 56 | ≈ 2.567 × 10⁻⁵² | ≈ 3.925 meV | Terminal gravity and light-neutral anchor |
+| K = 48 | ≈ 4.04 × 10⁻³⁵ | ≈ 78.15 eV | Cosmic-response coordinate |
+| K = 56 | ≈ 2.567 × 10⁻⁵² | ≈ 3.925 meV | Maximum protected resolution and neutral scale |
 
-The curvature entries are rounded from **C₇ ≈ 2.567 × 10⁻⁵² m⁻² = 2Λ** and the common hierarchy factor; the corresponding root is **Rₚ ≈ 6.09 × 10⁶⁸ m⁻²**. The energy column retains the established source-unit convention. Neither column by itself is a measured particle mass or an event time.
+The curvature entries use the earlier primitive-curvature calibration, **Rₚ ≈ 6.09 × 10⁶⁸ m⁻²**, with **C₇ ≈ 2.567 × 10⁻⁵² m⁻²**. The energy column uses the REG₀ shell calibration. An inflationary or reheating event requires a physical history that reaches the corresponding step. A particle mass requires its own operator and physical source.
 
-These are **hierarchy coordinates**, not seven independently observed event dates, temperatures or particle rest masses. Different physical readouts require different action/source interfaces. The ratio alone is also **not** a derivation of the complete renormalized quantum vacuum energy.
-
-**Read:** [Paper III-C](paper.html?paper=Paper3C) · [Paper V-B](paper.html?paper=Paper5B) · [Paper VI-A](paper.html?paper=Paper6A).
+**Read.** [Seven-step hierarchy illustrations](visuals-hierarchy.html) · [Paper III-C](paper.html?paper=Paper3C) · [Paper V-B](paper.html?paper=Paper5B) · [Paper VI-A](paper.html?paper=Paper6A).
 
 ## Why does the Einstein–Hilbert term make R² gravity natural?
 
@@ -87,39 +87,37 @@ Ordinary Einstein gravity is linear in the spacetime scalar curvature **R**. In 
 
 Here **Rₚ ≡ U** is the already constituted primitive curvature, not the dynamical spacetime curvature **R** and not the momentum-sphere radius. Both **Rₚ** and **R** have units of **m⁻²**, so their product has the curvature-squared dimension **m⁻⁴**. This is why a higher-curvature term proportional to **R²** is a natural geometric extension: curvature is already the coefficient scale of the leading term.
 
-The distinction matters: **Rₚ · R is not equal to R²**. A quadratic response needs an additional curvature-dependent contribution, not a substitution of **R = Rₚ**. The framework's nonlinear scalaron response provides a **Starobinsky-type R² regime** on its stated branch; an exact constant-coefficient quadratic UV continuation has additional conditions. The complete running gravitational function is more general. No full action is needed to see this structural connection.
+The fixed coefficient **Rₚ** makes **Rₚ · R** linear in the varying curvature. A quadratic response comes from an additional term proportional to **R²**. The current G0-D scalar reference has a high-curvature limit that supports a Starobinsky-type comparison on its stated branch. Connecting that limit to inflation requires a realized expanding history.
 
 **Read:** [Einstein–Hilbert normalization, Paper III-E](paper.html?paper=Paper3E) · [Nonlinear scalar response, Paper III-F](paper.html?paper=Paper3F) · [Inflation and gravity, Paper VI-A](paper.html?paper=Paper6A).
 
 ## How could geometry connect the cosmological constant and galaxy rotation?
 
-These are two of the framework's most concrete observational questions, and they should not be confused with one completed observational fit.
+**For cosmic acceleration**, the current **G0-D** scalar law uses a reciprocal curvature source. Its scalar response stays regular at finite curvature on the stated common-source branch. Its stationary curvature **Rᵥ** is determined there by **Rᵥ f′(Rᵥ) = 2f(Rᵥ)**. A prediction for dark energy also needs the actual expansion history from the complete action and physical normalization.
 
-**For cosmic acceleration**, the framework uses a nonlinear gravitational function *f(R)*. Its additional scalar response is called the **scalaron**. The response can be expressed using **F = df/dR** and the susceptibility **χ = d²f/dR²**. At the terminal boundary, the scalar response becomes stiff and decouples on its stated branch, while the action retains the constant term
+In the earlier **affine Einstein comparison**, the terminal expression was **fₜₑᵣₘ(R) = R − C₇**, so the comparison identified **Λ = C₇/2**. The earlier primitive-curvature calibration gave **Λ ≈ 1.2835 × 10⁻⁵² m⁻²** in that comparison. These values belong to the earlier terminal branch.
 
-**fₜₑᵣₘ(R) = R − C₇ = R − 2Λ.**
-
-The model gives **Λ ≈ 1.2835 × 10⁻⁵² m⁻²**. An often quoted inference from Planck's ΛCDM parameters is roughly **1.09 × 10⁻⁵² m⁻²**. The framework value is therefore about **18% higher**; these numbers should be displayed as a comparison, not described as exact agreement.
-
-**For galaxy acceleration**, the native *static terminal S+T response* has a more specific result. On the stated deep, cold-disk branch, the curvature response is a geometric mean and the acceleration readout leads to
+**For galaxy acceleration**, the admitted deep, static cold-disk model gives a square-root relation when **C₇** sets the curvature floor. With the earlier primitive-curvature calibration, it gives
 
 **gₒᵦₛ² = a₀ gᵦ**, with **a₀ ≈ 1.146 × 10⁻¹⁰ m/s²**.
 
-Here **gᵦ** is the acceleration inferred from visible baryonic matter and **gₒᵦₛ** is the observed radial acceleration. The expression has the familiar *deep-MOND* form; the characteristic 2016 SPARC scale is near **1.2 × 10⁻¹⁰ m/s²**. The connection is striking, but a full test also needs the source/environment response for individual galaxies and comparisons across their entire rotation curves.
+Here **gᵦ** is the acceleration inferred from visible matter and **gₒᵦₛ** is the radial acceleration to compare with the observations. The relation has the deep-MOND form. The 2016 SPARC benchmark gives a characteristic scale near **1.2 × 10⁻¹⁰ m/s²**. Testing the relation across a galaxy's full rotation curve requires the actual matter distribution, environment and readout.
 
-The important claim is not that the framework copied a MOND formula. It is that **a cosmological terminal curvature and a static geometrical response are proposed to determine the galactic acceleration scale**—subject to their explicit branch conditions.
-
-**Read:** [Paper VI-A](paper.html?paper=Paper6A) · [Cosmological readouts, VI-B](paper.html?paper=Paper6B) · [What must be measured](observables.html).
+**Read.** [Cosmological constant illustrations](visuals-cosmological-constant.html) · [Galaxy rotation illustrations](visuals-mond-rar.html) · [Paper VI-A](paper.html?paper=Paper6A) · [Cosmological readouts, VI-B](paper.html?paper=Paper6B) · [What must be measured](observables.html).
 
 ## What is the scalaron, and why does it matter for inflation?
 
-The scalaron is **not an extra scalar field inserted alongside a gravitational theory**. In a metric *f(R)* theory, it is the additional degree of freedom already present in the nonlinear curvature action. Writing **F = df/dR** makes that degree of freedom explicit. It can influence cosmological expansion, local gravitational response and the terminal curvature behavior without becoming four independent fields.
+In a metric *f(R)* theory, nonlinear gravity has an additional scalar mode called the **scalaron**. The variable **F = df/dR** is one way to describe its response to changing curvature. The scalar mode can affect how the universe expands and how gravity responds locally.
 
-At high curvature, the framework has a **Starobinsky-type R²-dominated comparison regime**. The full action nevertheless retains its running response; it is not globally the simple constant-coefficient formula *R + βR²*. Its proposed cyclic start gives slow-roll readouts near **nₛ ≈ 0.96537** and **r ≈ 0.003422** in the manuscript's conventions.
+At high curvature, the quadratic term of the current G0-D scalar reference dominates. This gives a **Starobinsky-type comparison** on the positive scalar branch. To calculate a physical spectral tilt or tensor fraction requires a starting state and a clock, an expanding history, and the pertinent perturbation states.
 
-These numbers are **theoretical slow-roll outputs**. A measured-amplitude test still needs the closed-S³ mode normalization, observed-pivot identification, perturbation transfer and reheating history. The v4.119 [Paper VI-C](paper.html?paper=Paper6C) specifies the conversion from the unit-sphere wavenumber to the physical wavenumber at Hubble crossing. The proposed **complete-cap daughter cosmology** describes the conditional renewal of a constituted geometric structure across a source-exhausted causal domain.
+{{visual:08-inflation-starobinsky-13}}
 
-**Read:** [Paper III-F](paper.html?paper=Paper3F) · [Paper VI-A](paper.html?paper=Paper6A) · [Paper VI-B](paper.html?paper=Paper6B).
+Testing the model against the cosmic microwave background also requires a link from those perturbations to the sky we observe. This uses the physical scale of the mode, its normalization, the reheating and radiation history, and the transfer to the observer. [Paper VI-C](paper.html?paper=Paper6C) specifies how to convert the unit-sphere wavenumber to a physical wavenumber at Hubble crossing.
+
+The earlier cyclic parent-to-daughter interpretation was deprecated in framework v4.015. Its starting conditions and reported numerical readouts belong to the historical comparison.
+
+**Read.** [Scalaron illustrations](visuals-scalaron.html) · [Inflation and observation illustrations](visuals-inflation-starobinsky.html) · [Paper III-F](paper.html?paper=Paper3F) · [Paper VI-A](paper.html?paper=Paper6A) · [Paper VI-B](paper.html?paper=Paper6B).
 
 ## Why are there three generations of matter?
 
@@ -127,31 +125,31 @@ The framework separates two geometrically different uses of the number three. On
 
 **G ≅ ℂ[ℤ₃] ≅ ℂ³.**
 
-The gauge representation acts alike on each of those three family slots. That offers a structural explanation for **three copies of a common kind of particle representation** within the minimal native carrier. It does *not* say that the three copies have identical masses: the family coefficient algebra contains more structure.
+The gauge operations act the same way on each slot. This explains why the specified minimal carrier has **three copies of the same kind of particle representation**. The allowed mass and mixing operators also act on a separate family coefficient algebra.
 
-Nor is this a theorem that no conceivable enlarged theory could have a fourth family. The exact claim is about the **minimal carrier and the incidence/selection rules actually constituted in the framework**. Producing the observed family masses and mixing angles still needs the physical source and current readouts.
+The result applies to the minimal carrier and the selection rules of the construction. Producing the observed family masses and mixing angles still needs the physical source and current readouts.
 
-**Read:** [Paper V-A](paper.html?paper=Paper5A) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C).
+**Read.** [Three-generations illustrations](visuals-three-generations.html) · [Paper V-A](paper.html?paper=Paper5A) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C).
 
 ## Why do particle mass expressions contain square roots?
 
-A square root can have an operator meaning rather than being a numerical decoration. If **P** is a rank-*d* projector, the framework's Hilbert–Schmidt construction gives an operator magnitude **√d**. The corresponding inverse operation gives **1/√d**. Which operation is used matters.
+A **projector** keeps selected directions in a space of states. If it keeps **d** independent directions, its Hilbert–Schmidt magnitude is **√d**. The inverse of that magnitude is **1/√d**.
 
 For example, **√7 + √9** is the sum of two support magnitudes, while **√(7 + 9) = 4** is the magnitude of one combined rank-16 support. Those are not interchangeable. The heavy-particle construction uses typed geometric operations, including a rank-17 completion associated with the Higgs readout.
 
-The next step is harder: **a dimensionless operator magnitude is not automatically a measured rest mass or resonance pole**. Raw hierarchy coordinates, finite overlap corrections, source normalization, running quark-mass conventions and scattering-pole definitions must all be treated in their own domains. The papers explicitly distinguish diagnostic near-measurement comparisons from selected absolute branches whose numbers do not coincide.
+Turning a dimensionless magnitude into a measured mass requires a scale, a physical source and a definition of the quantity being compared. The historic finite charged-lepton entries are diagnostics of the operator supports. Quark comparisons require conversion to the reported scale and mass convention.
 
-**Read:** [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C) · [Recorded proof obligations](research.html?type=obligations).
+**Read.** [Mass-operator illustrations](visuals-mass-operators.html) · [Calibration and comparisons](visuals-input-ledger.html) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C) · [Recorded proof obligations](research.html?type=obligations).
 
 ## What does the electroweak construction explain—and what is still a test?
 
-In the native electroweak construction, an occurring geometric source defines which gauge directions act nontrivially upon it. On the specified positive-kinetic branch, the **electromagnetic direction remains in the kernel**, and the electroweak mass Gram has **rank three**. This corresponds structurally to two charged W directions and one neutral massive direction, while the photon direction remains null.
+The electroweak construction asks how four gauge directions respond to the geometric source. On the stated positive-kinetic branch, the response has rank three. Two charged directions and one neutral direction have a mass response, and the electromagnetic direction has zero mass response.
 
-This geometric result **does not require independently choosing a nonzero scalar vacuum magnitude to select the gauge kernel**. But it is not yet the same statement as reproducing the measured **W and Z pole masses**, the Fermi constant **G_F**, or every **Higgs coupling and decay rate**. Those involve normalizations, states, currents and physical scattering or decay calculations.
+The source geometry and kinetic metric fix the surviving direction on that branch. Predicting measured W and Z pole masses, the Fermi constant **G_F**, or Higgs decay rates requires the normalized action, physical states and currents, and a calculation for each process.
 
-A useful standard for the website is: **show the exact geometric kernel, then state separately the experiment that tests its physical realization**.
+{{visual:14-observable-electroweak-scale-06}}
 
-**Read:** [Paper V-A](paper.html?paper=Paper5A) · [Paper V-C](paper.html?paper=Paper5C) · [Observable tests](observables.html).
+**Read.** [Electroweak geometry illustrations](visuals-electroweak-geometry.html) · [Measuring the electroweak scale](visuals-observable-electroweak-scale.html) · [Paper V-A](paper.html?paper=Paper5A) · [Paper V-C](paper.html?paper=Paper5C) · [Observable tests](observables.html).
 
 ## What would make these explanations physical predictions?
 
@@ -168,11 +166,11 @@ For direct inspection use the [31 primary papers](papers.html), [source-label an
 
 ---
 
-*Editorial provenance. This guide adapts **Paper00-XPosts-v1_12** (15 threads, 149 short posts). Its original manuscript references used **PapersMinimal v3.077**. The links now point to the **v4.119 author edition**.*
+*Editorial provenance. This guide draws on **Paper00-XPosts-v1_13** and the **v4.119 author edition**. [Browse all 14 current visual threads](visuals.html).*
 
 
 ## How does the Hurwitz core connect particles and hadrons?
 
 The complete binary octahedral normalizer **2O** has 48 unit quaternions and is used as the **working elementary-particle response carrier** in the current spectrum paper. The binary icosahedral **2I** has 120 elements—the vertices of the regular **600-cell**—and supplies a separate five-core geometry for hadron-source and spectral comparisons. Both retain the 24-element Hurwitz **2T** subgroup, but **2O is not a subgroup of 2I**.
 
-Read the illustrated [2O/2I matter geometry guide](matter.html) for the explicit 48 = (8 + 16) + (6 + 12 + 6) support, all three Hurwitz particle-split diagrams, the finite baryon-source results and the physical-decay obligations.
+The [2O particle-carrier illustrations](visuals-particle-carrier.html) start with all 48 points, then show the heavy core, middle response and light interface. The [2O/2I matter geometry guide](matter.html) follows the finite baryon-source results and what remains to predict physical decay rates.

@@ -1,12 +1,14 @@
 # A route through the geometry
 
-The papers are not best read as 31 isolated PDFs. They form a dependency programme. These routes offer an entry point based on the question you want to answer. Each route moves from **the relevant geometric object** toward **the observable it is supposed to explain**.
+Choose a question and follow it from geometry to what you would measure. The [illustrated introduction](start.html) gives the big picture, and the [visual guide](visuals.html) lets you explore a topic before opening the papers.
 
 ## 1. Why a three-sphere?
 
 Begin with the compact three-sphere, its symmetries, and the Hopf fibration. The important distinction is between a **mathematically available structure** and a **physically selected carrier**. [Paper I–A](paper.html?paper=Paper1A) develops the mathematical geometry; [Paper I–B](paper.html?paper=Paper1B) introduces exceptional finite symmetries; [Paper II–A](paper.html?paper=Paper2A) states the constitutional principles; [Paper II–B](paper.html?paper=Paper2B) handles the momentum-carrier selection.
 
 **Question to track:** which finite structure is selected and under which exact hypotheses?
+
+[See how circles link in the Hopf fibration](visuals-reciprocal-geometry.html#04-reciprocal-geometry-02).
 
 ## 2. Why position and momentum belong together
 
@@ -25,6 +27,8 @@ An operator spectrum is not a history. A physical explanation needs an action, a
 The matter sequence asks how charge, chirality, gauge roles, family structure and masses arise. Read [Paper V–A](paper.html?paper=Paper5A), [Paper V–B](paper.html?paper=Paper5B), and [Paper V–C](paper.html?paper=Paper5C). Pair these with [Paper IV–B](paper.html?paper=Paper4B) when a propagating physical pole is the target.
 
 **Question to track:** which geometric source is the physically occurring one, and how would it produce a measurable pole or mass?
+
+[See the 48-point carrier and its three response diagrams](visuals-particle-carrier.html).
 
 ## 5. What decides decay channels and lifetimes?
 

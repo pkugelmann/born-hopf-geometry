@@ -6,6 +6,8 @@ Edit the sources in `content/`. The renderer regenerates the HTML pages in `docs
 | --- | --- |
 | `site.json` | Homepage heading, introductory paragraph, concept cards and research path |
 | `home.md` | Homepage narrative |
+| `start.md` | Illustrated introduction |
+| `visuals.json` | Author-supplied visual topics, image paths, captions, descriptions and checksums |
 | `matter.md` | Illustrated 2O/2I and hadron-source guide; its equations, source links and captions can be edited independently |
 | `ideas.md` | Question-led introductions adapted from the X-post series; all scientific claims and source links are editable |
 | `framework.md` | Main plain-language technical explanation |
@@ -15,9 +17,11 @@ Edit the sources in `content/`. The renderer regenerates the HTML pages in `docs
 | `glossary.md` | Definition of terms for scientifically curious readers |
 | `protocols/*.md` | Original verification protocol sources (not rewritten by website editing) |
 
+Place `{{visual:13-particle-carrier-01}}` on its own line in an explanation to reuse a visual and its text from `visuals.json`. The original PNGs live in `docs/figures/xposts/`. Each topic page retains the card’s readable caption and links to the full-size image.
+
 The **2O/2I matter geometry** page is generated from `content/matter.md`, with images in `docs/figures/`. The 600-cell illustration can be recreated with `python scripts/build_polyhedral_figure.py` from the exact Paper I-B quaternions.
 
-The **Key ideas** page is generated directly from `content/ideas.md`. Headings become browseable anchors automatically. Three source-provided Hurwitz particle-split PNGs are included in `docs/figures/` with the original attribution and a clear diagnostic-vs-physical-reading note. The other X-post images remain outside the repository.
+The **Key ideas** page is generated directly from `content/ideas.md`. Headings become browseable anchors automatically. The **Visual guide** groups the supplied v1.13 cards by topic, with the original captions and separate long descriptions for the particle diagrams.
 
 The paper catalog, audit browser, source anchors, geometry network, PDF series and archive downloads are generated from the versioned inputs by `scripts/refresh_framework.py`.
 
