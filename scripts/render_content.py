@@ -131,7 +131,7 @@ def visual_figure(card, *, inline=False):
     return f'''<figure class="learning-figure{' inline-figure' if inline else ''}">
 {visual_image(card, alt)}
 <figcaption>{f'<strong>{E(title)}</strong>' if inline else ''}{visual_text(card['text'])}{details}
-<a class="visual-original" href="{E(card['src'])}" aria-label="Open full-size image for {E(title)}">Open full-size image <span aria-hidden="true">↗</span></a>
+<a class="visual-original" href="{E(card['src'])}" aria-label="Open original image for {E(title)}">Open image file <span aria-hidden="true">↗</span></a>
 </figcaption></figure>'''
 
 
@@ -202,8 +202,8 @@ def home_visuals():
     ]
     teasers = []
     for card_id, title, description in picks:
-        topic, card = CARDS[card_id]
-        teasers.append(f'<a class="visual-teaser" href="visuals-{E(topic)}.html#{E(card_id)}">'
+        _, card = CARDS[card_id]
+        teasers.append(f'<a class="visual-teaser" href="visuals.html#{E(card_id)}">'
                        f'{visual_image(card)}<div><h3>{E(title)}</h3><p>{E(description)}</p></div></a>')
     return f'''<section class="section section-alt" aria-labelledby="home-visuals"><div class="container">
 <div class="section-head"><h2 id="home-visuals">See the ideas in pictures</h2><p>Each image has a readable text version. Follow it to the full explanation and related papers.</p></div>
@@ -305,38 +305,49 @@ TOPIC_READING = {
 }
 
 
+def visual_series(topic, heading_level):
+    cards = []
+    for card in topic['cards']:
+        title = ' '.join(card['title'].split())
+        cards.append(f'<article id="{E(card["id"])}" style="--card-width:{int(card["width"])}px"><h{heading_level}>{E(title)}</h{heading_level}>'
+                     f'{visual_figure(card)}</article>')
+    return f'<div class="visual-series">{"".join(cards)}</div>'
+
+
 def render_visuals():
     groups = []
+    sections = []
     for label, slugs in VISUAL_GROUPS:
         links = []
         for key in slugs:
             topic = TOPICS[key]
-            links.append(f'<a href="visuals-{E(key)}.html"><strong>{E(topic["title"])}</strong>'
-                         f'<p>{E(topic["summary"])}</p></a>')
-        groups.append(f'<section class="visual-topic-group"><h2>{E(label)}</h2>'
-                      f'<div class="visual-topic-list">{"".join(links)}</div></section>')
-    description = f'{len(CARDS)} illustrated cards on {len(TOPICS)} topics, with readable captions, full-size images and links to the research.'
-    main = page_hero('Born–Hopf Geometry', 'Visual guide', description)
-    main += f'''<div class="container page-section">
-<p class="notice">New to the programme? <a href="start.html">Start with the illustrated introduction</a>. The author’s cards are from {E(VISUALS['series'])}, prepared for the {E(VISUALS['edition'])} edition.</p>
-{''.join(groups)}</div>'''
-    (DOC/'visuals.html').write_text(shell('Visual guide', main, 'visuals', description), encoding='utf-8')
+            title = topic['title']
+            intro = TOPIC_CONTEXT.get(key, topic['summary'])
+            reading, href = TOPIC_READING[key]
+            resources = f'<a href="{E(href)}">{E(reading)}</a>'
+            if key == 'particle-carrier':
+                resources += f'<a href="{E(VISUALS["massTable"]["src"])}" download>Mass comparison data (CSV)</a>'
+            links.append(f'<li><a href="#{E(key)}">{E(title)}</a></li>')
+            sections.append(f'''<section id="{E(key)}" class="visual-topic" tabindex="-1" aria-labelledby="{E(key)}-title">
+<header class="visual-topic-intro"><h2 id="{E(key)}-title">{E(title)}</h2><p>{E(intro)}</p>
+<div class="reader-links">{resources}</div></header>
+{visual_series(topic, 3)}<a class="visual-back" href="#visual-topics">Back to topics ↑</a></section>''')
 
-    for key, topic in TOPICS.items():
-        intro = TOPIC_CONTEXT.get(key, topic['summary'])
-        reading, href = TOPIC_READING[key]
-        resources = f'<a href="visuals.html">All visual topics</a><a href="{E(href)}">{E(reading)}</a>'
-        if key == 'particle-carrier':
-            resources += f'<a href="{E(VISUALS["massTable"]["src"])}" download>Mass comparison data (CSV)</a>'
-        cards = []
-        for card in topic['cards']:
-            title = ' '.join(card['title'].split())
-            cards.append(f'<article id="{E(card["id"])}"><h2>{E(title)}</h2>{visual_figure(card)}</article>')
-        main = f'''<section class="page-hero reader-hero"><div class="container"><h1>{E(topic['title'])}</h1><p>{E(intro)}</p>
-<nav class="reader-links" aria-label="Related reading">{resources}</nav></div></section>
-<div class="container page-section visual-series">{''.join(cards)}</div>'''
-        page = f'visuals-{key}.html'
-        (DOC/page).write_text(shell(topic['title'], main, 'visuals', intro, page=page), encoding='utf-8')
+            # Keep previous links to individual topics and card anchors usable.
+            page = f'visuals-{key}.html'
+            topic_main = f'''<section class="page-hero"><div class="container"><h1>{E(title)}</h1><p>{E(intro)}</p>
+<nav class="reader-links" aria-label="Related reading"><a href="visuals.html#visual-topics">All visual topics</a>{resources}</nav></div></section>
+<div class="visual-gallery page-section">{visual_series(topic, 2)}</div>'''
+            (DOC/page).write_text(shell(title, topic_main, 'visuals', intro, page=page), encoding='utf-8')
+
+        groups.append(f'<div><h2>{E(label)}</h2><ul>{"".join(links)}</ul></div>')
+
+    description = f'All {len(CARDS)} cards from the {VISUALS["edition"]} visual series. Scroll through the images below or jump to a topic.'
+    main = f'''<section class="page-hero visuals-overview"><div class="container"><h1>Visual guide</h1><p>{E(description)}</p>
+<a class="visual-first" href="#visual-cards">Jump to the cards ↓</a>
+<nav id="visual-topics" class="visual-topic-list" tabindex="-1" aria-label="Visual topics">{''.join(groups)}</nav></div></section>
+<div id="visual-cards" class="visual-gallery page-section" tabindex="-1">{''.join(sections)}</div>'''
+    (DOC/'visuals.html').write_text(shell('Visual guide', main, 'visuals', description), encoding='utf-8')
 
 
 def historical_material(papers):

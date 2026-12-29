@@ -23,7 +23,7 @@ The v4.119 production record covers the revised manuscripts, source anchors and 
 ## Read and browse
 
 - [Start here](https://pkugelmann.github.io/born-hopf-geometry/start.html) — a plain-language introduction with examples from geometry and particle physics.
-- [Visual guide](https://pkugelmann.github.io/born-hopf-geometry/visuals.html) — 132 cards across 14 topics, with readable captions and links to the research.
+- [Visual guide](https://pkugelmann.github.io/born-hopf-geometry/visuals.html) — all 132 cards on one page, with topic jumps, readable captions and links to the research.
 - [Framework explained](https://pkugelmann.github.io/born-hopf-geometry/framework.html) — from G0/GP1–3 to S³, FLAC, dynamics, particles, gravity and QCD.
 - [Guided reading paths](https://pkugelmann.github.io/born-hopf-geometry/pathways.html) — follow a question to the relevant proofs and physical bridges.
 - [Search the research index](https://pkugelmann.github.io/born-hopf-geometry/research.html) — source labels, inherited graph nodes, recorded issues, archive documents and diagrams.

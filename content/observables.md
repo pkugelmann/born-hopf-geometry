@@ -4,7 +4,7 @@ A physical explanation connects a mathematical model to a quantity someone can m
 
 {{visual:12-input-ledger-01}}
 
-For a quick example, muon decay provides a measured weak-interaction benchmark. To reach it, the framework would have to calculate the decay from its own current and normalization. [See the muon-decay benchmark and the tests that follow](visuals-observable-electroweak-scale.html#14-observable-electroweak-scale-02).
+For a quick example, muon decay provides a measured weak-interaction benchmark. To reach it, the framework would have to calculate the decay from its own current and normalization. [See the muon-decay benchmark and the tests that follow](visuals.html#14-observable-electroweak-scale-02).
 
 ## Particle identity and mass
 
@@ -32,7 +32,7 @@ The gravitational test is not simply whether a curvature expression can be writt
 
 [Paper VI-A](paper.html?paper=Paper6A) uses a specified working action and studies its geometric consequences. The **microscopic action identification and physical Newton-coupling match remain open**. [Paper VI-B](paper.html?paper=Paper6B) contains observational pushforwards on their declared branches and source conditions. Inferring a CMB angular band also requires a source-to-mode map and a sky-transfer map, with physical wavenumber evaluated at Hubble crossing as specified in [Paper VI-C](paper.html?paper=Paper6C).
 
-[See the illustrated path from closed-universe modes to sky measurements](visuals-inflation-starobinsky.html#08-inflation-starobinsky-15).
+[See the illustrated path from closed-universe modes to sky measurements](visuals.html#08-inflation-starobinsky-15).
 
 ## Hadrons, confinement and quantum fields
 

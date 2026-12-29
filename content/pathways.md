@@ -8,7 +8,7 @@ Begin with the compact three-sphere, its symmetries, and the Hopf fibration. The
 
 **Question to track:** which finite structure is selected and under which exact hypotheses?
 
-[See how circles link in the Hopf fibration](visuals-reciprocal-geometry.html#04-reciprocal-geometry-02).
+[See how circles link in the Hopf fibration](visuals.html#04-reciprocal-geometry-02).
 
 ## 2. Why position and momentum belong together
 
@@ -28,7 +28,7 @@ The matter sequence asks how charge, chirality, gauge roles, family structure an
 
 **Question to track:** which geometric source is the physically occurring one, and how would it produce a measurable pole or mass?
 
-[See the 48-point carrier and its three response diagrams](visuals-particle-carrier.html).
+[See the 48-point carrier and its three response diagrams](visuals.html#particle-carrier).
 
 ## 5. What decides decay channels and lifetimes?
 

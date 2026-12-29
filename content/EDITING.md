@@ -17,7 +17,7 @@ Edit the sources in `content/`. The renderer regenerates the HTML pages in `docs
 | `glossary.md` | Definition of terms for scientifically curious readers |
 | `protocols/*.md` | Original verification protocol sources (not rewritten by website editing) |
 
-Place `{{visual:13-particle-carrier-01}}` on its own line in an explanation to reuse a visual and its text from `visuals.json`. The original PNGs live in `docs/figures/xposts/`. Each topic page retains the card’s readable caption and links to the full-size image.
+Place `{{visual:13-particle-carrier-01}}` on its own line in an explanation to reuse a visual and its text from `visuals.json`. The original PNGs live in `docs/figures/xposts/`. The Visual guide displays the original images below a topic overview, with a direct anchor for each topic and card.
 
 The **2O/2I matter geometry** page is generated from `content/matter.md`, with images in `docs/figures/`. The 600-cell illustration can be recreated with `python scripts/build_polyhedral_figure.py` from the exact Paper I-B quaternions.
 

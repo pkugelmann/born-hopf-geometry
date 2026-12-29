@@ -318,8 +318,11 @@ def check_visual_guide():
     cards = [card for topic in topics for card in topic['cards']]
     need(len(slugs) == len(topics), 'Duplicate visual topic')
     need(len({card['id'] for card in cards}) == len(cards), 'Duplicate visual card ID')
-    need((DOC / 'visuals.html').is_file(), 'Missing visual guide index')
+    gallery = (DOC / 'visuals.html').read_text(encoding='utf-8')
     for topic in topics:
+        slug = topic['slug']
+        need(gallery.count(f'id="{slug}"') == 1 and f'href="#{slug}"' in gallery,
+             f'Missing or duplicate gallery topic: {slug}')
         page = DOC / f'visuals-{topic["slug"]}.html'
         need(page.is_file(), f'Missing visual topic page: {topic["slug"]}')
         if page.is_file():
@@ -327,6 +330,9 @@ def check_visual_guide():
             for card in topic['cards']:
                 need(f'id="{card["id"]}"' in markup, f'Missing visual in its published topic: {card["id"]}')
     for card in cards:
+        image = f'src="{card["src"]}" width="{card["width"]}" height="{card["height"]}"'
+        need(gallery.count(f'id="{card["id"]}"') == 1 and gallery.count(image) == 1,
+             f'Missing or duplicate full gallery card: {card["id"]}')
         path = (DOC / card['src']).resolve()
         need(path.parent == asset_dir and path.name == f'{card["id"]}.png', f'Unexpected visual path: {card["src"]}')
         need(bool(card['title'].strip() and card['text'].strip() and card['alt'].strip()),

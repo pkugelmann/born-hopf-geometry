@@ -6,7 +6,7 @@ A **three-sphere**, written S³, is a compact, three-dimensional space with no b
 
 {{visual:04-reciprocal-geometry-02}}
 
-[Why the name Born–Hopf?](ideas.html#why-is-it-called-born-hopf-geometry) · [See the geometry and reciprocity illustrations](visuals-reciprocal-geometry.html)
+[Why the name Born–Hopf?](ideas.html#why-is-it-called-born-hopf-geometry) · [See the geometry and reciprocity illustrations](visuals.html#reciprocal-geometry)
 
 ## Follow one example into matter
 
@@ -14,7 +14,7 @@ The programme uses a 24-point configuration called the Hurwitz core and a 48-poi
 
 {{visual:13-particle-carrier-01}}
 
-[Explore the particle diagrams](visuals-particle-carrier.html) · [Read the illustrated matter guide](matter.html)
+[Explore the particle diagrams](visuals.html#particle-carrier) · [Read the illustrated matter guide](matter.html)
 
 ## Ask what would count as evidence
 
@@ -24,10 +24,10 @@ The programme uses a 24-point configuration called the Hurwitz core and a 48-poi
 
 {{visual:12-input-ledger-01}}
 
-[Read the guiding principles](visuals-principles.html) · [See the measurement questions](observables.html)
+[Read the guiding principles](visuals.html#principles) · [See the measurement questions](observables.html)
 
 ## Choose where to go next
 
 - **The main ideas.** Read short explanations of the [flag, hierarchy, particles and gravity](ideas.html).
-- **The visual series.** [Browse the illustrated topics](visuals.html), including a [guide to inflation and its observational tests](visuals-inflation-starobinsky.html).
+- **The visual series.** [Browse the illustrated topics](visuals.html), including a [guide to inflation and its observational tests](visuals.html#inflation-starobinsky).
 - **The technical framework.** Follow the [framework guide](framework.html) to the [papers and historical material](papers.html) and their [verification records](verification.html).

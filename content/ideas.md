@@ -16,7 +16,7 @@ The circles are not separate little objects placed inside ordinary three-dimensi
 
 The framework develops reciprocal operations alongside Hopf geometry. The current Paper I-C derives the Clifford-compatible flag, which it calls **FLAC**, for compatible quantum tests. The names credit Born and Hopf as mathematical inspirations for the programme.
 
-**Explore the sources.** [Geometry and reciprocity illustrations](visuals-reciprocal-geometry.html) · [Hopf geometry, I-A](paper.html?paper=Paper1A) · [FLAC and the projective clock, I-C](paper.html?paper=Paper1C) · [Constitution, II-A](paper.html?paper=Paper2A) · [S³ diagrams](geometry.html).
+**Explore the sources.** [Geometry and reciprocity illustrations](visuals.html#reciprocal-geometry) · [Hopf geometry, I-A](paper.html?paper=Paper1A) · [FLAC and the projective clock, I-C](paper.html?paper=Paper1C) · [Constitution, II-A](paper.html?paper=Paper2A) · [S³ diagrams](geometry.html).
 
 ## Why start with G0 and GP1–GP3?
 
@@ -33,7 +33,7 @@ A practical consequence is that geometry cannot be rewritten after seeing a meas
 
 These are the framework's **axioms**. Their consequences can be proved relative to them; the axioms themselves are not experimental discoveries.
 
-**Read.** [Guiding principles illustrations](visuals-principles.html) · [Paper II-A: Geometric Constitution](paper.html?paper=Paper2A) · [Verification](verification.html).
+**Read.** [Guiding principles illustrations](visuals.html#principles) · [Paper II-A: Geometric Constitution](paper.html?paper=Paper2A) · [Verification](verification.html).
 
 ## What does FLAC describe?
 
@@ -77,7 +77,7 @@ Each step has a curvature and, on the stated energy branch, an energy coordinate
 
 The curvature entries use the earlier primitive-curvature calibration, **Rₚ ≈ 6.09 × 10⁶⁸ m⁻²**, with **C₇ ≈ 2.567 × 10⁻⁵² m⁻²**. The energy column uses the REG₀ shell calibration. An inflationary or reheating event requires a physical history that reaches the corresponding step. A particle mass requires its own operator and physical source.
 
-**Read.** [Seven-step hierarchy illustrations](visuals-hierarchy.html) · [Paper III-C](paper.html?paper=Paper3C) · [Paper V-B](paper.html?paper=Paper5B) · [Paper VI-A](paper.html?paper=Paper6A).
+**Read.** [Seven-step hierarchy illustrations](visuals.html#hierarchy) · [Paper III-C](paper.html?paper=Paper3C) · [Paper V-B](paper.html?paper=Paper5B) · [Paper VI-A](paper.html?paper=Paper6A).
 
 ## Why does the Einstein–Hilbert term make R² gravity natural?
 
@@ -103,7 +103,7 @@ In the earlier **affine Einstein comparison**, the terminal expression was **f�
 
 Here **gᵦ** is the acceleration inferred from visible matter and **gₒᵦₛ** is the radial acceleration to compare with the observations. The relation has the deep-MOND form. The 2016 SPARC benchmark gives a characteristic scale near **1.2 × 10⁻¹⁰ m/s²**. Testing the relation across a galaxy's full rotation curve requires the actual matter distribution, environment and readout.
 
-**Read.** [Cosmological constant illustrations](visuals-cosmological-constant.html) · [Galaxy rotation illustrations](visuals-mond-rar.html) · [Paper VI-A](paper.html?paper=Paper6A) · [Cosmological readouts, VI-B](paper.html?paper=Paper6B) · [What must be measured](observables.html).
+**Read.** [Cosmological constant illustrations](visuals.html#cosmological-constant) · [Galaxy rotation illustrations](visuals.html#mond-rar) · [Paper VI-A](paper.html?paper=Paper6A) · [Cosmological readouts, VI-B](paper.html?paper=Paper6B) · [What must be measured](observables.html).
 
 ## What is the scalaron, and why does it matter for inflation?
 
@@ -117,7 +117,7 @@ Testing the model against the cosmic microwave background also requires a link f
 
 The earlier cyclic parent-to-daughter interpretation was deprecated in framework v4.015. Its starting conditions and reported numerical readouts belong to the historical comparison.
 
-**Read.** [Scalaron illustrations](visuals-scalaron.html) · [Inflation and observation illustrations](visuals-inflation-starobinsky.html) · [Paper III-F](paper.html?paper=Paper3F) · [Paper VI-A](paper.html?paper=Paper6A) · [Paper VI-B](paper.html?paper=Paper6B).
+**Read.** [Scalaron illustrations](visuals.html#scalaron) · [Inflation and observation illustrations](visuals.html#inflation-starobinsky) · [Paper III-F](paper.html?paper=Paper3F) · [Paper VI-A](paper.html?paper=Paper6A) · [Paper VI-B](paper.html?paper=Paper6B).
 
 ## Why are there three generations of matter?
 
@@ -129,7 +129,7 @@ The gauge operations act the same way on each slot. This explains why the specif
 
 The result applies to the minimal carrier and the selection rules of the construction. Producing the observed family masses and mixing angles still needs the physical source and current readouts.
 
-**Read.** [Three-generations illustrations](visuals-three-generations.html) · [Paper V-A](paper.html?paper=Paper5A) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C).
+**Read.** [Three-generations illustrations](visuals.html#three-generations) · [Paper V-A](paper.html?paper=Paper5A) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C).
 
 ## Why do particle mass expressions contain square roots?
 
@@ -139,7 +139,7 @@ For example, **√7 + √9** is the sum of two support magnitudes, while **√(7
 
 Turning a dimensionless magnitude into a measured mass requires a scale, a physical source and a definition of the quantity being compared. The historic finite charged-lepton entries are diagnostics of the operator supports. Quark comparisons require conversion to the reported scale and mass convention.
 
-**Read.** [Mass-operator illustrations](visuals-mass-operators.html) · [Calibration and comparisons](visuals-input-ledger.html) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C) · [Recorded proof obligations](research.html?type=obligations).
+**Read.** [Mass-operator illustrations](visuals.html#mass-operators) · [Calibration and comparisons](visuals.html#input-ledger) · [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C) · [Recorded proof obligations](research.html?type=obligations).
 
 ## What does the electroweak construction explain—and what is still a test?
 
@@ -149,7 +149,7 @@ The source geometry and kinetic metric fix the surviving direction on that branc
 
 {{visual:14-observable-electroweak-scale-06}}
 
-**Read.** [Electroweak geometry illustrations](visuals-electroweak-geometry.html) · [Measuring the electroweak scale](visuals-observable-electroweak-scale.html) · [Paper V-A](paper.html?paper=Paper5A) · [Paper V-C](paper.html?paper=Paper5C) · [Observable tests](observables.html).
+**Read.** [Electroweak geometry illustrations](visuals.html#electroweak-geometry) · [Measuring the electroweak scale](visuals.html#observable-electroweak-scale) · [Paper V-A](paper.html?paper=Paper5A) · [Paper V-C](paper.html?paper=Paper5C) · [Observable tests](observables.html).
 
 ## What would make these explanations physical predictions?
 
@@ -173,4 +173,4 @@ For direct inspection use the [31 primary papers](papers.html), [source-label an
 
 The complete binary octahedral normalizer **2O** has 48 unit quaternions and is used as the **working elementary-particle response carrier** in the current spectrum paper. The binary icosahedral **2I** has 120 elements—the vertices of the regular **600-cell**—and supplies a separate five-core geometry for hadron-source and spectral comparisons. Both retain the 24-element Hurwitz **2T** subgroup, but **2O is not a subgroup of 2I**.
 
-The [2O particle-carrier illustrations](visuals-particle-carrier.html) start with all 48 points, then show the heavy core, middle response and light interface. The [2O/2I matter geometry guide](matter.html) follows the finite baryon-source results and what remains to predict physical decay rates.
+The [2O particle-carrier illustrations](visuals.html#particle-carrier) start with all 48 points, then show the heavy core, middle response and light interface. The [2O/2I matter geometry guide](matter.html) follows the finite baryon-source results and what remains to predict physical decay rates.
