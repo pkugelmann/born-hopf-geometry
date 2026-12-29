@@ -14,9 +14,9 @@ Three statements must be kept separate: **a mathematical structure exists within
 
 The circles are not separate little objects placed inside ordinary three-dimensional space. They are fibres of a precise geometric map; distinct fibres are linked, with absolute linking number one. That structure gives the framework a natural connection, curvature and phase-holonomy geometry.
 
-The framework combines these ideas in an eight-dimensional reciprocal host. The names credit mathematical inspirations; they do not suggest that Born or Hopf proposed this particular physical theory.
+The framework develops reciprocal operations alongside Hopf geometry. The current Paper I-C derives the Clifford-compatible flag, which it calls **FLAC**, for compatible quantum tests. The names credit Born and Hopf as mathematical inspirations for the programme.
 
-**Explore the sources:** [Hopf geometry, I-A](paper.html?paper=Paper1A) · [Reciprocal M₈, I-C](paper.html?paper=Paper1C) · [Constitution, II-A](paper.html?paper=Paper2A) · [S³ diagrams](geometry.html).
+**Explore the sources:** [Hopf geometry, I-A](paper.html?paper=Paper1A) · [FLAC and the projective clock, I-C](paper.html?paper=Paper1C) · [Constitution, II-A](paper.html?paper=Paper2A) · [S³ diagrams](geometry.html).
 
 ## Why start with G0 and GP1–GP3?
 
@@ -35,21 +35,21 @@ These are the framework's **axioms**. Their consequences can be proved relative 
 
 **Source:** [Paper II-A: Geometric Constitution](paper.html?paper=Paper2A) · [Verification](verification.html).
 
-## What is the eight-dimensional M₈?
+## What does FLAC describe?
 
-The compact reciprocal host has four geometric factors:
+A **sharp context** is a set of compatible quantum tests. Paper I-C derives a whole family of such contexts from the protected quaternionic spinor and its rank-one effects. This gives the Clifford-compatible flag **𝓕 = Sp(2)/T²**.
 
-**M₈ = S³ₓ × S³ₚ × S¹ₜ × S¹ᴱ.**
+The reciprocal operation roles supplied by Paper II-C handle the relative comparison of position-like and momentum-like operations. The primitive scalar phase has its own operation circle. A particular application uses the operations and source conditions that supply its observable.
 
-Two three-spheres represent reciprocal position and momentum roles; two circles carry clock and energy-phase roles. The dimension count is **3 + 3 + 1 + 1 = 8**. The level-one momentum representation package lives *on* the momentum sphere; it is not a ninth dimension.
+[Paper III-F](paper.html?paper=Paper3F) treats local mechanics on the **cotangent bundle T\*U** of a suitable reciprocal-position chart U. This bundle carries its canonical local symplectic structure. The dynamics and observable readout still use the applicable source, evolution and calibration.
 
-Why is this useful? Pairing position with momentum gives transformations and comparisons that neither side carries alone. Exchanging the two roles is an involution: performing the exchange twice returns to the starting configuration. Their relative quotient supplies a four-dimensional geometric readout, but it does **not** erase the eight-dimensional source.
+**Read:** [Paper I-C](paper.html?paper=Paper1C) · [Paper II-C](paper.html?paper=Paper2C) · [Paper III-A](paper.html?paper=Paper3A) · [Paper III-F](paper.html?paper=Paper3F).
 
-A subtle point is essential. This compact M₈ **has no global symplectic form** of the usual Hamiltonian kind. That is a topological theorem, not a defect. Ordinary local mechanics is instead described on a **cotangent bundle T\*U** over an appropriate position chart U. Its canonical local symplectic structure is compatible with the global obstruction because the host and the local mechanics readout are different objects.
+## What was the historical M₈ product?
 
-So the proposal is **not** that all of classical and quantum mechanics lives on one ordinary global phase space. The physical dynamics and finite quantum realization enter through further constructions.
+The former Paper I-C studied a compact labelled product **M₈ = S³ₓ × S³ₚ × S¹ₜ × S¹ᴱ**. It paired two three-spheres with separate clock and energy-phase circles. The historical results on this product include its exchange, quotients and the absence of a global symplectic form. They retain the hypotheses of the original product mathematics.
 
-**Read:** [Paper I-C](paper.html?paper=Paper1C) · [Paper III-F](paper.html?paper=Paper3F) · [Paper IV-A](paper.html?paper=Paper4A).
+The framework adopted FLAC for compatible sharp contexts in v3.093. The previous Paper I-C and its references are preserved in [Historical material](papers.html#historical-material).
 
 ## Why does a seven-step hierarchy appear?
 

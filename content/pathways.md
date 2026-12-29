@@ -10,7 +10,7 @@ Begin with the compact three-sphere, its symmetries, and the Hopf fibration. The
 
 ## 2. Why position and momentum belong together
 
-The paired eight-dimensional **M₈** construction is not eight everyday spatial dimensions. It is a reciprocal geometric setting for localization, phases and transport. Read [Paper I–C](paper.html?paper=Paper1C), then [Paper II–C](paper.html?paper=Paper2C) and [Paper II–D](paper.html?paper=Paper2D).
+Start with the **FLAC flag** for compatible sharp tests in [Paper I–C](paper.html?paper=Paper1C). Then follow the reciprocal operation roles, localization and kinematics in [Paper II–C](paper.html?paper=Paper2C) and [Paper II–D](paper.html?paper=Paper2D).
 
 **Question to track:** which measurement limitations and observable kinematics follow from allowed operators, rather than an imposed measurement model?
 

@@ -70,6 +70,10 @@ NAV = [
     ('Verification','verification.html','verification'),
     ('Updates','updates.html','updates'),
 ]
+HEADING_ALIASES = {
+    'ideas.md': {'what-was-the-historical-m8-product': 'what-is-the-eight-dimensional-m8'},
+    'glossary.md': {'historical-reciprocal-product-m8': 'reciprocal-geometry-m8'},
+}
 
 def navbar(active):
     links = []
@@ -84,7 +88,7 @@ def make_footer():
 <p>A geometry-first research programme working from mathematical structures to specific questions about measurable physics.</p>
 <p class="foot-muted">Author: {E(DATA['author'])} · Source snapshot: {E(MANIFEST['snapshotDate'])}</p></div><div>
 <h3>Understand</h3><a href="index.html">Start here</a><a href="framework.html">The framework explained</a><a href="ideas.html">Key ideas in plain language</a><a href="matter.html">2O / 2I: particles &amp; hadrons</a><a href="pathways.html">Reading pathways</a><a href="observables.html">Observable questions</a><a href="updates.html">What changed</a><a href="glossary.html">Key terms</a></div><div>
-<h3>Research archive</h3><a href="research.html">Browse theorem labels &amp; issues</a><a href="papers.html">{PAPER_COUNT} manuscripts</a><a href="geometry.html">Geometry diagrams</a><a href="verification.html">Verification records</a><a href="downloads.html">Downloads &amp; provenance</a><a href="about.html">About &amp; citation</a></div></div>
+<h3>Research archive</h3><a href="research.html">Browse theorem labels &amp; issues</a><a href="papers.html">{PAPER_COUNT} manuscripts</a><a href="papers.html#historical-material">Historical material</a><a href="geometry.html">Geometry diagrams</a><a href="verification.html">Verification records</a><a href="downloads.html">Downloads &amp; provenance</a><a href="about.html">About &amp; citation</a></div></div>
 <div class="container footer-bottom"><span>Author edition {E(PAPER_RELEASE)} · Companion DAG {E(DAG_RELEASE)} and audits {E(AUDIT_RELEASE)}</span><span>Mathematical construction, physical realization, and observation are distinct claims.</span></div></footer>'''
 
 def slug(text):
@@ -105,7 +109,9 @@ def render_markdown(name):
             s=f'{candidate}-{index}';index+=1
         used.add(s)
         if level==2: toc.append((content,s))
-        return f'<h{level} id="{E(s)}">{content}</h{level}>'
+        legacy_id = HEADING_ALIASES.get(name, {}).get(s)
+        legacy_anchor = f'<span id="{E(legacy_id)}" class="heading-alias" aria-hidden="true"></span>' if legacy_id else ''
+        return f'{legacy_anchor}<h{level} id="{E(s)}">{content}</h{level}>'
     output = re.sub(r'<h([123])>(.*?)</h\1>', assign, output, flags=re.S)
     return output, toc
 
@@ -145,7 +151,7 @@ def render_home():
 <a class="btn btn-channel" href="{E(o['video_link']['href'])}"><span class="play-icon" aria-hidden="true"></span>{E(o['video_link']['title'])}</a>
 </div>
 <div class="hero-meta"><span><strong>Author</strong> {E(DATA['author'])}</span><span><strong>Manuscripts</strong> {PAPER_COUNT}</span><span><strong>Author edition</strong> {E(PAPER_RELEASE)}</span></div></div>{ART}</div></div></section>
-<div class="stats"><div class="container stat-grid"><div class="stat"><div class="stat-value">S³</div><div class="stat-label">Compact geometry</div></div><div class="stat"><div class="stat-value">M₈</div><div class="stat-label">Reciprocal construction</div></div><div class="stat"><div class="stat-value">I–VII</div><div class="stat-label">Research series</div></div><div class="stat"><div class="stat-value">31</div><div class="stat-label">Primary manuscripts</div></div></div></div>
+<div class="stats"><div class="container stat-grid"><div class="stat"><div class="stat-value">S³</div><div class="stat-label">Compact geometry</div></div><a class="stat" href="framework.html#reciprocal-geometry"><div class="stat-value">FLAC</div><div class="stat-label">Compatible sharp tests</div></a><div class="stat"><div class="stat-value">I–VII</div><div class="stat-label">Research series</div></div><div class="stat"><div class="stat-value">{PAPER_COUNT}</div><div class="stat-label">Primary manuscripts</div></div></div></div>
 <section class="section section-alt"><div class="container"><div class="eyebrow">Questions that lead into the theory</div><div class="section-head"><h2>Start with what deserves an explanation.</h2><p>Short scientific introductions adapted from the project's 149-post question-led series, with the current papers and status boundaries.</p></div><div class="route-cards">{featured}</div><a class="micro-link" href="ideas.html">Explore all key ideas →</a></div></section>
 <section class="section"><div class="container"><div class="eyebrow">The working idea</div><div class="section-head"><h2>Geometry as a source of constraints.</h2><p>Not a metaphor for physics, but an attempt to make physics follow from operators that geometry allows.</p></div><div class="concept-grid">{concepts}</div></div></section>
 <section class="section section-alt"><div class="container"><div class="eyebrow">The research pathway</div><div class="section-head"><h2>From a relation to a measurable result.</h2><p>Each arrow represents work that must be done, not a result that may simply be assumed.</p></div><div class="path-grid">{path}</div></div></section>
@@ -185,14 +191,54 @@ def replace_other_page_nav_and_footer():
 def page_hero(eyebrow,title,desc):
     return f'<section class="page-hero"><div class="container"><div class="eyebrow">{E(eyebrow)}</div><h1>{E(title)}</h1><p>{E(desc)}</p></div></section>'
 
+
+def historical_material(papers):
+    archive_path = DOC / 'historical' / 'manifest.json'
+    archive = json.loads(archive_path.read_text(encoding='utf-8'))
+    files = {row['kind']: row['path'] for row in archive['files']}
+    edition = archive['record']['deprecatedInFrameworkEdition']
+    retained = [
+        ('Paper1D', '1.113', 84, 'Historical reciprocal-product mathematics'),
+        ('Paper1D', '1.113', 327, 'Historical M₈ mathematical imports'),
+        ('Paper3G', '1.119', 141, 'Historical dynamics comparisons'),
+        ('Paper5D', '1.99', 114, 'Historical numerical comparison ledger'),
+        ('Paper6C', '1.103', 112, 'Historical Laurent action comparisons'),
+        ('Paper7D', '1.110', 92, 'Historical and optional QCD comparisons'),
+    ]
+    links = []
+    for code, version, page, title in retained:
+        paper = papers[code]
+        if paper['pdfVersion'] == version:
+            links.append(f'<li><a href="{E(paper["pdf"])}#page={page}">{E(title)}</a> · {E(paper["label"])}</li>')
+    links = ''.join(links)
+    imports = 'manuscripts/Paper1D-M8MathematicalImports-v1_1.tex'
+    appendix_source = f'<p><a href="{E(imports)}" download>Historical M₈ appendix source ↓</a></p>' if (DOC / imports).is_file() else ''
+    return f'''<section id="historical-material" class="library-section" aria-labelledby="historical-title">
+<h2 id="historical-title">Historical material</h2>
+<div class="download-grid">
+<article class="download-panel"><h3>Reciprocal product and M₈ geometry</h3>
+<p>Former Paper I–C v1.146. The framework deprecated the global product geometry in {E(edition)}. The retained mathematical results apply on their original domain. The current <a href="paper.html?paper=Paper1C">Paper I–C covers FLAC geometry and the projective clock</a>.</p>
+<div class="archive-links"><a href="{E(files['pdf'])}">Original PDF ↗</a><a href="{E(files['source'])}" download>Original LaTeX ↓</a><a href="{E(files['historical-xref'])}" download>Historical cross-references ↓</a><a href="{E(files['deprecation-notice'])}">Deprecation notice ↗</a><a href="historical/manifest.json">Archive checksums ↗</a></div></article>
+<article class="download-panel"><h3>Historical sections in the author edition</h3><ul>{links}</ul>{appendix_source}<p><a href="https://github.com/pkugelmann/born-hopf-geometry/tree/e038eda7c1609c11437721a117515fd23eeace62/docs/manuscripts">Prior public manuscripts (v3.077) ↗</a></p></article>
+</div></section>'''
+
+
 def render_papers():
-    description = f'Search the {PAPER_COUNT} manuscripts in the {PAPER_RELEASE} author edition. Open each complete PDF or inspect its exact LaTeX source.'
-    main = page_hero('Papers I–VII', 'Research manuscript library', description)
-    main += f'''<div class="container page-section">
+    description = f'Browse the {PAPER_COUNT} manuscripts in the {PAPER_RELEASE} author edition and find technical papers, historical comparisons and archived sources.'
+    papers = {paper['code']: paper for paper in MANIFEST['papers']}
+    technical = ''.join(
+        f'<li><a href="paper.html?paper={E(p["code"])}">{E(p["title"])}</a><span>{E(p["label"])} · <a href="{E(p["pdf"])}">PDF ↗</a></span></li>'
+        for p in papers.values() if p['title'].startswith('Technical Material for ')
+    )
+    main = f'''<section class="page-hero"><div class="container"><h1>Research manuscript library</h1><p>{E(description)}</p>
+<nav class="reader-links" aria-label="Library sections"><a href="#current-manuscripts">Current manuscripts</a><a href="#technical-material">Technical Material papers</a><a href="#historical-material">Historical material</a></nav></div></section>
+<div class="container page-section"><section id="current-manuscripts" class="library-section" aria-labelledby="current-title"><h2 id="current-title">Current manuscripts</h2>
 <div class="catalog-tools"><label class="search-box" for="paper-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 5 5"/></svg><input id="paper-search" type="search" placeholder="Search topics, titles or paper codes" autocomplete="off"></label><span class="count-label" id="paper-count" aria-live="polite">{PAPER_COUNT} manuscripts</span></div>
 <div id="paper-filters" class="filter-row" role="group" aria-label="Filter by volume"></div>
 <div id="paper-catalog" class="paper-list" aria-live="polite"></div>
-<p class="muted-small" style="margin-top:26px">The PDFs and sources retain the author edition’s filenames and bytes. <a href="downloads.html">Download complete bundles and checksums</a>.</p></div>'''
+<p class="muted-small" style="margin-top:26px">The PDFs and sources retain the author edition’s filenames and bytes. <a href="downloads.html">Download complete bundles and checksums</a>.</p></section>
+<section id="technical-material" class="library-section" aria-labelledby="technical-title"><h2 id="technical-title">Technical Material papers</h2><ul class="technical-paper-list">{technical}</ul></section>
+{historical_material(papers)}</div>'''
     (DOC/'papers.html').write_text(shell('Manuscripts', main, 'papers', description), encoding='utf-8')
 
 def render_research():

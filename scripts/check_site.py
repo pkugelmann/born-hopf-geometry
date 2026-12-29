@@ -290,12 +290,33 @@ def check_html_links():
     return len(parsed)
 
 
+def check_historical_assets(manifest):
+    historical_dir = DOC / 'historical'
+    history = json.loads((historical_dir / 'manifest.json').read_text(encoding='utf-8'))
+    need(history['schemaVersion'] == 1, 'Unknown historical archive manifest format')
+    reference = history['referenceArchive']
+    if reference['release'] == manifest['parentPapersRelease']:
+        need(reference['sha256'] == manifest['parentPapersSha256'], 'Historical reference archive SHA-256 mismatch')
+    expected_kinds = {'pdf', 'source', 'deprecation-notice', 'historical-xref'}
+    records = history['files']
+    need(len(records) == len(expected_kinds) and {row['kind'] for row in records} == expected_kinds,
+         'Incomplete historical archive inventory')
+    for row in records:
+        path = (DOC / row['path']).resolve()
+        if path.parent != historical_dir or path.name != pathlib.PurePosixPath(row['member']).name:
+            need(False, f'Invalid historical publication path: {row["path"]}')
+            continue
+        need(path.stat().st_size == row['bytes'] and sha(path) == row['sha256'],
+             f'Historical asset bytes differ from the archive: {row["path"]}')
+
+
 def main():
     manifest = json.loads((DOC / 'data/manifest.json').read_text(encoding='utf-8'))
     archives = check_archives(manifest['archives'])
     book, active_anchors = verify_author_edition(manifest, archives)
     canonical_nodes = verify_companions(manifest, archives, book)
     check_indices(manifest, active_anchors, canonical_nodes)
+    check_historical_assets(manifest)
     for visual in manifest.get('newVisuals', []):
         path = DOC / visual['path']
         need(sha(path) == visual['sha256'], f'Visual digest mismatch: {path}')

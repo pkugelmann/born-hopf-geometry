@@ -32,15 +32,13 @@ The exceptional geometries add further structure. The **24-cell** and **600-cell
 
 ## Reciprocal geometry: position and momentum are linked
 
-In conventional notation, position and momentum are often introduced separately and then coupled by a rule. Born–Hopf Geometry examines them together in a reciprocal product, written schematically as
+Born–Hopf Geometry treats position-like and momentum-like roles as distinct operations whose relation can be studied. [Paper II-C](paper.html?paper=Paper2C) constructs these reciprocal operation roles and the geometry of their relative comparison. The primitive scalar phase has its own operation circle, developed in [Paper III-A](paper.html?paper=Paper3A).
 
-**M₈ = (SU(2) × U(1))ₓ × (SU(2) × U(1))ₚ.**
+[Paper I-C](paper.html?paper=Paper1C) derives **FLAC**, the Clifford-compatible flag **𝓕 = Sp(2)/T²**, from a protected quaternionic spinor and its rank-one effects. Each compatible sharp context groups quantum tests that can be used together. The flag describes these contexts and their intrinsic geometry.
 
-Each side has a three-sphere factor and a circle factor, giving eight dimensions in total. The labels *x* and *p* distinguish position-like and momentum-like roles. This is a geometric and operator framework: **M₈ is not a claim that everyday space has eight directly visible spatial dimensions**.
+Localization, phase and transport results use their specified operations, states and sources. A physical prediction also needs the preparation, action and calibration relevant to the observable.
 
-The reciprocal construction gives ways to analyze localization, phases, exchange, transport, curvature and finite coordinates. A familiar question—how precisely can location and momentum be specified together?—becomes a question about actual operators and states of this paired geometry. The papers carefully separate the finite physical carrier from the larger mathematical families used to study or extend it.
-
-*Primary sources:* [Paper I-C](paper.html?paper=Paper1C), [Paper II-C](paper.html?paper=Paper2C), [Paper II-D](paper.html?paper=Paper2D).
+The earlier reciprocal-product construction is available in [Historical material](papers.html#historical-material).
 
 ## Dynamics: geometry must do something
 

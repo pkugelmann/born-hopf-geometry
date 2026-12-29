@@ -23,10 +23,12 @@ The v4.119 production record covers the revised manuscripts, source anchors and 
 ## Read and browse
 
 - [Start](https://pkugelmann.github.io/born-hopf-geometry/) — the research question in clear, technically serious language.
-- [Framework explained](https://pkugelmann.github.io/born-hopf-geometry/framework.html) — from G0/GP1–3 to S³, M₈, dynamics, particles, gravity and QCD.
+- [Framework explained](https://pkugelmann.github.io/born-hopf-geometry/framework.html) — from G0/GP1–3 to S³, FLAC, dynamics, particles, gravity and QCD.
 - [Guided reading paths](https://pkugelmann.github.io/born-hopf-geometry/pathways.html) — follow a question to the relevant proofs and physical bridges.
 - [Search the research index](https://pkugelmann.github.io/born-hopf-geometry/research.html) — source labels, inherited graph nodes, recorded issues, archive documents and diagrams.
 - [31-paper library](https://pkugelmann.github.io/born-hopf-geometry/papers.html) — searchable, each paper viewable as an embedded PDF, with TeX and related audit.
+- [Technical Material papers](https://pkugelmann.github.io/born-hopf-geometry/papers.html#technical-material) — supporting manuscripts for all seven volumes.
+- [Historical material](https://pkugelmann.github.io/born-hopf-geometry/papers.html#historical-material) — the earlier reciprocal-product manuscript and its source record.
 - [Verification](https://pkugelmann.github.io/born-hopf-geometry/verification.html) — source-specific evidence, protocols, formal scope and audit records.
 - [Edition updates](https://pkugelmann.github.io/born-hopf-geometry/updates.html) — manuscript corrections, evidence lineage and open physical requirements.
 - [Downloads](https://pkugelmann.github.io/born-hopf-geometry/downloads.html) — author-edition PDF and source bundles, original research archives and SHA-256 hashes.

@@ -28,7 +28,7 @@
       {
         "index": "02",
         "title": "Position and momentum together",
-        "text": "The framework studies a reciprocal eight-dimensional geometry M₈ built from paired position-like and momentum-like sectors. Their relations, phases and operators are used to formulate physical kinematics.",
+        "text": "Reciprocal operations relate position-like and momentum-like roles. The Clifford-compatible flag, called FLAC, gives the geometry of compatible quantum tests.",
         "href": "framework.html#reciprocal-geometry"
       },
       {
@@ -67,7 +67,7 @@
     "featured_ideas": [
       {
         "title": "Why Born–Hopf?",
-        "text": "Two mathematical ideas—reciprocity and linked Hopf fibres—become a concrete reciprocal geometry.",
+        "text": "See how reciprocity and linked Hopf fibres inform the framework’s geometry and operations.",
         "href": "ideas.html#why-is-it-called-born-hopf-geometry"
       },
       {

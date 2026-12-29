@@ -2,11 +2,12 @@
  const data=window.BH_CATALOG||{papers:[],volumes:[]};
  const $=id=>document.getElementById(id);
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const searchText = value => String(value).normalize('NFKC').replace(/[‐‑‒–—−]/g, '-').toLowerCase();
  const pdf=(p)=>esc(p.pdf),src=(p)=>esc(p.source);
  function renderCatalog(){let root=$('paper-catalog');if(!root)return;let inp=$('paper-search'),tabs=$('paper-filters'),count=$('paper-count');let q=new URLSearchParams(location.search);let vol=q.get('volume')||'all';if(vol!=='all'&&!data.volumes.some(v=>v.key===vol))vol='all';
-  const render=()=>{const term=inp.value.toLowerCase().trim();const list=data.papers.filter(p=>(vol==='all'||p.volume===vol)&&(!term||[p.code,p.label,p.title,p.description,p.volume].join(' ').toLowerCase().includes(term)));
+  const render=()=>{const term=searchText(inp.value).trim();const list=data.papers.filter(p=>(vol==='all'||p.volume===vol)&&(!term||searchText([p.code,p.label,p.title,p.description,p.volume].join(' ')).includes(term)));
    count.textContent=list.length+' of '+data.papers.length+' manuscripts';
-   root.innerHTML=list.length?list.map(p=>`<article class="paper-card"><span class="paper-code">${esc(p.label)} · v${esc(p.pdfVersion)}</span><h3><a href="paper.html?paper=${encodeURIComponent(p.code)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p><div class="paper-foot"><span class="meta">${p.pages} pages</span><span class="links"><a href="${pdf(p)}" target="_blank" rel="noopener">PDF ↗</a><a href="${src(p)}" download>LaTeX ↓</a>${p.audit?`<a href="${esc(p.audit)}">Versioned audit →</a>`:''}</span></div></article>`).join(''):'<div class="empty">No manuscripts match. Try a shorter search or a different volume.</div>';
+   root.innerHTML=list.length?list.map(p=>`<article class="paper-card"><span class="paper-code">${esc(p.label)} · v${esc(p.pdfVersion)}</span><h3><a href="paper.html?paper=${encodeURIComponent(p.code)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p><div class="paper-foot"><span class="meta">${p.pages} pages</span><span class="links"><a href="${pdf(p)}" target="_blank" rel="noopener">PDF ↗</a><a href="${src(p)}" download>LaTeX ↓</a>${p.audit?`<a href="${esc(p.audit)}">Versioned audit →</a>`:''}</span></div></article>`).join(''):'<div class="empty">No current manuscripts match. Try a shorter search, a different volume, or <a class="micro-link" href="#historical-material">browse historical material</a>.</div>';
    [...tabs.querySelectorAll('button')].forEach(b=>{const yes=b.dataset.volume===vol;b.classList.toggle('active',yes);b.setAttribute('aria-pressed',String(yes))});
   };
   tabs.innerHTML=[{key:'all',title:'All volumes'},...data.volumes].map(v=>`<button class="filter-pill" data-volume="${esc(v.key)}" aria-pressed="false">${v.key==='all'?'All volumes':'Volume '+esc(v.key)}</button>`).join('');

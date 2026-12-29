@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "archive": {
+    "name": "Paper00-PapersMinimal-v4_107.zip",
+    "release": "v4_107",
+    "bytes": 112247562,
+    "sha256": "e9204ee07a38384d46262a89145cda369a1786cf2772f09a504f38d95b5ea367",
+    "inventoryMember": "Paper00-ReleaseSHA256-v4_107.csv",
+    "inventorySha256": "d63fff3340b2e6b66d10ca03845fc2d312e116e9402000f9abb1afccaaf60926"
+  },
+  "referenceArchive": {
+    "name": "Paper00-PapersMinimal-v4_118.zip",
+    "release": "v4_118",
+    "sha256": "393027ef9ded2323d6f6de92369877540a148d45685c45740ea42f2b43ce18b4",
+    "manifestMember": "Paper00-CurrentSourceManifest-v4_118.json",
+    "manifestSha256": "245db7cc805487968d50038d71ec8e46278e6ea44a6ab59b648f382689f5ec10",
+    "manifestKey": "external_archival_reference_index",
+    "historicalLabelCount": 50
+  },
+  "record": {
+    "id": "Paper1C-M8Geometry-v1_146",
+    "status": "deprecated-reference-owner",
+    "formerFrameworkEdition": "v3.092",
+    "deprecatedInFrameworkEdition": "v3.093",
+    "currentPaper": "Paper1C"
+  },
+  "files": [
+    {
+      "kind": "pdf",
+      "path": "historical/Paper1C-M8Geometry-v1_146.pdf",
+      "member": "deprecated/Paper1C-M8Geometry-v1_146.pdf",
+      "bytes": 2394016,
+      "sha256": "5207f1b6015c0a9a449c9c047cdc2e4612e281c330ef6c52256441e393fcf644"
+    },
+    {
+      "kind": "source",
+      "path": "historical/Paper1C-M8Geometry-v1_146.tex",
+      "member": "deprecated/Paper1C-M8Geometry-v1_146.tex",
+      "bytes": 1237687,
+      "sha256": "be135865467120cb8d98c81f688a2ece0c3ff34592a796e69e40d709f4b95f3f"
+    },
+    {
+      "kind": "deprecation-notice",
+      "path": "historical/README-M8-deprecation.txt",
+      "member": "deprecated/README-M8-deprecation.txt",
+      "bytes": 631,
+      "sha256": "32ff996d247565663d2b78a2f90526b352968400f335de393cddc03212bdbcdd"
+    },
+    {
+      "kind": "historical-xref",
+      "path": "historical/Paper1C-M8Geometry-v1_146-HistoricalOnly.aux",
+      "member": "xref/Paper1C-M8Geometry-v1_146-HistoricalOnly.aux",
+      "bytes": 256606,
+      "sha256": "a14c5bc048260c3537e303d3fdaf39a2dd09f40b36d57c54690655bbc029ebbe"
+    }
+  ]
+}

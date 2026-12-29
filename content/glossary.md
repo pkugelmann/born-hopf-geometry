@@ -22,9 +22,13 @@ Highly symmetric regular four-dimensional polytopes. The 24-cell has 24 vertices
 
 An algebra designed to represent geometric products and spinorial structures. The framework uses Clifford-related grading and hierarchy to organize finite carriers and candidate dynamical terms.
 
-## Reciprocal geometry (M₈)
+## FLAC compatible-context geometry
 
-An eight-dimensional product with paired position-like and momentum-like roles, each containing an SU(2) factor and a U(1) circle factor. The eight-dimensional description concerns geometric and operator structure, not eight ordinary visible spatial coordinates.
+The Clifford-compatible flag **𝓕 = Sp(2)/T²** derived in [Paper I-C](paper.html?paper=Paper1C). It parametrizes compatible sets of sharp quantum tests. Reciprocal operations and the primitive scalar phase have their respective constructions in Papers II-C and III-A.
+
+## Historical reciprocal product (M₈)
+
+The compact labelled product of two three-spheres and two circles studied in the former Paper I-C. Its mathematical results apply to the original product and are retained in [Historical material](papers.html#historical-material).
 
 ## Representation / carrier
 
