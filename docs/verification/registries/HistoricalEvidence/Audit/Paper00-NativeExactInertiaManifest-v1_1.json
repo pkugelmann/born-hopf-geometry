@@ -1,0 +1,220 @@
+{
+  "format": "Native exact inertia certificate v1.1",
+  "replay": "python3 Paper00-NativeExactInertiaChecks-v1_1.py --replay",
+  "repair_phase05_replay": "python3 Paper00-NativeExactInertiaChecks-v1_1.py --phase 5 --replay",
+  "requires": [
+    "Python3",
+    "NumPy (bounded int64 products)"
+  ],
+  "discovery_only": [
+    "SciPy"
+  ],
+  "repair": {
+    "baseline_manifest": "Paper00-NativeExactInertiaManifest-v1_0.json",
+    "baseline_manifest_sha256": "7a0395df9503afcc55dce2817162034fce7caa43390d47a30b32d0c376a82403",
+    "baseline_missing_payload": "Paper00-NativePhase05DyadicWitness-v1_0.npz",
+    "baseline_missing_payload_bytes": 0,
+    "baseline_missing_payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "active_phase05_payload": "Paper00-NativePhase05DyadicWitness-v1_1.npz",
+    "versioned_replacements": {
+      "Paper00-NativeExactInertiaChecks-v1_0.py": "Paper00-NativeExactInertiaChecks-v1_1.py",
+      "Paper00-NativeExactInertiaResults-v1_0.json": "Paper00-NativeExactInertiaResults-v1_1.json",
+      "Paper00-NativePhase05DyadicWitness-v1_0.npz": "Paper00-NativePhase05DyadicWitness-v1_1.npz",
+      "Paper00-NativePhase05ExactInertia-v1_0.json": "Paper00-NativePhase05ExactInertia-v1_1.json"
+    },
+    "fresh_exact_replay_phases": [
+      5
+    ],
+    "unchanged_inherited_witnesses_verified_by_baseline_hash": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "full_all16_replay_performed_in_this_repair": false,
+    "acceptance_arithmetic_changed": false
+  },
+  "files": [
+    {
+      "filename": "Paper00-NativeExactInertiaChecks-v1_1.py",
+      "bytes": 12430,
+      "sha256": "3bf9fa4f6a47fd71dcbfb727627111dde498895d9ae02470a70718b738786c91"
+    },
+    {
+      "filename": "Paper00-NativeExactInertiaResults-v1_1.json",
+      "bytes": 117685,
+      "sha256": "a8c61783cc5c80fc7fa0ccde8e532d5fff7c0db32937679bc0029be075a53f93"
+    },
+    {
+      "filename": "Paper00-NativePhase00DyadicWitness-v1_0.npz",
+      "bytes": 2461636,
+      "sha256": "6d771db7b87486ff5d288d11d478828f37cf7d4b4ff5cb12939e2be3de058ef1"
+    },
+    {
+      "filename": "Paper00-NativePhase01DyadicWitness-v1_0.npz",
+      "bytes": 2589933,
+      "sha256": "9568045a418064c46c3b850ecd2d270546c904f433c62bbfad76e45acd5270d9"
+    },
+    {
+      "filename": "Paper00-NativePhase02DyadicWitness-v1_0.npz",
+      "bytes": 2585253,
+      "sha256": "c5355fb9af6dcb5119fb9d978559bc6374927a432abdf499ed15ddba062069f6"
+    },
+    {
+      "filename": "Paper00-NativePhase03DyadicWitness-v1_0.npz",
+      "bytes": 2590631,
+      "sha256": "c5ce337c073e27acc3c858fd9bbd63c627bb28498f4be1ae134e80c177e23aa1"
+    },
+    {
+      "filename": "Paper00-NativePhase04DyadicWitness-v1_0.npz",
+      "bytes": 2564683,
+      "sha256": "3c9ca2337228846a5d9ee540c8f131abfbb368fc539b5e7e26b7a9b12f5ff11f"
+    },
+    {
+      "filename": "Paper00-NativePhase05DyadicWitness-v1_1.npz",
+      "bytes": 2592744,
+      "sha256": "d52bfcb927443917702d245f5c3642163e9b04b5a7edce4fe54e33232a47e2dc"
+    },
+    {
+      "filename": "Paper00-NativePhase06DyadicWitness-v1_0.npz",
+      "bytes": 2583219,
+      "sha256": "821a9ae47c1f9171479cef249b4477ce656c7a95040349242662cd9fa904cf97"
+    },
+    {
+      "filename": "Paper00-NativePhase07DyadicWitness-v1_0.npz",
+      "bytes": 2582505,
+      "sha256": "1e2376c7260447b722495a383dc77a0654e01df739857b8b9037addb7a1136ca"
+    },
+    {
+      "filename": "Paper00-NativePhase08DyadicWitness-v1_0.npz",
+      "bytes": 2446174,
+      "sha256": "4f657a2484a19ea191b0f265c7d00807490bc77dd7d832c8112a3d7e285a0ac6"
+    },
+    {
+      "filename": "Paper00-NativePhase09DyadicWitness-v1_0.npz",
+      "bytes": 2582281,
+      "sha256": "c0e26fdd6f1a1a0bb8d9095825c93c4ae4d787cad3c129cc1749d544e0873bd9"
+    },
+    {
+      "filename": "Paper00-NativePhase10DyadicWitness-v1_0.npz",
+      "bytes": 2580987,
+      "sha256": "a5fc5339d015bdfd7a54183c033a991847366cc397e83f7004dbf5447339cc8b"
+    },
+    {
+      "filename": "Paper00-NativePhase11DyadicWitness-v1_0.npz",
+      "bytes": 2591132,
+      "sha256": "2c358d303f6772ff70671b6a3d7b00219c04dc3233bc80589a872bfab98d492b"
+    },
+    {
+      "filename": "Paper00-NativePhase12DyadicWitness-v1_0.npz",
+      "bytes": 2564342,
+      "sha256": "175c1258a1ce1720a5996d7a4a8cddde5d9db32a2e8e447ce43dc9dbee2af8c6"
+    },
+    {
+      "filename": "Paper00-NativePhase13DyadicWitness-v1_0.npz",
+      "bytes": 2590512,
+      "sha256": "1a282617236a2fc708f3d1c1563ab47f1aaf78cf4b3bfabace2cf26f0af00e72"
+    },
+    {
+      "filename": "Paper00-NativePhase14DyadicWitness-v1_0.npz",
+      "bytes": 2584301,
+      "sha256": "6f24dcf54b14936130a7ebb8eedaec498784fa93c1c1d93212c0889f4f020f96"
+    },
+    {
+      "filename": "Paper00-NativePhase15DyadicWitness-v1_0.npz",
+      "bytes": 2592662,
+      "sha256": "ee97c9f206c07728167f08d411705ec08e5cf1050fff3e5b7465512950bd1ee8"
+    },
+    {
+      "filename": "Paper00-NativePhase00ExactInertia-v1_0.json",
+      "bytes": 6212,
+      "sha256": "565d156542f82197820d98f5c23a01c7cb7e2d2e03289815ed4598d1b38ceaae"
+    },
+    {
+      "filename": "Paper00-NativePhase01ExactInertia-v1_0.json",
+      "bytes": 6230,
+      "sha256": "e6781f3c46918f77168ca902c42bf60c1bd89bba21551ac7e48b9f018facf359"
+    },
+    {
+      "filename": "Paper00-NativePhase02ExactInertia-v1_0.json",
+      "bytes": 6231,
+      "sha256": "7d9f351e734bcf45ba5c71c4d683605efcc03aaadbeb2b1b71bb652df7771900"
+    },
+    {
+      "filename": "Paper00-NativePhase03ExactInertia-v1_0.json",
+      "bytes": 6227,
+      "sha256": "64436af89976e4eef74a35f07d06f1ff91d4915cf201a4168a180531ba403e36"
+    },
+    {
+      "filename": "Paper00-NativePhase04ExactInertia-v1_0.json",
+      "bytes": 6203,
+      "sha256": "ec1141c55e59fdb16eaaf20e4abf3b8b1f0025b2e01e1d20a6d6704fda499465"
+    },
+    {
+      "filename": "Paper00-NativePhase05ExactInertia-v1_1.json",
+      "bytes": 6233,
+      "sha256": "dcb17f2f9529a85042fe3f37039115ebcad5b697aeddf1d2b5d33e58f293cc88"
+    },
+    {
+      "filename": "Paper00-NativePhase06ExactInertia-v1_0.json",
+      "bytes": 6229,
+      "sha256": "adb8b54d74d22d5af0dcad4e55efcf2399de1e178e7bf36e9e0ecdb34094db9d"
+    },
+    {
+      "filename": "Paper00-NativePhase07ExactInertia-v1_0.json",
+      "bytes": 6228,
+      "sha256": "4da0105569616b4e65e21390be781dd9252193cfd69adaad75ef81a457094b40"
+    },
+    {
+      "filename": "Paper00-NativePhase08ExactInertia-v1_0.json",
+      "bytes": 6216,
+      "sha256": "7567af3c315fe0bb0ccd09d78e9240b47999c547f2483cf2cb43b6333b024fbe"
+    },
+    {
+      "filename": "Paper00-NativePhase09ExactInertia-v1_0.json",
+      "bytes": 6233,
+      "sha256": "634b80ff8c38a9a9d2a35855ae2755181444973c238fd73d916d6b2436e827e7"
+    },
+    {
+      "filename": "Paper00-NativePhase10ExactInertia-v1_0.json",
+      "bytes": 6232,
+      "sha256": "d014b2daaa772145c765b61f1a19d3f2a08e6a5bb610dac19b8291d684aa1ead"
+    },
+    {
+      "filename": "Paper00-NativePhase11ExactInertia-v1_0.json",
+      "bytes": 6235,
+      "sha256": "5389f7fbce187588d2eafbd84a3add9af9a6fc3d4ab146394a3c153d1b72e234"
+    },
+    {
+      "filename": "Paper00-NativePhase12ExactInertia-v1_0.json",
+      "bytes": 6212,
+      "sha256": "1e3105bcb05ef56f9374430b76a7d3ed9f4929c2ebeabc896b7b8a52b490e713"
+    },
+    {
+      "filename": "Paper00-NativePhase13ExactInertia-v1_0.json",
+      "bytes": 6234,
+      "sha256": "ffb3f8eee72b66f63760337ab036c6445f8ff1bb395538ddd0a6b065c8255a96"
+    },
+    {
+      "filename": "Paper00-NativePhase14ExactInertia-v1_0.json",
+      "bytes": 6232,
+      "sha256": "ca3c4787a5519680b004c5783525dc101afb134cbf49ac3b870c67494d5c4836"
+    },
+    {
+      "filename": "Paper00-NativePhase15ExactInertia-v1_0.json",
+      "bytes": 6241,
+      "sha256": "519db9f51ba87f5f92ba6bab49f2fbf0157f11257b20bf62dfdd8d7a364fa82c"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "source_release": "Paper00-PapersMinimal-v4_118.zip",
+  "source_release_sha256": "393027ef9ded2323d6f6de92369877540a148d45685c45740ea42f2b43ce18b4",
+  "source_manifest_sha256": "245db7cc805487968d50038d71ec8e46278e6ea44a6ab59b648f382689f5ec10",
+  "items": [
+    {
+      "id": "BH-V4114-FLAG-PHYSICAL-INCIDENCE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Identify the actual gauge curvature map and constrained variations before using the geometric metric in physical kinetic work.",
+      "anchors": [
+        "p1c:prop:v4114-flag-curvature-pairing",
+        "p1c:prop:v4114-normal-graph-curvature",
+        "p3f:rem:v4114-flag-curvature-incidence",
+        "p1c:prop:v4116-primitive-projector-metric",
+        "p1c:prop:v4116-transported-mark-clock",
+        "p1c:prop:v4116-common-mark-source-rigidity",
+        "p1c:prop:v4116-marked-curvature-tomography",
+        "p1c:prop:v4116-whole-graph-parent-test",
+        "p1d:prop:v4116-joint-mark-dual",
+        "p1d:prop:v4116-complete-mark-pair",
+        "p3f:prop:v4116-stationary-metric-shape",
+        "p3f:cor:v4116-complete-curvature-receiver",
+        "p3f:prop:v4116-mark-average-cone-obstruction"
+      ],
+      "v4116_closure_test": "Compare actual independent field and cotangent map, g_rec and complete collector Gram in a common generated frame; prove parent curvature, measure and physical occurrence."
+    },
+    {
+      "id": "BH-V4114-PHYSICAL-PHASE-STAGE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Identify the actually consumed preparations, elapsed history and common readout of any proposed represented stage.",
+      "anchors": [
+        "p1c:cor:v4114-full-phase-finite-obstruction",
+        "p2a:cor:v4114-full-phase-capacity",
+        "p1c:prop:v4116-transported-mark-clock",
+        "p1c:prop:v4116-common-mark-source-rigidity",
+        "p3a:prop:v4116-mark-transport-contact"
+      ],
+      "v4116_closure_test": "Use actual preparation and full moving-source energy contact; do not infer independent mark phases."
+    },
+    {
+      "id": "BH-V4114-H17-PHYSICAL-MATCH",
+      "status": "OPEN_INTERFACE",
+      "scope": "Match the physical stationary stiffness, pole and electric normalization using the actual action, contacts and transport if consumed.",
+      "anchors": [
+        "p3f:prop:v4114-charged-trace-bound",
+        "p5c:prop:v4114-h17-electric-bound",
+        "p3f:prop:v4116-joint-neutral-minimum",
+        "p3f:cor:v4116-anisotropic-neutral-threshold"
+      ],
+      "v4116_closure_test": "Derive actual supported scalar tangent, poles, electric/current response; do not substitute rank-169 ambient minimum."
+    },
+    {
+      "id": "BH-V4115-MATERIAL-INCIDENCE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Derive actual generated material variation map and independent normal support; complete constraint reaction or ambient evolution, occupation and reference. No choice from minimum rank alone.",
+      "anchors": [
+        "p1c:prop:v4115-moving-support",
+        "p3f:prop:v4115-two-end-inverse",
+        "p3f:prop:v4115-nonlinear-owner",
+        "p3f:prop:v4115-ambient-minimum",
+        "p3g:prop:v4116-supported-metric-gram",
+        "p3f:prop:v4116-stationary-metric-shape",
+        "p3f:prop:v4116-joint-neutral-minimum",
+        "p3f:cor:v4116-anisotropic-neutral-threshold",
+        "p3f:cor:v4116-complete-curvature-receiver",
+        "p1:prop:v4117-sw-petersen-metric",
+        "p3c:cor:v4117-sw-transported-response-metrics",
+        "p3f:prop:v4117-sw-deformation-response",
+        "p10:prop:v4117-sw-reciprocal-coframe-action",
+        "p3f:prop:v4117-sw-occupied-phase-normal-form",
+        "p10:prop:v4117-sw-history-rank-crossing",
+        "p12:prop:v4117-sw-center-localization-tests",
+        "p4b:prop:v4117-sw-spectral-and-source-guards"
+      ],
+      "v4116_closure_test": "Prove actual independent material variations, normal work, constraint reaction, occupation, reference and full stress.",
+      "v4117_closure_test": "Bind actual material occurrence and independent variations; neither radial nor locked Slater embedding is selected."
+    },
+    {
+      "id": "BH-V4115-CHARGE-PARENT-RECEIVER",
+      "status": "OPEN_INTERFACE",
+      "scope": "Identify actual charge and parent connection, complete Clifford/Gauss receiver, electromagnetic infrared normalization and physical apparatus stress. AB alone does not force extra normal potential.",
+      "anchors": [
+        "p1c:prop:v4115-flag-phase",
+        "p5:prop:v4115-axial-completion",
+        "p5c:prop:v4115-weak-winding",
+        "p13:prop:v4115-winding-current",
+        "p1c:prop:v4116-marked-curvature-tomography",
+        "p5:prop:v4116-faithful-pair-curvature-trace",
+        "p3f:cor:v4116-complete-curvature-receiver",
+        "p5:prop:v4116-finite-exterior-character",
+        "p10:rem:v4116-finite-trace-readout",
+        "p1:prop:v4117-sw-petersen-metric",
+        "p3c:cor:v4117-sw-transported-response-metrics",
+        "p3f:prop:v4117-sw-deformation-response",
+        "p13:prop:v4117-sw-radial-effective-operator",
+        "p10:prop:v4117-sw-exterior-saturation",
+        "p10:prop:v4117-sw-mixed-occupied-source",
+        "p3f:prop:v4117-sw-occupied-phase-normal-form",
+        "p11:prop:v4117-sw-common-hadron-source-response",
+        "p4b:prop:v4117-sw-spectral-and-source-guards"
+      ],
+      "v4116_closure_test": "Supply actual faithful links and full parent/current response; absolute EM normalization and finite-action incidence remain open.",
+      "v4117_closure_test": "Match local static occupied sources and complete normal response to the actual charge/current and history receiver."
+    },
+    {
+      "id": "BH-V4115-TENSOR-PHASE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Resolve inherited GATE-T and independent higher-jet response on actual joint source; no positive tensor replacement or independent projection authorized.",
+      "anchors": [
+        "p3f:prop:rr113-canonical-obstruction",
+        "p3a:prop:v4115-unitary-recurrence",
+        "p3g:rem:v4115-positive-comparison",
+        "p3f:prop:v4116-mark-average-cone-obstruction",
+        "p3f:prop:v4117-sw-deformation-response",
+        "p3f:prop:v4117-sw-occupied-phase-normal-form",
+        "p10:prop:v4117-sw-history-rank-crossing",
+        "p4b:prop:v4117-sw-spectral-and-source-guards"
+      ],
+      "v4116_closure_test": "Retain the complete higher-jet response and stable chronological realization; common-cone check alone does not close GATE-T.",
+      "v4117_closure_test": "Retain determinant-line phase and physical rank-changing transport; auxiliary purification does not select it."
+    },
+    {
+      "id": "BH-V4115-CLOCK-REGULATOR",
+      "status": "OPEN_INTERFACE",
+      "scope": "Actual physical clock and Wilson mass normalization, chiral physical phase, measure and transfer; corrected endpoint anomaly not evaluated.",
+      "anchors": [
+        "p10:prop:v4115-clock-anisotropy",
+        "p1c:prop:v4116-transported-mark-clock",
+        "p3a:prop:v4116-mark-transport-contact",
+        "p3c:cor:v4117-sw-transported-response-metrics",
+        "p10:prop:v4117-sw-corrected-simple-zero",
+        "p10:prop:v4117-sw-exterior-saturation",
+        "p10:prop:v4117-sw-static-source-transfer-tests",
+        "p10:prop:v4117-sw-mixed-occupied-source",
+        "p10:prop:v4117-sw-history-rank-crossing",
+        "p10:prop:v4117-sw-chronological-sign-resolver",
+        "p11:prop:v4117-sw-common-hadron-source-response",
+        "p4b:prop:v4117-sw-spectral-and-source-guards"
+      ],
+      "v4116_closure_test": "Identify physical clock/regulator, chiral phase and transfer.",
+      "v4117_closure_test": "Corrected antiperiodic witness has simple zero mode; static determinant fails declared positive transfer tests. Physical clock and chronological source/measure still required."
+    },
+    {
+      "id": "BH-V4115-REFINEMENT-REFERENCE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Actual compatible metric discretization, boundary domains, quantum reference and complete interacting refinement. Relative vacuum comparison does not fix absolute stress.",
+      "anchors": [
+        "p12:prop:v4115-twisted-complex",
+        "p12:prop:v4115-relative-vacuum",
+        "p4b:prop:v4115-moment-completion",
+        "p10:prop:v4115-link-bank",
+        "p5:prop:v4116-finite-exterior-character",
+        "p10:rem:v4116-finite-trace-readout",
+        "p10:prop:v4117-sw-reciprocal-coframe-action",
+        "p10:prop:v4117-sw-harmonic-gauss-control",
+        "p13:prop:v4117-sw-angular-gauss-spectrum",
+        "p13:prop:v4117-sw-radial-effective-operator",
+        "p13:prop:v4117-sw-signed-car-comparisons",
+        "p10:prop:v4117-sw-corrected-simple-zero",
+        "p10:prop:v4117-sw-static-source-transfer-tests",
+        "p10:prop:v4117-sw-chronological-sign-resolver",
+        "p11:prop:v4117-sw-common-hadron-source-response",
+        "p12:prop:v4117-sw-center-localization-tests",
+        "p4b:prop:v4117-sw-spectral-and-source-guards"
+      ],
+      "v4116_closure_test": "Derive finite-word-to-observable/action map, compatible refinement, boundary, quantum reference and complete interacting response.",
+      "v4117_closure_test": "Match complete signed and gauge spectral domains, reference and boundary refinement; neither Ritz comparisons nor harmonic inverse bounds close the physical spectrum."
+    },
+    {
+      "id": "BH-V4118-OC-CUCS-RAW-INCIDENCE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Derive actual unit-preserving source ownership, order and independent raw first jet (BH-IIA-064-G-0010); do not infer p=U from a round scalar or relaxed null.",
+      "anchors": [
+        "paper2a:prop:v4118-croi-raw-endpoint-test",
+        "paper1c:prop:v4118-croi-ordered-normal",
+        "paper3e:prop:v4118-croi-raw-source-pairing"
+      ],
+      "canonical_condition": false,
+      "condition_discharge": false
+    },
+    {
+      "id": "BH-V4118-OC-TENSOR-COMPLETE-RESPONSE",
+      "status": "OPEN_INTERFACE",
+      "scope": "Derive actual independent metric probe, constraint/reaction and higher moments; retain existing same-detector obstruction. No arbitrary positive completion.",
+      "anchors": [
+        "paper3f:prop:v4118-croi-stationary-source-moments",
+        "paper3f:prop:v4118-croi-tensor-envelope",
+        "paper3g:prop:v4118-croi-tensor-geometric-gram"
+      ],
+      "canonical_condition": false,
+      "condition_discharge": false
+    },
+    {
+      "id": "BH-V4118-OC-CLOCK-ABSOLUTE-TRANSFER",
+      "status": "OPEN_INTERFACE",
+      "scope": "Derive full lifted source-dependent physical transfer, absolute reference, volume, clock and chronological incidence (BH-IIA-064-G-0011).",
+      "anchors": [
+        "paper1c:prop:v4118-croi-clock-dilation-guard",
+        "paper1d:prop:v4118-croi-raw-contact",
+        "paper6a:prop:v4118-croi-opening-clock",
+        "paper2e:prop:v4118-croi-clock-role"
+      ],
+      "canonical_condition": false,
+      "condition_discharge": false
+    },
+    {
+      "id": "BH-V4118-OC-WEAK-CHIRAL-FAMILY",
+      "status": "OPEN_INTERFACE",
+      "scope": "Derive actual family bundle, relative connection, current and rank-changing domains, with complete non-isotropic mixed variation.",
+      "anchors": [
+        "paper3f:prop:v4118-croi-joint-normal-hom",
+        "paper3g:prop:v4118-croi-weak-polar-mismatch",
+        "paper5a:prop:v4118-croi-family-bundle-incidence",
+        "paper5d:prop:v4118-croi-weak-axis-response"
+      ],
+      "canonical_condition": false,
+      "condition_discharge": false
+    },
+    {
+      "id": "BH-V4118-OC-GRAPH-REFERENCE-REFINEMENT",
+      "status": "OPEN_INTERFACE",
+      "scope": "Construct actual compatible quantum domain, material measure, graph and reference, all supported Gauss constraints and transported refinement. Preserve VII gates.",
+      "anchors": [
+        "paper3f:prop:v4118-croi-gauss-normal-square",
+        "paper4b:prop:v4118-croi-source-cyclic",
+        "paper4b:prop:v4118-croi-paired-polar-reference",
+        "paper7a:prop:v4118-croi-gauss-source-domain",
+        "paper7c:prop:v4118-croi-literal-source-escape",
+        "paper7d:prop:v4118-croi-wrong-reference"
+      ],
+      "canonical_condition": false,
+      "condition_discharge": false
+    },
+    {
+      "id": "BH-V4118-OC-PRIMORDIAL-OBSERVABLE-HISTORY",
+      "status": "OPEN_INTERFACE",
+      "scope": "Derive actual primordial occurrence, full coupled tensor/material history and detector; replay conditional basin, no assigned initial state or numerical observable.",
+      "anchors": [
+        "paper6a:prop:v4118-croi-opening-clock",
+        "paper6b:prop:v4118-croi-source-history-tomography",
+        "paper6b:prop:v4118-croi-spectral-frontier-work",
+        "paper6c:prop:v4118-croi-canonical-dilation"
+      ],
+      "canonical_condition": false,
+      "condition_discharge": false
+    },
+    {
+      "id": "BH-V4118-OC-INDEPENDENT-PROOF-REVIEW",
+      "status": "OPEN_INTERFACE",
+      "scope": "Review each new scope and full evidence owner map independently; 591 headings retained only as technical evidence. No physical authorization.",
+      "anchors": [],
+      "canonical_condition": false,
+      "condition_discharge": false
+    }
+  ]
+}

@@ -48,7 +48,7 @@ Geometry can classify possibilities without telling us what happens. To become a
 
 [Paper III](papers.html?volume=III) develops generated dynamics, spectral action constructions, protected hierarchies, running response and gravitational variations. Its hierarchy connects finite representation and Clifford structures to proposed physical scales. Importantly, an allowed mathematical coefficient is not yet an observed coupling: it has to occur in the relevant physical action, with the right normalization and source dependence.
 
-This distinction has practical consequences. The latest [Paper III-F](paper.html?paper=Paper3F) includes conditional gravitational tensor-coefficient comparisons and a deeper treatment of action/source descent. Its release notes explicitly state that the **conditional coefficient comparison is not an observed Newton constant**, and that the microscopic action identification remains an open step.
+[Paper III-F](paper.html?paper=Paper3F) gives conditional gravitational tensor-coefficient comparisons and develops action/source descent. Relating those coefficients to the measured Newton constant requires identifying and normalizing the microscopic action.
 
 ## Quantum states and measurements
 
@@ -70,11 +70,11 @@ The strong-interaction programme uses finite Hurwitz and 24-cell geometry, color
 
 ## Recent finite transition constructions and their limit
 
-The current v3.077 source goes beyond the earlier archive in specific places. It gives an exact *five-core reversible comparison operator* and source-cyclic Schur construction in [Paper I–B](paper.html?paper=Paper1B), strengthens finite reductions for continuous-outcome measurement operators in [Paper II–C](paper.html?paper=Paper2C), and develops axial and baryon-transition comparison tensors in [Papers VII–A and VII–B](papers.html?volume=VII).
+The v4.119 author edition includes an exact *five-core reversible comparison operator* and source-cyclic Schur construction in [Paper I–B](paper.html?paper=Paper1B), finite reductions for continuous-outcome measurement operators in [Paper II–C](paper.html?paper=Paper2C), and axial and baryon-transition comparison tensors in [Papers VII–A and VII–B](papers.html?volume=VII).
 
-These objects matter because they can constrain which *operator strengths* are mathematically compatible with the geometry. Yet the framework itself explicitly distinguishes a reversible finite kernel, a directional source-owned transition and an observed decay. Physical partial widths require a selected current, pole states, appropriate open-channel continuation and absolute normalization. The latest integration does **not** claim those last steps are already complete.
+These constructions constrain which *operator strengths* are mathematically compatible with the geometry. Physical partial widths still require a selected current, pole states, appropriate open-channel continuation and absolute normalization.
 
-*See:* [Current framework additions](updates.html) and [the source-label browser](research.html?type=labels&latest=1).
+*See:* [What changed in v4.119](updates.html) and [the source-label browser](research.html?type=labels).
 
 ## The standard of explanation
 

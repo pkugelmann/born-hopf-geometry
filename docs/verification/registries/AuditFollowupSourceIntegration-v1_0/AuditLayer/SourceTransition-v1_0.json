@@ -1,0 +1,579 @@
+{
+  "release": "v4_108",
+  "paired_dag": "v2_103",
+  "paired_audit": "v1_158",
+  "parent_archives": {
+    "Paper00-PapersMinimal-v4_107.zip": "e9204ee07a38384d46262a89145cda369a1786cf2772f09a504f38d95b5ea367",
+    "Paper00-DAGAtlas-v2_102.zip": "c87e35f3488ba2c78f278e48394d35ae648e71234683073eba0291cf6cd9704c",
+    "Paper00-ProofChainAudits-v1_157.zip": "94075dd8bdf1a825b6d600368b5865ec143a34dc9a124f9ee290b5f9e356dee6"
+  },
+  "source_followup_basis": {
+    "archive": "Paper00-CorpusAuditFollowup-v2_345.zip",
+    "sha256": "75132a49845094c5294da0809db14f95e2f38650e30b7ef399797a3533a4802e",
+    "adjudication_sha256": "5dbe9a6b2771b271729d46fccf48572187dd1392d0520125f75a1d87eda4ebf4",
+    "controls_sha256": "a167797ad8393bb76e63689e4954e6a5fafd58f23188ed50b85475802a14f841",
+    "counts_scope": "v2_345 assessed corpus and admissible scopes"
+  },
+  "current_paper_count": 31,
+  "substantive_owners": [
+    "Paper1D",
+    "Paper7A",
+    "Paper7B",
+    "Paper7C",
+    "Paper7D"
+  ],
+  "source_edits": {
+    "changed": [
+      {
+        "paper": "Paper1A",
+        "before": "Paper1A-Geometry-v5_212.tex",
+        "before_sha256": "4353d73b67d13bd61db12542c3bbd09b32ad1231e143bacd5e2618995fd761e6",
+        "after": "Paper1A-Geometry-v5_213.tex",
+        "after_sha256": "e68058679398a4143eded83a83ea2672b28368cabebd95ff39b2ec90166c5d2b",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper1B",
+        "before": "Paper1B-ExceptionalGeometry-v1_73.tex",
+        "before_sha256": "0d6db9656f3c93e17df1550f5403cb345110340a80986232a0b2e7d235feeeda",
+        "after": "Paper1B-ExceptionalGeometry-v1_74.tex",
+        "after_sha256": "495306b860238ca00dce2c9a073cb4b12f692255fb8bd9fd9a7e1f4340caabd3",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper1C",
+        "before": "Paper1C-FLACGeometry-v1_100.tex",
+        "before_sha256": "653a808ba26375dbdb2e6b56e0749e85fb776dadac24f3695f9dd99e78418797",
+        "after": "Paper1C-FLACGeometry-v1_101.tex",
+        "after_sha256": "4b7543a3c73881e07ec8e38d711e47b934e4ca7e5994503e43f263216121a7a4",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper1D",
+        "before": "Paper1D-TechnicalMaterial-v1_106.tex",
+        "before_sha256": "6abd9dd05bfe5e0619ae68783dcc92afaec1f801ff0bf10e3ec5be130e62e178",
+        "after": "Paper1D-TechnicalMaterial-v1_107.tex",
+        "after_sha256": "11fef2b0c3c3d41c676c1b0232d92e83f773a24f0b502d5b57931a4fe2c60fc7",
+        "scope": "proof_or_claim_revision"
+      },
+      {
+        "paper": "Paper2A",
+        "before": "Paper2A-GeometricConstitution-v3_283.tex",
+        "before_sha256": "26597130d3680f012b752bc6a01cb42c704948fef0769a3159f8ca86b26ffff1",
+        "after": "Paper2A-GeometricConstitution-v3_284.tex",
+        "after_sha256": "5d5075db20d7ce2d373825464bc12febd2398ec5f8c05c58eca3aaf4842bc437",
+        "scope": "release_header_and_archive_reference_portability",
+        "archival_display_references": 2
+      },
+      {
+        "paper": "Paper2B",
+        "before": "Paper2B-MomentumCarrier-v2_179.tex",
+        "before_sha256": "5b6f3a382584106045e591240de457f8680e8e9ca0c356ccb56093fbd2c1c764",
+        "after": "Paper2B-MomentumCarrier-v2_180.tex",
+        "after_sha256": "5be43baec766d38c7ba3d98d9f4b891435d64f352a8aa707ea576e2924a349f4",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper2C",
+        "before": "Paper2C-ReciprocalLocalization-v2_212.tex",
+        "before_sha256": "0a1e38406225e0188aa5791ad62f36f517f3c1c5e9ba17bcb1fca31403214161",
+        "after": "Paper2C-ReciprocalLocalization-v2_213.tex",
+        "after_sha256": "dff9274afa7834428a5e86dffaa7e6403507183378269096fb6303ee3dc5669a",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper2D",
+        "before": "Paper2D-SymmetrySpectra-v2_174.tex",
+        "before_sha256": "13f69731de159ba6b2a5963032a2dc0375f5e6865d5f7cff2891f77db82cbbd0",
+        "after": "Paper2D-SymmetrySpectra-v2_175.tex",
+        "after_sha256": "2cde14d5d3b4f0021875ffeee9d9d5e6f49e7e371ace54fa3870724326fe4f2b",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper2E",
+        "before": "Paper2E-KinematicExports-v3_169.tex",
+        "before_sha256": "8582f8a8589cf20faf0b974be0455249c592f3df8e3b92a61773a8b10fdf6672",
+        "after": "Paper2E-KinematicExports-v3_170.tex",
+        "after_sha256": "d672b795bc34981b60cd32812d17039716b3ac30fed4c9631169bdc3be32f0b7",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper2F",
+        "before": "Paper2F-TechnicalMaterial-v1_103.tex",
+        "before_sha256": "8a65943a372fb0af09bfc827587e07cfa18a269dd0b3b2554476c733b73ace93",
+        "after": "Paper2F-TechnicalMaterial-v1_104.tex",
+        "after_sha256": "ede22ef58c9e9cb37d85f4f72c9ab5fd2a6dfcaf7ab76e85a18c1f884e4bd4ab",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper3A",
+        "before": "Paper3A-GeneratedDynamics-v1_220.tex",
+        "before_sha256": "38dd2dcfb0aa43a88e2788e80a599b298c3fa125286ce9639d47e764ec14ecf9",
+        "after": "Paper3A-GeneratedDynamics-v1_221.tex",
+        "after_sha256": "d620c5e1e8cabd7a541158f706c719a22923a533ca5b027052e3886a8e347c32",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper3B",
+        "before": "Paper3B-SpectralAction-v1_232.tex",
+        "before_sha256": "4dde4be467e4c8066b8d4e171f582730bd0e7ae35c18d0bba26eb4445afd0a1c",
+        "after": "Paper3B-SpectralAction-v1_233.tex",
+        "after_sha256": "4a0c3d5e2bb0822857435e0047039b183c5c4430ce19978d4266b4a2d6512123",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper3C",
+        "before": "Paper3C-ProtectedHierarchy-v1_233.tex",
+        "before_sha256": "727a95d24b0adcddaab78f7ee02257489b17e0483e89e359a1f2ebfd491ab648",
+        "after": "Paper3C-ProtectedHierarchy-v1_234.tex",
+        "after_sha256": "e3db560a6b860e7be08f6f4901100b6a0dbaae5252108be309e2f9b86fb6ab77",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper3D",
+        "before": "Paper3D-RunningResponse-v1_199.tex",
+        "before_sha256": "0dbef69ea97b4087c1c3d06cefb8ec4f9c1627475e960f60417714106140305d",
+        "after": "Paper3D-RunningResponse-v1_200.tex",
+        "after_sha256": "7d71ed477243257e24495e866a947ee4272198f60d48072f9d74a610db177e70",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper3E",
+        "before": "Paper3E-GravityAction-v1_255.tex",
+        "before_sha256": "b4e1e44779c9c3e9f66582de4a4c869d3f21bd6d49958671f8ed6dc3ca9eb3b9",
+        "after": "Paper3E-GravityAction-v1_256.tex",
+        "after_sha256": "c58de474a67ed2a9f6ae7ddbf46ed0d59fa46103d8f16ac07bc5c062e6c545b1",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper3F",
+        "before": "Paper3F-CompleteDynamics-v1_364.tex",
+        "before_sha256": "d50b163e26c546f198ab5cd51515074cb7b2d8d2ec16596f7ac9c57a0b0fc808",
+        "after": "Paper3F-CompleteDynamics-v1_365.tex",
+        "after_sha256": "6eccc965fc61e514c484b6a75233a1b8274c90d71e5b72d9de897e040f4277db",
+        "scope": "release_header_and_archive_reference_portability",
+        "archival_display_references": 5
+      },
+      {
+        "paper": "Paper3G",
+        "before": "Paper3G-TechnicalMaterial-v1_111.tex",
+        "before_sha256": "293bf1196dad0f8a4348ff2dd1b9397494718aa48a510e0e97fbc4e2f57081fa",
+        "after": "Paper3G-TechnicalMaterial-v1_112.tex",
+        "after_sha256": "49cbe6e427d1eb6064980f101d81778f59aac50f44bfa9a7e9f58772ae031c1b",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper4A",
+        "before": "Paper4A-FiniteQuantumMechanics-v4_255.tex",
+        "before_sha256": "3f1d9fc5b28e8f92674b96aa79b1a24bf3101f9b9614b2ab8860f9d246fbd219",
+        "after": "Paper4A-FiniteQuantumMechanics-v4_256.tex",
+        "after_sha256": "7eac4f2eaaef7d1a0fd4c97f096f196e5f09bf9088077affb4890f47ded9d56a",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper4B",
+        "before": "Paper4B-QuantumResponse-v1_113.tex",
+        "before_sha256": "7e75bb2e9b4745d9fd04d7b84eff498235874d657a933010569ba89e61bc131a",
+        "after": "Paper4B-QuantumResponse-v1_114.tex",
+        "after_sha256": "5ceeffe3e8cf68552f708aab99c8ae1eb86712bc9e93308dd9d75ab366258a00",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper4C",
+        "before": "Paper4C-TechnicalMaterial-v1_84.tex",
+        "before_sha256": "89b443ba475c257d9d5efe1fa4a7e0fbfac6544596b00bbd7b6eb89dd2a8c164",
+        "after": "Paper4C-TechnicalMaterial-v1_85.tex",
+        "after_sha256": "5bcc650da3ed59940f8d1e7bc6fe4a11e14318fe6cb320cb34982666e84871d3",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper5A",
+        "before": "Paper5A-FiniteMatterGeometry-v3_266.tex",
+        "before_sha256": "2a1769f0e31f1c77fa89ae4606584c83c9f553cba21cf1e9f5163ed5b97a3b9f",
+        "after": "Paper5A-FiniteMatterGeometry-v3_267.tex",
+        "after_sha256": "8a77728e8edf82feb4c5fa62f1cca21f2df4779547eb4e2f35c168ecc5d73fe8",
+        "scope": "release_header_and_archive_reference_portability",
+        "archival_display_references": 5
+      },
+      {
+        "paper": "Paper5B",
+        "before": "Paper5B-TerminalSpectrum-v5_246.tex",
+        "before_sha256": "761f0e8369d8986821c50afe5ce66a09177b8cf96485c75b93a28bfd96319d62",
+        "after": "Paper5B-TerminalSpectrum-v5_247.tex",
+        "after_sha256": "2c716e32ed0dadb2ba816032ccc9f3d6ba663f8c3702b6bc785e0fea6215c97b",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper5C",
+        "before": "Paper5C-InteractionResponse-v2_243.tex",
+        "before_sha256": "2cd181c2e950a22f9a672786a70d5e7426305cc4ab0f34913c1b6a0ccc4cfbf4",
+        "after": "Paper5C-InteractionResponse-v2_244.tex",
+        "after_sha256": "39b4df84ffa0cb47d57dbc7f5a94b82d7774014ed069414e79d367a7a07f6d35",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper5D",
+        "before": "Paper5D-TechnicalMaterial-v1_95.tex",
+        "before_sha256": "2e3edc8b72018811f8ff2242dd526dfbc90f5812dc0ca158ab0a81f7478d2742",
+        "after": "Paper5D-TechnicalMaterial-v1_96.tex",
+        "after_sha256": "2c5592ca17436e18e23a099847418879cbb3f972c2069366e64ef775fa0b0cc3",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper6A",
+        "before": "Paper6A-GravityCosmology-v2_329.tex",
+        "before_sha256": "26b6caa04cfd079664377b1695884f07992d1832e8e48c351404f97ad9a620d4",
+        "after": "Paper6A-GravityCosmology-v2_330.tex",
+        "after_sha256": "3d00a247ebcee2c853488bb2fa1394af60f65e92e4836b8e9c70be4adebf260b",
+        "scope": "release_header_and_archive_reference_portability",
+        "archival_display_references": 1
+      },
+      {
+        "paper": "Paper6B",
+        "before": "Paper6B-CosmologyReadouts-v1_266.tex",
+        "before_sha256": "ce978f793d8e15d92c896ac8942e6705b63055d4920c412e53ef9fa32c3b0bf2",
+        "after": "Paper6B-CosmologyReadouts-v1_267.tex",
+        "after_sha256": "da1ac779956c9b2780c77594378334c221d1e894f0b866d4cb7d19d15b5ebe8e",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper6C",
+        "before": "Paper6C-TechnicalMaterial-v1_96.tex",
+        "before_sha256": "9bd264735cd7625f22919e56390015ad9aed226c02cc65954a2ae8c4c1397234",
+        "after": "Paper6C-TechnicalMaterial-v1_97.tex",
+        "after_sha256": "f1ef664556530249c75b9ed479febe26e98146c1edf428081ccca07cf3878c96",
+        "scope": "release_header_only"
+      },
+      {
+        "paper": "Paper7A",
+        "before": "Paper7A-QCDKernel-v1_239.tex",
+        "before_sha256": "f667cb64ec1cc0568e895299e4b38a775ab7a3efbb2a7e2c9beaf1250fcbee23",
+        "after": "Paper7A-QCDKernel-v1_240.tex",
+        "after_sha256": "ea9ef3b5c0b4ec4bcb45641204fa99e73cab6b012fcf9546c116cacf81412951",
+        "scope": "proof_or_claim_revision"
+      },
+      {
+        "paper": "Paper7B",
+        "before": "Paper7B-QCDReadouts-v1_215.tex",
+        "before_sha256": "3ee93662ef211c35b9a611933d2cd9a8323b8410038e099c7106877d0f8cea61",
+        "after": "Paper7B-QCDReadouts-v1_216.tex",
+        "after_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "scope": "proof_or_claim_revision"
+      },
+      {
+        "paper": "Paper7C",
+        "before": "Paper7C-ContinuousQFT-v2_249.tex",
+        "before_sha256": "6483fadb6e36afc05f45f14dfd87b1f92e2f3e3c04399d8acc21083f6ad1f36c",
+        "after": "Paper7C-ContinuousQFT-v2_250.tex",
+        "after_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "scope": "proof_or_claim_revision",
+        "archival_display_references": 2
+      },
+      {
+        "paper": "Paper7D",
+        "before": "Paper7D-TechnicalMaterial-v1_104.tex",
+        "before_sha256": "952af2fac6e86806081c4aab25d40cfe6bfaa80593e1a8e3a14d7c293a7f3a8c",
+        "after": "Paper7D-TechnicalMaterial-v1_105.tex",
+        "after_sha256": "66c17a522b46dda7a29194d3a0f301a88bf931a6fa9a4cfdabdd4aed5010df0f",
+        "scope": "proof_or_claim_revision"
+      }
+    ],
+    "previous_labels": 16933,
+    "current_labels": 16938,
+    "new_labels": [
+      "p10:prop:audit108-forward-compression",
+      "p11:prop:audit108-incidence-word",
+      "p11:rem:audit108-scalar-multiplet",
+      "p12:rem:audit108-momentum-ceiling",
+      "p1d:prop:audit108-ordinary-return"
+    ],
+    "archival_display_transitions": [
+      {
+        "paper": "Paper2A",
+        "command": "ref",
+        "historical_label": "p1b:prop:v229-affine-conormal",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper2A",
+        "command": "ref",
+        "historical_label": "p1b:thm:v226-principal-two-types",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper3F",
+        "command": "eqref",
+        "historical_label": "p1b:der:g08:eq-G08-6",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper3F",
+        "command": "eqref",
+        "historical_label": "p1b:der:g08:eq-G08-9",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper3F",
+        "command": "ref",
+        "historical_label": "p1b:thm:g12-double",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper3F",
+        "command": "ref",
+        "historical_label": "p1b:prop:g12-reduction",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper3F",
+        "command": "ref",
+        "historical_label": "p1b:prop:relational-two-forms",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper5A",
+        "command": "ref",
+        "historical_label": "p1b:thm:global-quadratic-line",
+        "occurrences": 3,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper5A",
+        "command": "ref",
+        "historical_label": "p1b:thm:equivariant-flat",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper5A",
+        "command": "ref",
+        "historical_label": "p1b:thm:spin",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper6A",
+        "command": "ref",
+        "historical_label": "p1b:thm:v229-heat-tail",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper7C",
+        "command": "ref",
+        "historical_label": "p1b:prop:v229-cap-moment-rank",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      },
+      {
+        "paper": "Paper7C",
+        "command": "ref",
+        "historical_label": "p1b:thm:v229-heat-tail",
+        "occurrences": 1,
+        "scope": "archival display pointer preserving original label"
+      }
+    ]
+  },
+  "case_migration": [
+    {
+      "followup_claim_id": "p1b:thm:v2170-compatible-four",
+      "current_exact_claim_anchor": null,
+      "current_context_only": {
+        "label": "p1d:prop:ic19-compatible-seeds",
+        "paper": "Paper1D",
+        "source_file": "Paper1D-TechnicalMaterial-v1_107.tex",
+        "source_sha256": "11fef2b0c3c3d41c676c1b0232d92e83f773a24f0b502d5b57931a4fe2c60fc7",
+        "line": 6598
+      },
+      "current_reconstruction": {
+        "label": "p1d:prop:audit108-ordinary-return",
+        "paper": "Paper1D",
+        "source_file": "Paper1D-TechnicalMaterial-v1_107.tex",
+        "source_sha256": "11fef2b0c3c3d41c676c1b0232d92e83f773a24f0b502d5b57931a4fe2c60fc7",
+        "line": 6652
+      },
+      "disposition": "The independent Postnikov route is integrated into the retained mathematical M8 domain in Paper I-D. The historical original Batch 9 identity remains distinct.",
+      "retained_input": "Historical Batch 9 loop identity and coherent boundary identifications have separate operands."
+    },
+    {
+      "followup_claim_id": "p3f:prop:v229-rooted-local-packet",
+      "current_exact_claim_anchor": null,
+      "current_context_only": {
+        "label": "p6a:rem:cucs107-cosmological-source",
+        "paper": "Paper6A",
+        "source_file": "Paper6A-GravityCosmology-v2_330.tex",
+        "source_sha256": "3d00a247ebcee2c853488bb2fa1394af60f65e92e4836b8e9c70be4adebf260b",
+        "line": 18744
+      },
+      "current_reconstruction": null,
+      "disposition": "Historical exact label is outside active v4.107. The CUCS cosmological source is a current context location. The native source/action comparison remains open.",
+      "retained_input": "Actual rooted action and endpoint-constrained metric/source comparison."
+    },
+    {
+      "followup_claim_id": "p3f:prop:v229-radial-schur",
+      "current_exact_claim_anchor": null,
+      "current_context_only": {
+        "label": "p3f:cor:cucs107-radial-reference",
+        "paper": "Paper3F",
+        "source_file": "Paper3F-CompleteDynamics-v1_365.tex",
+        "source_sha256": "6eccc965fc61e514c484b6a75233a1b8274c90d71e5b72d9de897e040f4277db",
+        "line": 31321
+      },
+      "current_reconstruction": null,
+      "disposition": "Historical exact label is outside active v4.107. The active CUCS radial reference has a distinct scope. Full native retarded response remains open.",
+      "retained_input": "Actual rooted frequency blocks and source, or calibrated finite moment packet."
+    },
+    {
+      "followup_claim_id": "p10:thm:v264-twist-two-current-stress-owner",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7A",
+        "source_file": "Paper7A-QCDKernel-v1_240.tex",
+        "source_sha256": "ea9ef3b5c0b4ec4bcb45641204fa99e73cab6b012fcf9546c116cacf81412951",
+        "line": 1456
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p10:prop:audit108-forward-compression",
+        "paper": "Paper7A",
+        "source_file": "Paper7A-QCDKernel-v1_240.tex",
+        "source_sha256": "ea9ef3b5c0b4ec4bcb45641204fa99e73cab6b012fcf9546c116cacf81412951",
+        "line": 1501
+      },
+      "disposition": "The forward operator criterion is proved. Native metric/source pullbacks and the physical translation normalization remain obligations for the application.",
+      "retained_input": "Actual metric stress and twist source joins, complete forward blocks and physical charge measure."
+    },
+    {
+      "followup_claim_id": "p11:thm:native-scalar-response-bridge",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 3697
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p11:rem:audit108-scalar-multiplet",
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 3719
+      },
+      "disposition": "v4.107 already has vacuum subtraction and an isolated branch. The current source adds the degenerate-multiplet qualification.",
+      "retained_input": "Actual shifted mass path, vacuum, branch, connected scalar source and derivative limit."
+    },
+    {
+      "followup_claim_id": "p11:cor:finite-face-incidence-glue-residues",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7D",
+        "source_file": "Paper7D-TechnicalMaterial-v1_105.tex",
+        "source_sha256": "66c17a522b46dda7a29194d3a0f301a88bf931a6fa9a4cfdabdd4aed5010df0f",
+        "line": 2626
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p11:prop:audit108-incidence-word",
+        "paper": "Paper7D",
+        "source_file": "Paper7D-TechnicalMaterial-v1_105.tex",
+        "source_sha256": "66c17a522b46dda7a29194d3a0f301a88bf931a6fa9a4cfdabdd4aed5010df0f",
+        "line": 2662
+      },
+      "disposition": "The particular geometric word is derived on the actual finite graph. Canonical-source identification and Yang–Mills pole projections remain conditional.",
+      "retained_input": "Original normalized triangle word or sufficient specification, pure-glue pole projections for physical use."
+    },
+    {
+      "followup_claim_id": "p11:thm:native-pdf-sum-rules",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 5291
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "v4.107 already requires support, crossing and endpoints. The three vector-current rules and the additional spin-two/translation requirement now have explicit separate imports.",
+      "retained_input": "Actual normalized Wilson operators, split support and moment preservation."
+    },
+    {
+      "followup_claim_id": "p11:thm:native-distribution-amplitude-export",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 5406
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "The source uses the exact leading-twist null projection and matched nonzero axial pole. Process-dependent kernels and native light-ray matching remain obligations.",
+      "retained_input": "Actual visible axial pole and (f_\\pi), kernel matching and process certificates."
+    },
+    {
+      "followup_claim_id": "p12:thm:momentum-rooted-finite-structural-provenance",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 204
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "Retained initial package scope. A broader enriched physical endpoint still requires its actual comparison.",
+      "retained_input": "Any broader actual receiving signature plus its physical realization mapping."
+    },
+    {
+      "followup_claim_id": "p12:def:ym-continuum-obligations",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 3730
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "BH8 is scoped to the declared linear generating family or a matched comparator. Same-phase quantitative inputs remain open.",
+      "retained_input": "Claim-specific actual BH4–BH10 inputs, normalized transfers and local residue controls."
+    },
+    {
+      "followup_claim_id": "p12:thm:main-qft",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 7500
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p12:rem:audit108-momentum-ceiling",
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 7512
+      },
+      "disposition": "The bounded-net implication is preserved. The current source states the exact ordinary boost restriction and the distinct field reconstruction/local resolvent requirements.",
+      "retained_input": "Actual common phase quotient, local generating family, Euclidean transport and corrected field data where consumed."
+    },
+    {
+      "followup_claim_id": "historical-executable-identity",
+      "current_exact_claim_anchor": null,
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "Eight original executable identities remain open. No source receipt adopts a regenerated run as the historical original.",
+      "retained_input": "Eight exact originals or contemporaneous recipes and original authorship bindings."
+    }
+  ],
+  "current_corpus_full_audit_performed": false,
+  "physical_claims_promoted": 0,
+  "constitutional_or_cucs_change": false,
+  "proof_authorizations_added": 0,
+  "legacy_display_source": {
+    "archive": "Paper00-PapersMinimal-v4_107.zip",
+    "file_in_parent": "deprecated/Paper1C-M8Geometry-v1_146.pdf",
+    "label_manifest_in_parent": "xref/Paper1C-M8Geometry-v1_146-HistoricalOnly.aux"
+  }
+}

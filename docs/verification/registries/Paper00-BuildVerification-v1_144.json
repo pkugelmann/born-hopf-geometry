@@ -1,0 +1,329 @@
+{
+  "release": "v4_112",
+  "papers_rebuilt": 31,
+  "build_passes": 3,
+  "filtered_aux_converged": true,
+  "pdf_pages_total": 5497,
+  "named_pdf_destinations": 26764,
+  "links": {
+    "local_explicit_links": 14318,
+    "other_uri_or_action_links": 210,
+    "remote_current_pdf_links": 5631
+  },
+  "broken_local_or_cross_manuscript_targets": 0,
+  "broken_target_records": [],
+  "undefined_latex_references_or_citations": 0,
+  "undefined_records": [],
+  "overfull_boxes_per_pdf_all_source_lines": {
+    "Paper1A": 1,
+    "Paper1B": 1,
+    "Paper1C": 130,
+    "Paper1D": 17,
+    "Paper2A": 1,
+    "Paper2B": 0,
+    "Paper2C": 1,
+    "Paper2D": 0,
+    "Paper2E": 0,
+    "Paper2F": 0,
+    "Paper3A": 0,
+    "Paper3B": 1,
+    "Paper3C": 2,
+    "Paper3D": 0,
+    "Paper3E": 0,
+    "Paper3F": 8,
+    "Paper3G": 4,
+    "Paper4A": 0,
+    "Paper4B": 4,
+    "Paper4C": 0,
+    "Paper5A": 1,
+    "Paper5B": 0,
+    "Paper5C": 3,
+    "Paper5D": 1,
+    "Paper6A": 21,
+    "Paper6B": 4,
+    "Paper6C": 1,
+    "Paper7A": 1,
+    "Paper7B": 0,
+    "Paper7C": 1,
+    "Paper7D": 1
+  },
+  "new_section_overfull_boxes": [],
+  "current_source_labels": 16995,
+  "current_source_labels_present_in_filtered_aux": 16994,
+  "inherited_source_only_labels_without_a_pdf_reference": [
+    "p3f:eq:v2210-lit-schur-control-jets"
+  ],
+  "removed_current_source_labels": [],
+  "new_source_labels": [
+    "p1c:prop:cucs112-loaded-reconstruction",
+    "p3a:prop:cucs112-loaded-cotangent",
+    "p3c:prop:cucs112-balanced-network",
+    "p3f:cor:cucs112-upper-spectral-bound",
+    "p3f:prop:cucs112-material-strength",
+    "p3f:prop:cucs112-reference-defect",
+    "p3f:prop:cucs112-reference-tt-test",
+    "p3f:prop:cucs112-weighted-lapse-test",
+    "p4b:prop:cucs112-angular-retention",
+    "p4b:prop:cucs112-joint-stress-measure",
+    "p4b:prop:cucs112-kinetic-log",
+    "p6c:prop:cucs112-absolute-born-tt"
+  ],
+  "current_source_manifest_sha256": "cf3615225559661e062ebeb45e8727133c5c30be3d21ce9e2d42086d07fd4674",
+  "literal_reference_resolutions": {
+    "ACTIVE": 15550,
+    "HISTORICAL_APPENDIX_ONLY": 23,
+    "ARCHIVAL_EVIDENCE_IN_PINNED_ANCESTOR": 65
+  },
+  "new_unresolved_literal_targets": [],
+  "manuscripts": {
+    "Paper1A": {
+      "paper": "Paper1A",
+      "source_file": "Paper1A-Geometry-v5_214.tex",
+      "source_sha256": "dffc861a182322ffa8e1c78aa1837ddd68203078719e02f092c5385d41beaecd",
+      "pdf": "Paper1A-Geometry-v5_214.pdf",
+      "pdf_sha256": "5120354ef68f6fe4be1915a33ad7252d153cdeb1e11f44160789fb1bed3aaba2",
+      "pdf_pages": 107
+    },
+    "Paper1B": {
+      "paper": "Paper1B",
+      "source_file": "Paper1B-ExceptionalGeometry-v1_75.tex",
+      "source_sha256": "92aeaaa48ce8179bfcd3e8580a7771b7f53c44d3c65185b6b00d5aeb7434063b",
+      "pdf": "Paper1B-ExceptionalGeometry-v1_75.pdf",
+      "pdf_sha256": "3e616f8ddbb10da48b52ea2b52321f4aabc55ebe2c68c093af303e4732f99653",
+      "pdf_pages": 342
+    },
+    "Paper1C": {
+      "paper": "Paper1C",
+      "source_file": "Paper1C-FLACGeometry-v1_105.tex",
+      "source_sha256": "b6a7779c1ec94d3ac254661ee301bcc1a4e39c04dcca4cca008b8b87b75acba9",
+      "pdf": "Paper1C-FLACGeometry-v1_105.pdf",
+      "pdf_sha256": "ccac4db3e09eeccf4d9c7037e479ad523ad13ecbf1ce51b7d807e340692faac6",
+      "pdf_pages": 378
+    },
+    "Paper1D": {
+      "paper": "Paper1D",
+      "source_file": "Paper1D-TechnicalMaterial-v1_109.tex",
+      "source_sha256": "6840134cb45dd69d1b643f8b95522203b7232a4a229ad9ce84d2432856ad1370",
+      "pdf": "Paper1D-TechnicalMaterial-v1_109.pdf",
+      "pdf_sha256": "4dd3e964941da2195b4667ecd3468dfb18a9f650b12938ec4fead023c34bcefe",
+      "pdf_pages": 356
+    },
+    "Paper2A": {
+      "paper": "Paper2A",
+      "source_file": "Paper2A-GeometricConstitution-v3_285.tex",
+      "source_sha256": "2ef468a713c47ea74640d2686b82d82860cfa5a75a4518228fb55681e0bd58a2",
+      "pdf": "Paper2A-GeometricConstitution-v3_285.pdf",
+      "pdf_sha256": "23d8d542764e9d6ab0728bdeb579e0a89816e9c8fc282bc6e7d994c08999bd40",
+      "pdf_pages": 207
+    },
+    "Paper2B": {
+      "paper": "Paper2B",
+      "source_file": "Paper2B-MomentumCarrier-v2_182.tex",
+      "source_sha256": "9cce6fe8713a7f4d863575cdfeffa3a5db71a0925c15bf3d2c9748af79b33e3b",
+      "pdf": "Paper2B-MomentumCarrier-v2_182.pdf",
+      "pdf_sha256": "80595329ac2f0e32d05ea65fcbad3f6bc36988319b3aeeb4a3f335ee8865e0b8",
+      "pdf_pages": 55
+    },
+    "Paper2C": {
+      "paper": "Paper2C",
+      "source_file": "Paper2C-ReciprocalLocalization-v2_214.tex",
+      "source_sha256": "70b3c8f5ea04498faa5a5a70713b34de2a090b8ff5ebf7cae8a238e25fbc65c6",
+      "pdf": "Paper2C-ReciprocalLocalization-v2_214.pdf",
+      "pdf_sha256": "959b1b1fce3eb56706e9bd78767716a5c31dbeac3ebb16f546e8a823c25ddf76",
+      "pdf_pages": 130
+    },
+    "Paper2D": {
+      "paper": "Paper2D",
+      "source_file": "Paper2D-SymmetrySpectra-v2_176.tex",
+      "source_sha256": "7e4b35faaa826830ec4dee86ba4d855aa934fec45d00a3aa02ad047df711d0e2",
+      "pdf": "Paper2D-SymmetrySpectra-v2_176.pdf",
+      "pdf_sha256": "2ac3bbd630bf168fd69f9a98182fd1b9d5d5d1e9219f4b1dd7537768edf66f15",
+      "pdf_pages": 59
+    },
+    "Paper2E": {
+      "paper": "Paper2E",
+      "source_file": "Paper2E-KinematicExports-v3_171.tex",
+      "source_sha256": "5b818d57e85c095986dd0fd9a56d0b794e0dbbdd30b5c4f72f2911cb6a6feea0",
+      "pdf": "Paper2E-KinematicExports-v3_171.pdf",
+      "pdf_sha256": "3036c8fefeaf56bf1e7f010fe4f9001e062fc745f6681519b1be3ae1da511a31",
+      "pdf_pages": 34
+    },
+    "Paper2F": {
+      "paper": "Paper2F",
+      "source_file": "Paper2F-TechnicalMaterial-v1_105.tex",
+      "source_sha256": "da5b9f8186623f20d9d7bd6ed8dfc7d711b6d00f25a5728b67bd5263ffc6b732",
+      "pdf": "Paper2F-TechnicalMaterial-v1_105.pdf",
+      "pdf_sha256": "8f841292a74a50fec3fa964ccda6df3f90017962b825cac0545406db32d63d7c",
+      "pdf_pages": 119
+    },
+    "Paper3A": {
+      "paper": "Paper3A",
+      "source_file": "Paper3A-GeneratedDynamics-v1_224.tex",
+      "source_sha256": "1b7b0dc909eeb6aad0fa807a36e0bebfdcc922ca184f6b7237f20fb9da308aa3",
+      "pdf": "Paper3A-GeneratedDynamics-v1_224.pdf",
+      "pdf_sha256": "d0ef16de9aa6c0e9bd839cbef4005504d52683f4ac3d6ae79e8eee6371e10044",
+      "pdf_pages": 92
+    },
+    "Paper3B": {
+      "paper": "Paper3B",
+      "source_file": "Paper3B-SpectralAction-v1_234.tex",
+      "source_sha256": "14a2a464b18fd0190b37a5cf5ea64af838cd0ad732ff0115b327cb7b54765899",
+      "pdf": "Paper3B-SpectralAction-v1_234.pdf",
+      "pdf_sha256": "2807975fd44a3f4ac0185e6fc7d80a5be7b07f538a7a0b09887fa3161a8c2767",
+      "pdf_pages": 104
+    },
+    "Paper3C": {
+      "paper": "Paper3C",
+      "source_file": "Paper3C-ProtectedHierarchy-v1_237.tex",
+      "source_sha256": "57bc84b8dd870ece95c5a467107bfb1c613252becc673d41d6f9ac193cbc0d6d",
+      "pdf": "Paper3C-ProtectedHierarchy-v1_237.pdf",
+      "pdf_sha256": "a14b37197226f687da4ae54bb5640e386a043b4d72cff8043e1cd051accb5559",
+      "pdf_pages": 117
+    },
+    "Paper3D": {
+      "paper": "Paper3D",
+      "source_file": "Paper3D-RunningResponse-v1_201.tex",
+      "source_sha256": "9061e8ce2e6db52e0693a0ac598c9ad83a7a422e4703d1c98af1afa7c7665774",
+      "pdf": "Paper3D-RunningResponse-v1_201.pdf",
+      "pdf_sha256": "9a9baa29ab0959dd0fc6589af86e5e5150f4fb0fe896eb251c1df16c75de484f",
+      "pdf_pages": 58
+    },
+    "Paper3E": {
+      "paper": "Paper3E",
+      "source_file": "Paper3E-GravityAction-v1_258.tex",
+      "source_sha256": "bf5af6a0f1d22f363c5943dd5f3ccb501016c462658cadd493d3107a2ffae2b0",
+      "pdf": "Paper3E-GravityAction-v1_258.pdf",
+      "pdf_sha256": "6264052aaf1589b86898e47dfa7fe370c6713030569e4c2ce9cdf0d8150e3dc7",
+      "pdf_pages": 126
+    },
+    "Paper3F": {
+      "paper": "Paper3F",
+      "source_file": "Paper3F-CompleteDynamics-v1_368.tex",
+      "source_sha256": "d1d418787d12391a337bbcd6189672be3f0662737fe941c5013f67ef348c4671",
+      "pdf": "Paper3F-CompleteDynamics-v1_368.pdf",
+      "pdf_sha256": "206d0163913c74390b3da7fb67d2c79bbcb4688c03abf4edcfa1fcc6f9c218ac",
+      "pdf_pages": 501
+    },
+    "Paper3G": {
+      "paper": "Paper3G",
+      "source_file": "Paper3G-TechnicalMaterial-v1_114.tex",
+      "source_sha256": "777820265b42b2d514eb1d2e02b254397ada268e3ad866d7454b3d32f9c833d6",
+      "pdf": "Paper3G-TechnicalMaterial-v1_114.pdf",
+      "pdf_sha256": "ffdb1457288adcfa40519470a7fbffe633121880ed45fb49e883b10a699e8564",
+      "pdf_pages": 186
+    },
+    "Paper4A": {
+      "paper": "Paper4A",
+      "source_file": "Paper4A-FiniteQuantumMechanics-v4_257.tex",
+      "source_sha256": "264333832dd7d7945ccc23b3934de16f581ad028e7d21c6e7bb64a48be8b519d",
+      "pdf": "Paper4A-FiniteQuantumMechanics-v4_257.pdf",
+      "pdf_sha256": "427ace8edcc97ea77ad27b6f23921ee97faac60dc28c04aa355485e6fa0177ac",
+      "pdf_pages": 124
+    },
+    "Paper4B": {
+      "paper": "Paper4B",
+      "source_file": "Paper4B-QuantumResponse-v1_116.tex",
+      "source_sha256": "4b34251efe426f27e488bee3f3af158a496212082fa56c6ffdbec1b023955083",
+      "pdf": "Paper4B-QuantumResponse-v1_116.pdf",
+      "pdf_sha256": "bf6067f57135b5f3c8b9cb3381df990a9bedb0b74ff16556425567c264a49383",
+      "pdf_pages": 295
+    },
+    "Paper4C": {
+      "paper": "Paper4C",
+      "source_file": "Paper4C-TechnicalMaterial-v1_86.tex",
+      "source_sha256": "f6b107ef6bdbfac272cc420fba71517c4830c9348582a367a1d73607513a72e4",
+      "pdf": "Paper4C-TechnicalMaterial-v1_86.pdf",
+      "pdf_sha256": "840a990ee534716face73ba78fa65c424927bc4442c457143ee834842b3b73e8",
+      "pdf_pages": 167
+    },
+    "Paper5A": {
+      "paper": "Paper5A",
+      "source_file": "Paper5A-FiniteMatterGeometry-v3_268.tex",
+      "source_sha256": "095c2a3d3a5c41c2199bcf4136a5220c5c1df8a5b19932d07b0748e7ebd5f9d7",
+      "pdf": "Paper5A-FiniteMatterGeometry-v3_268.pdf",
+      "pdf_sha256": "bd57eedcc305f08dcd87e143896c72e91ca10455f135f4f326e3dd9c2a7e265a",
+      "pdf_pages": 158
+    },
+    "Paper5B": {
+      "paper": "Paper5B",
+      "source_file": "Paper5B-TerminalSpectrum-v5_248.tex",
+      "source_sha256": "c2c5b2006c2d34ebcd8fb99fe6d235c66dd323ef0e2d3f62eb04367f4d6fff48",
+      "pdf": "Paper5B-TerminalSpectrum-v5_248.pdf",
+      "pdf_sha256": "dcd73a3109fac6578cc376050c23c42bad0402f3473c0ab22274b1f331ef0fba",
+      "pdf_pages": 151
+    },
+    "Paper5C": {
+      "paper": "Paper5C",
+      "source_file": "Paper5C-InteractionResponse-v2_245.tex",
+      "source_sha256": "ce2c9dcc827fe34e4abb045cf94a69f8331f8b9671f0ffc9ad5dfd159fece9f9",
+      "pdf": "Paper5C-InteractionResponse-v2_245.pdf",
+      "pdf_sha256": "c2e4bbec24c95b617ecfcfdc9001cb81f32794b2dcb43cf5c939a710b0de3e8e",
+      "pdf_pages": 196
+    },
+    "Paper5D": {
+      "paper": "Paper5D",
+      "source_file": "Paper5D-TechnicalMaterial-v1_97.tex",
+      "source_sha256": "468dd65a339b644caa384af4f690018335346af154f2db31064d0e2b08ce9898",
+      "pdf": "Paper5D-TechnicalMaterial-v1_97.pdf",
+      "pdf_sha256": "4ed02ab47504f8b6c84d91abf8b8b1a46a07f4601a21ce564e92a88b3c268ab5",
+      "pdf_pages": 139
+    },
+    "Paper6A": {
+      "paper": "Paper6A",
+      "source_file": "Paper6A-GravityCosmology-v2_331.tex",
+      "source_sha256": "9eb17d4fffe012739be7923ee20701699fa3d6a87a2ec44f41592745363892db",
+      "pdf": "Paper6A-GravityCosmology-v2_331.pdf",
+      "pdf_sha256": "8e11cc646865a7f1c108b527d3404737c01e5ff6602653b5665761717fc91a69",
+      "pdf_pages": 298
+    },
+    "Paper6B": {
+      "paper": "Paper6B",
+      "source_file": "Paper6B-CosmologyReadouts-v1_269.tex",
+      "source_sha256": "d1b5fd6db20f0508631adfdc23a6e5bbd249095a0949ffe8831fc84e3cc0773c",
+      "pdf": "Paper6B-CosmologyReadouts-v1_269.pdf",
+      "pdf_sha256": "b9bda6b21ca3707c2bb10bcf73ad06e1fb81047fccfcb3295d6c260db79c7ae6",
+      "pdf_pages": 140
+    },
+    "Paper6C": {
+      "paper": "Paper6C",
+      "source_file": "Paper6C-TechnicalMaterial-v1_100.tex",
+      "source_sha256": "9ae7523347af98edafa534f603258309c6a68ed70e58e5fa73672ca18053f58e",
+      "pdf": "Paper6C-TechnicalMaterial-v1_100.pdf",
+      "pdf_sha256": "2d52c8e40952f385ab4ea2a075417cc5482789fc769baad37a8552104e007bff",
+      "pdf_pages": 179
+    },
+    "Paper7A": {
+      "paper": "Paper7A",
+      "source_file": "Paper7A-QCDKernel-v1_242.tex",
+      "source_sha256": "3f7a386a82948291927819c6418e46d7420eeb11b07019150a6b6650f75d3038",
+      "pdf": "Paper7A-QCDKernel-v1_242.pdf",
+      "pdf_sha256": "42b814a65d7cdc1f58f7551c73581848432964ccf55ecbe0286ed7203a9a549a",
+      "pdf_pages": 228
+    },
+    "Paper7B": {
+      "paper": "Paper7B",
+      "source_file": "Paper7B-QCDReadouts-v1_218.tex",
+      "source_sha256": "16e869d940f2b070174d4ab56a551295ae908eb222e8fe2fa0ce2a94321cf576",
+      "pdf": "Paper7B-QCDReadouts-v1_218.pdf",
+      "pdf_sha256": "125c0cab574d65d6fc2f8a759d35f4e2c7c9fcd2c39009d9a57c43805b3ab603",
+      "pdf_pages": 168
+    },
+    "Paper7C": {
+      "paper": "Paper7C",
+      "source_file": "Paper7C-ContinuousQFT-v2_251.tex",
+      "source_sha256": "4b7077eb452e43ac649cf9ccdf64472cf9a40713e9b23389707e77abd6164aba",
+      "pdf": "Paper7C-ContinuousQFT-v2_251.pdf",
+      "pdf_sha256": "bce72fc277ca10eb002c177904b280a8a53371c795036b2ad8a1005e3bfd0fac",
+      "pdf_pages": 137
+    },
+    "Paper7D": {
+      "paper": "Paper7D",
+      "source_file": "Paper7D-TechnicalMaterial-v1_106.tex",
+      "source_sha256": "886410140e9914069542cd3b5727a1a60e3ee9cb713035efe7a61dbc9c9225e8",
+      "pdf": "Paper7D-TechnicalMaterial-v1_106.pdf",
+      "pdf_sha256": "19d8c0601acb6786207d98fb434dbe0a831b081e89eaf48f1e5063c5b8b5dcf8",
+      "pdf_pages": 146
+    }
+  },
+  "scope": "Full series build, internal/current cross-PDF destination validation, current source label preservation, rendered new-section spot-check and scoped replay; not independent audit."
+}

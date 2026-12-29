@@ -1,0 +1,225 @@
+{
+  "items": [
+    {
+      "id": "S24-022",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "Supply the actual isolated or selected scalar branch and connected source, normalized light-ray split and endpoint, and any consuming enriched endpoint or larger continuum export."
+    },
+    {
+      "id": "S24-030",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "Rooted local and retarded metric/action operands, complete physical null stress and mass-source joins, and the canonical incidence operator or a proved equivalent remain necessary for the other printed proofs."
+    },
+    {
+      "id": "S24-032",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "Run the tests on the actual native source-normalized operators, enriched comparison arrows, and matched Yang–Mills/OS actor along the claimed domains."
+    },
+    {
+      "id": "S24-036",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "The native action/source and physical process operator maps and the limit regularity and reconstruction hypotheses still need witnesses on their actual domains."
+    },
+    {
+      "id": "S24-049",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "Authenticate the eight original computations using the original bytes with issuing source or a complete author-linked run record. Historical Batch 9 identity is a separate exact-source request."
+    },
+    {
+      "id": "S24-052",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "Supply the actual physical kernels, all source pulls and clock/translation normalizations, the canonical triangle word, added ports and the claim-consumed continuum matches."
+    },
+    {
+      "id": "S24-071",
+      "status": "OPEN_AT_DOCUMENTED_SCOPE",
+      "remaining": "Highest-impact rooted and same-source physical claims need the named native assemblies, source contracts and actual limit hypotheses."
+    }
+  ],
+  "case_migration": [
+    {
+      "followup_claim_id": "p1b:thm:v2170-compatible-four",
+      "current_exact_claim_anchor": null,
+      "current_context_only": {
+        "label": "p1d:prop:ic19-compatible-seeds",
+        "paper": "Paper1D",
+        "source_file": "Paper1D-TechnicalMaterial-v1_107.tex",
+        "source_sha256": "11fef2b0c3c3d41c676c1b0232d92e83f773a24f0b502d5b57931a4fe2c60fc7",
+        "line": 6598
+      },
+      "current_reconstruction": {
+        "label": "p1d:prop:audit108-ordinary-return",
+        "paper": "Paper1D",
+        "source_file": "Paper1D-TechnicalMaterial-v1_107.tex",
+        "source_sha256": "11fef2b0c3c3d41c676c1b0232d92e83f773a24f0b502d5b57931a4fe2c60fc7",
+        "line": 6652
+      },
+      "disposition": "The independent Postnikov route is integrated into the retained mathematical M8 domain in Paper I-D. The historical original Batch 9 identity remains distinct.",
+      "retained_input": "Historical Batch 9 loop identity and coherent boundary identifications have separate operands."
+    },
+    {
+      "followup_claim_id": "p3f:prop:v229-rooted-local-packet",
+      "current_exact_claim_anchor": null,
+      "current_context_only": {
+        "label": "p6a:rem:cucs107-cosmological-source",
+        "paper": "Paper6A",
+        "source_file": "Paper6A-GravityCosmology-v2_330.tex",
+        "source_sha256": "3d00a247ebcee2c853488bb2fa1394af60f65e92e4836b8e9c70be4adebf260b",
+        "line": 18744
+      },
+      "current_reconstruction": null,
+      "disposition": "Historical exact label is outside active v4.107. The CUCS cosmological source is a current context location. The native source/action comparison remains open.",
+      "retained_input": "Actual rooted action and endpoint-constrained metric/source comparison."
+    },
+    {
+      "followup_claim_id": "p3f:prop:v229-radial-schur",
+      "current_exact_claim_anchor": null,
+      "current_context_only": {
+        "label": "p3f:cor:cucs107-radial-reference",
+        "paper": "Paper3F",
+        "source_file": "Paper3F-CompleteDynamics-v1_365.tex",
+        "source_sha256": "6eccc965fc61e514c484b6a75233a1b8274c90d71e5b72d9de897e040f4277db",
+        "line": 31321
+      },
+      "current_reconstruction": null,
+      "disposition": "Historical exact label is outside active v4.107. The active CUCS radial reference has a distinct scope. Full native retarded response remains open.",
+      "retained_input": "Actual rooted frequency blocks and source, or calibrated finite moment packet."
+    },
+    {
+      "followup_claim_id": "p10:thm:v264-twist-two-current-stress-owner",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7A",
+        "source_file": "Paper7A-QCDKernel-v1_240.tex",
+        "source_sha256": "ea9ef3b5c0b4ec4bcb45641204fa99e73cab6b012fcf9546c116cacf81412951",
+        "line": 1456
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p10:prop:audit108-forward-compression",
+        "paper": "Paper7A",
+        "source_file": "Paper7A-QCDKernel-v1_240.tex",
+        "source_sha256": "ea9ef3b5c0b4ec4bcb45641204fa99e73cab6b012fcf9546c116cacf81412951",
+        "line": 1501
+      },
+      "disposition": "The forward operator criterion is proved. Native metric/source pullbacks and the physical translation normalization remain obligations for the application.",
+      "retained_input": "Actual metric stress and twist source joins, complete forward blocks and physical charge measure."
+    },
+    {
+      "followup_claim_id": "p11:thm:native-scalar-response-bridge",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 3697
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p11:rem:audit108-scalar-multiplet",
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 3719
+      },
+      "disposition": "v4.107 already has vacuum subtraction and an isolated branch. The current source adds the degenerate-multiplet qualification.",
+      "retained_input": "Actual shifted mass path, vacuum, branch, connected scalar source and derivative limit."
+    },
+    {
+      "followup_claim_id": "p11:cor:finite-face-incidence-glue-residues",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7D",
+        "source_file": "Paper7D-TechnicalMaterial-v1_105.tex",
+        "source_sha256": "66c17a522b46dda7a29194d3a0f301a88bf931a6fa9a4cfdabdd4aed5010df0f",
+        "line": 2626
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p11:prop:audit108-incidence-word",
+        "paper": "Paper7D",
+        "source_file": "Paper7D-TechnicalMaterial-v1_105.tex",
+        "source_sha256": "66c17a522b46dda7a29194d3a0f301a88bf931a6fa9a4cfdabdd4aed5010df0f",
+        "line": 2662
+      },
+      "disposition": "The particular geometric word is derived on the actual finite graph. Canonical-source identification and Yang–Mills pole projections remain conditional.",
+      "retained_input": "Original normalized triangle word or sufficient specification, pure-glue pole projections for physical use."
+    },
+    {
+      "followup_claim_id": "p11:thm:native-pdf-sum-rules",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 5291
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "v4.107 already requires support, crossing and endpoints. The three vector-current rules and the additional spin-two/translation requirement now have explicit separate imports.",
+      "retained_input": "Actual normalized Wilson operators, split support and moment preservation."
+    },
+    {
+      "followup_claim_id": "p11:thm:native-distribution-amplitude-export",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7B",
+        "source_file": "Paper7B-QCDReadouts-v1_216.tex",
+        "source_sha256": "f4db5fdfa5ac10ce2b031b9ef7d1a3e9682152c868559dc278aed5cc200bca52",
+        "line": 5406
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "The source uses the exact leading-twist null projection and matched nonzero axial pole. Process-dependent kernels and native light-ray matching remain obligations.",
+      "retained_input": "Actual visible axial pole and (f_\\pi), kernel matching and process certificates."
+    },
+    {
+      "followup_claim_id": "p12:thm:momentum-rooted-finite-structural-provenance",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 204
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "Retained initial package scope. A broader enriched physical endpoint still requires its actual comparison.",
+      "retained_input": "Any broader actual receiving signature plus its physical realization mapping."
+    },
+    {
+      "followup_claim_id": "p12:def:ym-continuum-obligations",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 3730
+      },
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "BH8 is scoped to the declared linear generating family or a matched comparator. Same-phase quantitative inputs remain open.",
+      "retained_input": "Claim-specific actual BH4–BH10 inputs, normalized transfers and local residue controls."
+    },
+    {
+      "followup_claim_id": "p12:thm:main-qft",
+      "current_exact_claim_anchor": {
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 7500
+      },
+      "current_context_only": null,
+      "current_reconstruction": {
+        "label": "p12:rem:audit108-momentum-ceiling",
+        "paper": "Paper7C",
+        "source_file": "Paper7C-ContinuousQFT-v2_250.tex",
+        "source_sha256": "44b19cdbdf24c66f1f5c66bd8006e37aab3938c140db1d38e8a600c258bcb367",
+        "line": 7512
+      },
+      "disposition": "The bounded-net implication is preserved. The current source states the exact ordinary boost restriction and the distinct field reconstruction/local resolvent requirements.",
+      "retained_input": "Actual common phase quotient, local generating family, Euclidean transport and corrected field data where consumed."
+    },
+    {
+      "followup_claim_id": "historical-executable-identity",
+      "current_exact_claim_anchor": null,
+      "current_context_only": null,
+      "current_reconstruction": null,
+      "disposition": "Eight original executable identities remain open. No source receipt adopts a regenerated run as the historical original.",
+      "retained_input": "Eight exact originals or contemporaneous recipes and original authorship bindings."
+    }
+  ]
+}

@@ -8,42 +8,40 @@
 
 Author: **Peter Kugelmann**. This repository hosts both the public research website and byte-preserved primary sources, so scientific claims can be traced from an accessible explanation to a specific manuscript and its versioned audit record.
 
-## Current source edition (20 November 2026)
+## Author edition v4.119 (29 December 2026)
 
 | Component | Version | Source presentation |
 |:--|:--|:--|
-| Papers I–VII, 31 active manuscripts | **PapersMinimal v3.077** | 31 current PDF/TeX pairs, source index |
-| Proof-chain audits | **v1.83** | 45 readable Markdown/HTML reports, 130 retained obligation rows |
-| Dependency graph | **DAG Atlas v1.223** | 14,366 current source labels; 7,667 inherited nodes |
-| S³ exact finite-geometry network | **v1.49** | 13 diagrams, complete network ZIP |
-| Website | **Paper00-GitHubPage-v1_5** | Editable Markdown + browser indexes |
+| Papers I–VII | **v4.119** | 31 PDF/TeX pairs, 5,002 pages and 17,198 active source anchors |
+| Source lineage | **PapersMinimal v4.118** | Authenticated original archive, available as a GitHub Release asset |
+| Proof and dependency evidence | **Proof Chain Audits v1.169 · DAG Atlas v2.113** | v4.118 source lineage, 7,706 inherited nodes, 53 archive documents and 57 issue records |
+| S³ finite-geometry network | **v1.53** | 13 diagrams and the original historical navigation archive |
+| Website | **Paper00-GitHubPage-v1_6** | Editable Markdown and searchable indexes |
 
-The v3.077 source adds **55 scoped mathematical source labels** across five papers. The current DAG source overlay links these statements to their new line numbers but does **not** promote them to independently verified global E3/E4 status or physical occurrence. The audit archive is versioned and source-dependent; not every new paper has been independently re-audited.
+The v4.119 production record covers the revised manuscripts, source anchors and PDF links. Its evidence companions retain the proof scopes recorded against v4.118. The research index lists 15 open interfaces from that integration and 42 inherited reviewed-graph issues.
 
 ## Read and browse
 
 - [Start](https://pkugelmann.github.io/born-hopf-geometry/) — the research question in clear, technically serious language.
 - [Framework explained](https://pkugelmann.github.io/born-hopf-geometry/framework.html) — from G0/GP1–3 to S³, M₈, dynamics, particles, gravity and QCD.
 - [Guided reading paths](https://pkugelmann.github.io/born-hopf-geometry/pathways.html) — follow a question to the relevant proofs and physical bridges.
-- [Search the research index](https://pkugelmann.github.io/born-hopf-geometry/research.html) — all 14,366 current source labels; 7,667 inherited DAG nodes; 130 retained proof obligations; 45 reports; 13 diagrams.
+- [Search the research index](https://pkugelmann.github.io/born-hopf-geometry/research.html) — source labels, inherited graph nodes, recorded issues, archive documents and diagrams.
 - [31-paper library](https://pkugelmann.github.io/born-hopf-geometry/papers.html) — searchable, each paper viewable as an embedded PDF, with TeX and related audit.
 - [Verification](https://pkugelmann.github.io/born-hopf-geometry/verification.html) — source-specific evidence, protocols, formal scope and audit records.
-- [Current updates](https://pkugelmann.github.io/born-hopf-geometry/updates.html) — mathematical additions and unclosed source-action/measurement bridges.
-- [Original archive downloads](https://pkugelmann.github.io/born-hopf-geometry/downloads.html) — four released ZIPs and SHA-256 hashes.
+- [Edition updates](https://pkugelmann.github.io/born-hopf-geometry/updates.html) — manuscript corrections, evidence lineage and open physical requirements.
+- [Downloads](https://pkugelmann.github.io/born-hopf-geometry/downloads.html) — author-edition PDF and source bundles, original research archives and SHA-256 hashes.
 
 ## Updating the site
 
-The explanatory pages can be updated **without touching the scientific PDFs**: edit `content/*.md` and `content/site.json`, commit to main and let the GitHub Actions Pages workflow rebuild the HTML. Read [the editorial guide](content/EDITING.md).
+Edit `content/*.md` and `content/site.json` to revise the explanations. Changes to `main` trigger the GitHub Actions Pages workflow, which rebuilds the HTML. Read [the editorial guide](content/EDITING.md).
 
-For a new scientific archive, run `python3 scripts/refresh_framework.py --papers ... --audits ... --dag ... --geometry ...`, then `python3 scripts/render_content.py` and `python3 scripts/check_site.py`. The release-matching and source-hash checks prevent mixing a new paper snapshot with an unrelated atlas.
-
-To install this version over the existing GitHub repository from the versioned ZIP, follow [GITHUB-SETUP.md](GITHUB-SETUP.md) or run the bundled `publish.sh`. It clones your existing repository, replaces the managed website paths and pushes a normal commit; it does not force-push or replace Git history.
+For a versioned manuscript update, use `scripts/refresh_framework.py` with the author edition, its checksums and its original companion archives. The [deployment guide](GITHUB-SETUP.md) gives the import command and GitHub Pages settings.
 
 ## Research and licence status
 
-Mathematical construction, action/source selection, propagation, measurement and independent validation are different claims. Source-integrated does **not** mean globally independently proved. Original manuscripts and full audit records govern the detailed hypotheses.
+The original manuscripts and versioned audit records give the hypotheses and review status for each result. Physical realization still requires the source, action and measurement conditions stated there.
 
-Citation metadata: `CITATION.cff`. No open-source licence is implied unless the author publishes one explicitly.
+Use the exact manuscript and version when citing a result. Edition-level metadata is available in [CITATION.cff](CITATION.cff). No open-source licence is implied unless the author publishes one explicitly.
 
 ## Key ideas
 

@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "Please cite the specific Born–Hopf Geometry manuscript and version you use."
-title: "Born–Hopf Geometry: Research Manuscript Series I–VII"
+title: "Born–Hopf Geometry: Research Manuscript Series I–VII, Author Edition"
 type: generic
 authors:
   - family-names: Kugelmann
     given-names: Peter
-version: "3.077"
-date-released: "2026-11-20"
+version: "4.119"
+date-released: "2026-12-29"
+url: "https://pkugelmann.github.io/born-hopf-geometry/"
 abstract: "Research manuscripts on compact geometric structures, finite spectral and quantum carriers, dynamical constructions and proposed observable responses."

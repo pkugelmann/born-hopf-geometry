@@ -1,0 +1,145 @@
+{
+  "release": "v4_116",
+  "parent": "Paper00-PapersMinimal-v4_115.zip",
+  "parent_sha256": "d1b406b3dfb1e7f2d99d48eb83e04d09c54801bc48f2437e685692df7706515b",
+  "source_manifest": "Paper00-CurrentSourceManifest-v4_116.json",
+  "source_manifest_sha256": "925339787c17562618de1e8647256e6b2ac19508217aa1281f506dc90e684c4f",
+  "changed_manuscripts": {
+    "Paper1C": {
+      "parent": "Paper1C-FLACGeometry-v1_107.tex",
+      "parent_sha256": "ebb192d47888379966885cbaa97b522ef262f0ddc092178e1b663b001ccb9f03",
+      "current": "Paper1C-FLACGeometry-v1_108.tex",
+      "current_sha256": "7afc43c6ed6ea0ce1dab87fd526952687e4a08629c4f68554e29a2573e34f59b",
+      "new_labels": [
+        "p1c:sec:v4116-marked-metric",
+        "p1c:prop:v4116-primitive-projector-metric",
+        "p1c:prop:v4116-transported-mark-clock",
+        "p1c:prop:v4116-common-mark-source-rigidity",
+        "p1c:prop:v4116-marked-curvature-tomography",
+        "p1c:prop:v4116-whole-graph-parent-test"
+      ],
+      "addition_start_line": 25459
+    },
+    "Paper1D": {
+      "parent": "Paper1D-TechnicalMaterial-v1_110.tex",
+      "parent_sha256": "1f817446b0842d795d9aa149162705796108a3de325515c7a83618c287447eb1",
+      "current": "Paper1D-TechnicalMaterial-v1_111.tex",
+      "current_sha256": "b1031109963e4502886b13032a0c86e25744f33590a0cdc04e0349645719349e",
+      "new_labels": [
+        "p1d:sec:v4116-marked-dual",
+        "p1d:prop:v4116-joint-mark-dual",
+        "p1d:prop:v4116-complete-mark-pair"
+      ],
+      "addition_start_line": 28359
+    },
+    "Paper3A": {
+      "parent": "Paper3A-GeneratedDynamics-v1_225.tex",
+      "parent_sha256": "790e4892884c25800b1cffca713bff0e6b42c6defa72bb776509250c53242690",
+      "current": "Paper3A-GeneratedDynamics-v1_226.tex",
+      "current_sha256": "9962d2bcc8b7173006cb888de1329c6c928ad8dfdf66ffd8a8b8544c6c46c215",
+      "new_labels": [
+        "p3a:sec:v4116-clock-contact",
+        "p3a:prop:v4116-mark-transport-contact"
+      ],
+      "addition_start_line": 6372
+    },
+    "Paper3G": {
+      "parent": "Paper3G-TechnicalMaterial-v1_116.tex",
+      "parent_sha256": "e127043b85e2b8c01ee3d233365be55e9ad96555da481e0eea9c9ddab1ebf0e4",
+      "current": "Paper3G-TechnicalMaterial-v1_117.tex",
+      "current_sha256": "d3b025864d59b0d7ba616558b3ed0648c7b4acea542f209cb98077e8a87f4be1",
+      "new_labels": [
+        "p3g:sec:v4116-supported-gram",
+        "p3g:prop:v4116-supported-metric-gram"
+      ],
+      "addition_start_line": 13644
+    },
+    "Paper3F": {
+      "parent": "Paper3F-CompleteDynamics-v1_371.tex",
+      "parent_sha256": "4db0a0e217a5114deac0c818346a29a8e110fe555b5780f0b6c574ed52654e8f",
+      "current": "Paper3F-CompleteDynamics-v1_372.tex",
+      "current_sha256": "fdd2121cc80a33996e89de2609af9de5aab2ba7631e3b7f8d46e4be972c6a515",
+      "new_labels": [
+        "p3f:sec:v4116-metric-response",
+        "p3f:prop:v4116-stationary-metric-shape",
+        "p3f:prop:v4116-joint-neutral-minimum",
+        "p3f:cor:v4116-anisotropic-neutral-threshold",
+        "p3f:cor:v4116-complete-curvature-receiver",
+        "p3f:prop:v4116-mark-average-cone-obstruction"
+      ],
+      "addition_start_line": 31784
+    },
+    "Paper5A": {
+      "parent": "Paper5A-FiniteMatterGeometry-v3_269.tex",
+      "parent_sha256": "79092700ba46c4c9e2af6d49218cc781055cb00728667b821959441a37aa7fe9",
+      "current": "Paper5A-FiniteMatterGeometry-v3_270.tex",
+      "current_sha256": "2813e5b926144bd104d995509fe5db63537d38165e9df4ce54fdb396e76947ca",
+      "new_labels": [
+        "p5:sec:v4116-faithful-curvature",
+        "p5:prop:v4116-faithful-pair-curvature-trace",
+        "p5:prop:v4116-finite-exterior-character"
+      ],
+      "addition_start_line": 11069
+    },
+    "Paper7A": {
+      "parent": "Paper7A-QCDKernel-v1_243.tex",
+      "parent_sha256": "fa661317978f3d85f3bb36f5fe13e3ad7642f88344de49e62ffce4de8d514e98",
+      "current": "Paper7A-QCDKernel-v1_244.tex",
+      "current_sha256": "5ecd4af3b7950a07407a8de37db604b7f611b3ba40dd1606cccc49d5bfa55e0e",
+      "new_labels": [
+        "p10:sec:v4116-finite-readout",
+        "p10:rem:v4116-finite-trace-readout"
+      ],
+      "addition_start_line": 13267
+    }
+  },
+  "new_labels": [
+    "p10:rem:v4116-finite-trace-readout",
+    "p10:sec:v4116-finite-readout",
+    "p1c:prop:v4116-common-mark-source-rigidity",
+    "p1c:prop:v4116-marked-curvature-tomography",
+    "p1c:prop:v4116-primitive-projector-metric",
+    "p1c:prop:v4116-transported-mark-clock",
+    "p1c:prop:v4116-whole-graph-parent-test",
+    "p1c:sec:v4116-marked-metric",
+    "p1d:prop:v4116-complete-mark-pair",
+    "p1d:prop:v4116-joint-mark-dual",
+    "p1d:sec:v4116-marked-dual",
+    "p3a:prop:v4116-mark-transport-contact",
+    "p3a:sec:v4116-clock-contact",
+    "p3f:cor:v4116-anisotropic-neutral-threshold",
+    "p3f:cor:v4116-complete-curvature-receiver",
+    "p3f:prop:v4116-joint-neutral-minimum",
+    "p3f:prop:v4116-mark-average-cone-obstruction",
+    "p3f:prop:v4116-stationary-metric-shape",
+    "p3f:sec:v4116-metric-response",
+    "p3g:prop:v4116-supported-metric-gram",
+    "p3g:sec:v4116-supported-gram",
+    "p5:prop:v4116-faithful-pair-curvature-trace",
+    "p5:prop:v4116-finite-exterior-character",
+    "p5:sec:v4116-faithful-curvature"
+  ],
+  "scoped_routes": 17,
+  "navigation_only_section_labels": 7,
+  "evidence": "Evidence/FlagCollectorAndMaterialMetricIntegration-v1_0",
+  "proposal": "Evidence/FlagCollectorAndMaterialMetricIntegration-v1_0/Paper00-FlagCollectorFrameworkUpdateProposal-v1_0.md",
+  "cumulative_research": "Evidence/FlagCollectorAndMaterialMetricIntegration-v1_0/Paper1D-FlagCollectorIncidence-v1_4.md",
+  "evidence_hash_manifest": "Evidence/FlagCollectorAndMaterialMetricIntegration-v1_0/ArtifactSHA256-v1_0.csv",
+  "evidence_hash_manifest_sha256": "de3991bc12a7f991b12e6337a5f9127dbb97e5ccfc496503ad51c21ec9a627cd",
+  "replays": {
+    "original": 5,
+    "rebased": 5,
+    "selected_prior_regression": 5,
+    "status": "PASS",
+    "receipt": "Evidence/FlagCollectorAndMaterialMetricIntegration-v1_0/ReplaySummary-v1_0.json",
+    "affected_receipt": "Evidence/FlagCollectorAndMaterialMetricIntegration-v1_0/AffectedReplaySummary-v1_0.json"
+  },
+  "build": {
+    "file": "Paper00-BuildVerification-v1_148.json",
+    "sha256": "51bafa7eaf3a5869a4b7498d81ebd33277ad9474eda6134ce6824261af5cd0d6"
+  },
+  "canonical_axioms_changed": false,
+  "physical_claims_promoted": false,
+  "new_positive_proof_authorizations": 0,
+  "review_status": "SCOPED_SOURCE_INTEGRATION_INDEPENDENT_REVIEW_PENDING"
+}

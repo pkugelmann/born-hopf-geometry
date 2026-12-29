@@ -1,0 +1,570 @@
+{
+  "audit_release": "v2_345",
+  "protocol_revision": "2.4",
+  "original_archive": {
+    "file": "Paper00-CorpusAuditFollowup-v2_345.zip",
+    "sha256": "75132a49845094c5294da0809db14f95e2f38650e30b7ef399797a3533a4802e"
+  },
+  "canonical_graph_member": {
+    "path": "DAG/Paper00-TheoremDAG.json",
+    "sha256": "826bbfb14332d01009e1b5ecb6847566731406c4e8dc2ad4ff1dfb8895717fe7"
+  },
+  "original_closeout_index": {
+    "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusAuditIndex-v1_4.json",
+    "sha256": "4af3eb5afa2bf5c762bf077e6858cdfabd27ae9ed6aa79e1ec1034beec11ce8d",
+    "bytes": 11159
+  },
+  "original_followup_package": [
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowup-v1_0.md",
+      "sha256": "8093500721a9e98027628f4db084c85172bc35273e3081ea2314503e0de92114",
+      "bytes": 15710
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupAdjudication-v1_0.json",
+      "sha256": "5dbe9a6b2771b271729d46fccf48572187dd1392d0520125f75a1d87eda4ebf4",
+      "bytes": 10129
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupChecks-v1_0.json",
+      "sha256": "a167797ad8393bb76e63689e4954e6a5fafd58f23188ed50b85475802a14f841",
+      "bytes": 11061
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupChecks-v1_0.py",
+      "sha256": "13f832f91d2c84daa4b54ba916b1d64ef8fce5418acafe0da248d33bfe616caf",
+      "bytes": 18796
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupDerivations-v1_0.md",
+      "sha256": "928d5415c56cbead6a1254394abcfec96398927f25f04eb518807248ac3025d2",
+      "bytes": 28272
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupOpenInputs-v1_0.md",
+      "sha256": "60e64429be97866239c36d1afbdb9d67d0097df31aa7d59ed8419a4662c3232b",
+      "bytes": 13602
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupReleaseReceipt-v1_0.json",
+      "sha256": "31559d4cfc94f74ccd2b3933f4578840149405489e50ae9809c90ffb8dc6e5e7",
+      "bytes": 2420
+    }
+  ],
+  "section24_current_checklist": {
+    "file": "CorpusAudit-v2_345/Paper00-CurrentSection24Checklist-v1_0.json",
+    "sha256": "d97901d185ba92d3371f7e721fa8c41b17f54a27f9b7a155156473b62dc38adc",
+    "bytes": 381068
+  },
+  "status_counts": {
+    "PASS": 79,
+    "FAIL": 7,
+    "NOT APPLICABLE": 1
+  },
+  "canonical_audit_records": {
+    "file": "CorpusAudit-v2_345/Paper00-CanonicalCorpusAuditRecords-v1_0.json",
+    "sha256": "6bca64ea0fe443a77eea5450e8005c7f8e1506acd5616d7936d0bc2bfa891b18",
+    "bytes": 77951453
+  },
+  "paper_count": 30,
+  "claim_reviews": 6846,
+  "reviewed_components": 8234,
+  "accepted_paper_record_order": [
+    "Paper1A",
+    "Paper1B",
+    "Paper1C",
+    "Paper2B",
+    "Paper2D",
+    "Paper2A",
+    "Paper2C",
+    "Paper2E",
+    "Paper2F",
+    "Paper3A",
+    "Paper3B",
+    "Paper3C",
+    "Paper3D",
+    "Paper3E",
+    "Paper3F",
+    "Paper3G",
+    "Paper4A",
+    "Paper4B",
+    "Paper4C",
+    "Paper5A",
+    "Paper5B",
+    "Paper5C",
+    "Paper5D",
+    "Paper6A",
+    "Paper6B",
+    "Paper6C",
+    "Paper7A",
+    "Paper7B",
+    "Paper7C",
+    "Paper7D"
+  ],
+  "frozen_science_sources": 81,
+  "archive_scope": "Accepted paper, claim, component and associated audit records on the frozen v2_345 corpus, with the original continuation evidence and latest checklist.",
+  "proof_scope": "The corpus results use their original source witnesses. The paired v4.108 integration receipt specifies each current source use.",
+  "original_attachments_policy": "Exact release paths that refer outside the compact selection are resolved in the pinned v2_345 archive. The original follow-up replay uses the v2_344 source archive.",
+  "original_audit_artifacts": [
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper00-HistoricalAssetCatalog-v1_0.json",
+      "sha256": "053484e3d435695a9e39c88992a8542cc7a9fdd12c9e3ddd838170d7d4e366ab",
+      "bytes": 28172
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper00-HistoricalAssetCatalog-v1_0.py",
+      "sha256": "05add67ed0801c6b3c06c38d2b9a25f001ad9a65f0ddb77e70623c1a3ebe9c43",
+      "bytes": 5620
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper6B-RetardedSchurVerification-v1_0.json",
+      "sha256": "ceabb64370917afeb3e43677c8cdf93b4c5e7ea88cde05793c311e75848345b4",
+      "bytes": 9223
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper6B-RetardedSchurVerification-v1_0.py",
+      "sha256": "0cd3a556c3ff4ed8ea23ea687ba1a13a26b8c5712e11b1e12823c3978337d572",
+      "bytes": 9347
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper7B-ScalarSourceLimitVerification-v1_0.json",
+      "sha256": "ae47ad8aad266deceb355db9950238d6b9aedda262359076069482e2d4958f16",
+      "bytes": 7929
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper7B-ScalarSourceLimitVerification-v1_0.py",
+      "sha256": "ff75342ed0b9b9f886945ff35ae2584bd550a164423896a1bedf9c4341a45a14",
+      "bytes": 8701
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper7C-StructuredComparisonVerification-v1_0.json",
+      "sha256": "b8e46cba6a4fea5b661502c52b342c6d399147409f29b36d84ad2234c0a19e31",
+      "bytes": 5689
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/remaining_v2_343/Paper7C-StructuredComparisonVerification-v1_0.py",
+      "sha256": "f2b8d697e2a7e06cbfbb42d092e14749019eba4ae1c755b4d4164f1972f5deeb",
+      "bytes": 7634
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowup-v1_0.md",
+      "sha256": "8093500721a9e98027628f4db084c85172bc35273e3081ea2314503e0de92114",
+      "bytes": 15710
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupAdjudication-v1_0.json",
+      "sha256": "5dbe9a6b2771b271729d46fccf48572187dd1392d0520125f75a1d87eda4ebf4",
+      "bytes": 10129
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupChecks-v1_0.json",
+      "sha256": "a167797ad8393bb76e63689e4954e6a5fafd58f23188ed50b85475802a14f841",
+      "bytes": 11061
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupChecks-v1_0.py",
+      "sha256": "13f832f91d2c84daa4b54ba916b1d64ef8fce5418acafe0da248d33bfe616caf",
+      "bytes": 18796
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupDerivations-v1_0.md",
+      "sha256": "928d5415c56cbead6a1254394abcfec96398927f25f04eb518807248ac3025d2",
+      "bytes": 28272
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupOpenInputs-v1_0.md",
+      "sha256": "60e64429be97866239c36d1afbdb9d67d0097df31aa7d59ed8419a4662c3232b",
+      "bytes": 13602
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/chat_coordination/v2_344_literature_followup/Paper00-AuditFollowupReleaseReceipt-v1_0.json",
+      "sha256": "31559d4cfc94f74ccd2b3933f4578840149405489e50ae9809c90ffb8dc6e5e7",
+      "bytes": 2420
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-CorpusProtocolFrontier-v1_10.json",
+      "sha256": "359fc1b50538728f8e6889dfe6520e976533d5427671ff06e5670b495541d2ef",
+      "bytes": 1397009
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-CorpusProtocolResume-v1_0.json",
+      "sha256": "f604db48ede19498ad5aca7e8148d688a6a309e10fbc78915caace12b4b74f02",
+      "bytes": 149084
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-DecisiveFrontierAdmission-v1_0.json",
+      "sha256": "e9fe212d769da2c28aedc13384dd628bee4587f54beb7ebbe211b6a6b3c08a06",
+      "bytes": 4827
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-InheritedBoundaryReconciliationAdmission-v1_0.json",
+      "sha256": "a1adbbf736147dbe475df81024d3a68f46af1e9e2dbc07a23b41a5104b47d2a3",
+      "bytes": 9200
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-MaterialChecksAdmission-v1_0.json",
+      "sha256": "3379b5f278780ae71c488ea13139cb47873110342411b77930a9c4fca06ce37d",
+      "bytes": 28562
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-PairedGaugeTransferAdmission-v1_0.json",
+      "sha256": "23b949711998949daa437375c3f7646ff6c47e46912ff14ca9b4ea3550d90975",
+      "bytes": 3552
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/Paper00-Section24CloseoutAdmission-v1_0.json",
+      "sha256": "acab06d8beab555124646ef333b9cd49abf2958ce5a52eb6ccdc4a18f76d766f",
+      "bytes": 22599
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0161-v1_0.json",
+      "sha256": "b358eaed5315dd2a6f9c3d6f6cf9c61dbb7aec61a7db52d703977db0bb79b02a",
+      "bytes": 18529
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0162-v1_0.json",
+      "sha256": "f90bfa56f4172614a6eed0e6bc028d3001c298f1be24e6ae66b19044a11f0398",
+      "bytes": 27234
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0163-v1_0.json",
+      "sha256": "4f419fc4c97b72b8c3142954f65df1696ecd46098effe1cbcb1c3f6ad58b28e4",
+      "bytes": 54702
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0164-v1_0.json",
+      "sha256": "b4eb58a21beffea69e7ae77be0f4cc913aed3e9be9227f7b75c0fc8a3b79f1c9",
+      "bytes": 58146
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0165-v1_0.json",
+      "sha256": "75cb8ee445607abc6e41e033e87d8e79913c80f0139ad76a66da5934d7588b04",
+      "bytes": 82359
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0166-v1_0.json",
+      "sha256": "6c42c99bf3553996bc27e3d353848da5af6b45078b6488af2a81fb404c2d06b7",
+      "bytes": 141035
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0167-v1_0.json",
+      "sha256": "08239fc59ce94a12401fd877d9b0f0dec1c336d7050b0b5e45e1fd1cad157fd6",
+      "bytes": 12278
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/blocks/Block-0168-v1_0.json",
+      "sha256": "4fde3d793cef6be7c792751e6b8646d60af107fecfdac99d4a7c4522bfd3c139",
+      "bytes": 44360
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_343/Paper00-InheritedClaimAssessments-v1_2.json",
+      "sha256": "46046e5a2d206774d095e265ace37424742b7ed9a8b2674dcedcb40c3505a7fb",
+      "bytes": 1450850
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/CorpusValidityDebt-v1_4.json",
+      "sha256": "c658970fd97bd86d80bda6906b47f8e99032b2c87fdb6a93f05cb14aa43bc681",
+      "bytes": 220728
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusAuditContinuation-v1_4.md",
+      "sha256": "9f5e4ebc84dcf0704471ffbe0fd5f7bd94a8b65780d80473b57a87be8fdf56c3",
+      "bytes": 19463
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusAuditIndex-v1_4.json",
+      "sha256": "4af3eb5afa2bf5c762bf077e6858cdfabd27ae9ed6aa79e1ec1034beec11ce8d",
+      "bytes": 11159
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusClosureAndOpenChecks-v1_4.json",
+      "sha256": "c61daea2745382d922d7d86acde69be2f7a28e8311ff9e27107219a7f7d28a13",
+      "bytes": 207215
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusContinuationTargetCertificates-v1_1.json",
+      "sha256": "1053428a1f8cca3d540461b77e79acc91f91961e6aac13d39ed9787f19744ab1",
+      "bytes": 38614
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusContinuationVerification-v1_3.json",
+      "sha256": "2500233640d25162ca23f02ce5b25f363303fec19d7b5060d727edf76a348d72",
+      "bytes": 1298
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusContinuationWriteRegister-v1_3.json",
+      "sha256": "7bc7765326b2111ce9786c17b34021b332af628174709d1e3c740b6e870d8ec9",
+      "bytes": 144055
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusPass7-v1_4.json",
+      "sha256": "4e7e76a5b92dcd744e7c318e39bb3a92296c2ee96db4855137a36e286e084b54",
+      "bytes": 625766
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusPass8-v1_4.json",
+      "sha256": "70f729c3f89b30ac0975e1b7ffa7c40ed2da21ac3a3e710bf63612d3760b98ca",
+      "bytes": 774995
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusProofAndCorrectionAddenda-v1_3.json",
+      "sha256": "9d33a2d2e0624853627cd4331efacdcb64e2b6324a058818255c902a59c724ab",
+      "bytes": 72137
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusSection24-Compliance-v1_4.json",
+      "sha256": "ad606ead68bf221f832cc938887bf04fa9edd0cea92897da245a1c76a56f2aae",
+      "bytes": 376769
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-CorpusSourceCoverageReadback-v1_4.json",
+      "sha256": "ced54f429845bfe7ce30a33c57f33b0904fc8cbd87af291ef6fc8900d68d2ad3",
+      "bytes": 18420
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-Section24-BoundaryReconciliation-v1_0.json",
+      "sha256": "be578e1bd4199e43022fb064c6eb86ae37313438cd46d6d4726e3d5143bb834c",
+      "bytes": 103998
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-Section24-ExactControls-v1_0.json",
+      "sha256": "203eaf678ef985dc5d0ace8952db25d2c18f31abfe1456366f148a9e31f7ad1a",
+      "bytes": 37908
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-Section24-ItemAdjudication-v1_0.json",
+      "sha256": "288b1bfe8341ecab5bea2bac13fc5423dec1e2b166266765a8ee39837e6eb8e6",
+      "bytes": 240030
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-Section24-RecipientReplays-v1_0.json",
+      "sha256": "da6bc4d472c296cae281bd39cadab1bc087ed77257092fa92aa12975cf169e41",
+      "bytes": 351399
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/corpus_protocol_continuation/releases/v2_344/Paper00-Section24-TerminalRecipientReplays-v1_0.json",
+      "sha256": "97adfad68cbea8fd9851266f8ccaaf175dd1350334bab275637a3647f0fdf325",
+      "bytes": 30773
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/protocol2_4_batch1_coverage_v1_0/Batch1-ProtocolCoverage-v1_0.json",
+      "sha256": "4ebf399e055d70e55aebb1eeb04f9e6c642833bfa6023b8befb6e95a2efe485c",
+      "bytes": 23323
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/protocol2_4_batch1_coverage_v1_0/Section24-Compliance-v1_0.json",
+      "sha256": "582c282f59ec246dfa524a8f55ebeac53e945fb8df777ce8580ca34d1f2c48ab",
+      "bytes": 32079
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/protocol2_4_paper2d_v1_0/Paper00-AuditProtocol-v2_4.md",
+      "sha256": "2ffafd93cb35b9aadaddab658eec1ea9c31cac4135eed87990c7a5163471d6bb",
+      "bytes": 134118
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch1/Paper00-Batch1CoverageIntegrationReceipt-v1_0.json",
+      "sha256": "a6e6a435804046b503b85a1ce1e01729304c35f91439f90834ec06a8fe83581c",
+      "bytes": 4110
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch2/Paper00-Batch1Handoff-v1_0.json",
+      "sha256": "a6a556bc9c8cff212236c64a867e0deb6158d08bcf982ee6afb60b9f16eeedb5",
+      "bytes": 3770
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch2/Paper00-Batch2CoverageIntegrationReceipt-v1_0.json",
+      "sha256": "4da6531c85e2a6e27e471e4b6f3eeb42583dc7146ead540606990d91f309cb98",
+      "bytes": 4720
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch2/Paper00-Batch2ProtocolCoverage-v1_0.json",
+      "sha256": "a758cb3b0288522a0ff1ac0ad90da9bd3efcafcd317a4f82241c5fe6b5303ab7",
+      "bytes": 35954
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch2/Paper00-Batch2Section24-Compliance-v1_0.json",
+      "sha256": "4f598624d7237856760a96e30b1bccb5ad43f9049e58bd0c5e5522dae5fb8f9a",
+      "bytes": 5050
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch3/Paper00-Batch2Handoff-v1_0.json",
+      "sha256": "38407b44417bb053707327d2301f7d17df0aca6eb1838e51af6bdf3e9203c00c",
+      "bytes": 15636
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch3/Paper00-Batch3CoverageIntegrationReceipt-v1_0.json",
+      "sha256": "d46f0ce01aa5e2b4d59764af09f4da6659483ddf985dc0702fe38ce649109697",
+      "bytes": 3865
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch3/Paper00-Batch3ProtocolCoverage-v1_0.json",
+      "sha256": "4f80faef9e4c56a3b426d68599cc9805bc22ddbcfb6c2dbc3800743e27952456",
+      "bytes": 26470
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch3/Paper00-Batch3Section24-Compliance-v1_0.json",
+      "sha256": "19cbe95f8a3b7b81efca7a7880fcbf6254a29013cfd3f2ab4f70d9ef6c26dc71",
+      "bytes": 5130
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch4/Paper00-Batch3Handoff-v1_0.json",
+      "sha256": "3a3d174a8296e4411cc8ec6327a6e1da4193f98eb0e70dc1c02036efaa5091b2",
+      "bytes": 15847
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch4/Paper00-Batch4CoverageIntegrationReceipt-v1_0.json",
+      "sha256": "b7931cae40e6facbe37f9cdc1ace14cdf1ed34dcf1db5fefeae5066b974ca9c6",
+      "bytes": 4066
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch4/Paper00-Batch4ProtocolCoverage-v1_0.json",
+      "sha256": "f4bd66b9ef6d1b0aa0f659a5d8d7e80334b6ce422d825b9730afec1d317ca0eb",
+      "bytes": 29471
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch4/Paper00-Batch4Section24-Compliance-v1_0.json",
+      "sha256": "4f83edba0e4c78ee636b3d69589b50d1efbea04177c8f01e738e53bb249e6643",
+      "bytes": 4846
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch5/Paper00-Batch4Handoff-v1_0.json",
+      "sha256": "89e3500a7f18207a455556f0789ded2d74245e0a40b6d8e53be3a288852e1861",
+      "bytes": 16717
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch5/Paper00-Batch5CoverageIntegrationReceipt-v1_0.json",
+      "sha256": "893a85af3fb3e3c2a91b1cb3e14c6ba2a7436ef200b090a5acb6b0a28040fab8",
+      "bytes": 3838
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch5/Paper00-Batch5ProtocolCoverage-v1_0.json",
+      "sha256": "816b2a341f643ec80d35a2859ac93249aedf5b5aee9ce24aea6562155fd9e9da",
+      "bytes": 26949
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch5/Paper00-Batch5Section24-Compliance-v1_0.json",
+      "sha256": "cd59a48f0df3c7a2905a5b0885271bdb9176d5a2959063ee24353f7cf68fd59e",
+      "bytes": 4824
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/Paper00-Batch5Handoff-v1_0.json",
+      "sha256": "9802b5c584c520554bbd0c724fadacdce5b29dbc50035995e64cbf3a281527e8",
+      "bytes": 16458
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/Paper00-Batch6AcceptedEvidenceValidation-v1_0.json",
+      "sha256": "d1c5e46c4b49d73dfd010d3951debf1d8a9a6ffd47211750957b20d2044f0494",
+      "bytes": 1260
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/Paper00-Batch6CoverageIntegrationReceipt-v1_0.json",
+      "sha256": "cbbe9e7a7399af14bb4238b5d04fd5f611ff4cfee00ce8b4fcab0ce2303184ab",
+      "bytes": 5044
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/Paper00-Batch6ProtocolCoverage-v1_0.json",
+      "sha256": "1adf21ed62ab2d07038509c3cf1e2256dd29018917404d8a3e6e7aade8bb799d",
+      "bytes": 66103
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/Paper00-Batch6Section24-Compliance-v1_0.json",
+      "sha256": "0ab5ea4e3e3180d0319e838b0bfa8787b1b08cf4fe2ad9331981a5358a89b2dd",
+      "bytes": 1942
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/Paper00-Batch6TerminalGraphValidation-v1_0.json",
+      "sha256": "8d64ac435897049abf04fda7c9a0f1585c586da18ba316bdf3320e8fbbb0bf4b",
+      "bytes": 270
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/CorpusInterfaceReview-v1_0.json",
+      "sha256": "dcf48936536dfb28d4c90b8860c11446ee03a7e549b7cfa130f771e06994a742",
+      "bytes": 6292443
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/CorpusSourceCoverage-v1_0.json",
+      "sha256": "36a0ff961f09d7cbff3051cd68768abe18d61f7d5003a05acae97cd7a5587346",
+      "bytes": 615571
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/EarlierBatchReceiptChain-v1_0.json",
+      "sha256": "4a5aba8cf512a584d24ae84623e8a7d5ffba17542b890229f0cc5311a0fc78b2",
+      "bytes": 14350
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/EarlierDeliveryReceipts/Paper00-Batch1DeliveryReceipt-v2_335.json",
+      "sha256": "0dbd15a2ffec31067242478cee853eff54c50fea4e5e4f5f39828b4603166c5e",
+      "bytes": 1498
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/EarlierDeliveryReceipts/Paper00-Batch2DeliveryReceipt-v2_336.json",
+      "sha256": "f20c2cc41040186b507120028e8b923183dfe808d27a0b36e3e015c41cd24efe",
+      "bytes": 3178
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/EarlierDeliveryReceipts/Paper00-Batch3DeliveryReceipt-v2_337.json",
+      "sha256": "9bf0d7724339e0900f271d0c9e1701335e89e05958ff978075c6de66906cca03",
+      "bytes": 3293
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/EarlierDeliveryReceipts/Paper00-Batch4DeliveryReceipt-v2_338.json",
+      "sha256": "e5c53d862062b679a4e558f603160be4fb81499f21c96e9ab2787613ccdee36a",
+      "bytes": 3719
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/EarlierDeliveryReceipts/Paper00-Batch5DeliveryReceipt-v2_339.json",
+      "sha256": "ab17f10f6664f40f3710d76f9b9aa51db4c5f3cab856d4cda2106df538d48573",
+      "bytes": 4276
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/InheritedProofLocatorReview-v1_0.json",
+      "sha256": "b2973d72513cda7fe79ee52cffbe65cfdbd40ff1eca5fc3c15bc5dfad79372dd",
+      "bytes": 48427
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/InheritedScopeReconciliation-v1_0.json",
+      "sha256": "c9b798e12a136863c563190817db1dde220a1221dc59d3b0fe5a6e213d08a93c",
+      "bytes": 1441
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/Paper00-CorpusConstitutionAndTypeRegister-v1_0.json",
+      "sha256": "654ff1d4ff4ebf62a8aa814f386f6cc94b74d125f931fef81a23e1f5029aaeb1",
+      "bytes": 82033
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/Paper00-CorpusReproducibility-v1_0.json",
+      "sha256": "83eeef63fd66670019f54de6f8cc659ec7d868ba8dce651560bfc1ca60c2d4d6",
+      "bytes": 33146
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/Paper00-CorpusTargets-v1_0.json",
+      "sha256": "36f9a1a034eb350e29ba25b5dde0593fd778cfe5044b5d90585cdbaf3f0cbdce",
+      "bytes": 29693135
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/final_corpus/Paper00-TargetTerminationCertificates-v1_0.json",
+      "sha256": "b0a6016fec28cf56ff4230e6291bb2da455a1fcb78daef133deaa8ab110f6daa",
+      "bytes": 5820317
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/paper7a/CanonicalWriteVerification-v1_0.json",
+      "sha256": "51020ff69a811183eabbd5a86afbd934faa5db9206da046ab95c6b1ebf6731f6",
+      "bytes": 5374
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/paper7b/CanonicalWriteVerification-v1_0.json",
+      "sha256": "5025bc364514bbff598e90f75c2ef63c69d6d78a00414243eb1a0d2a537fe646",
+      "bytes": 5396
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/paper7c/CanonicalWriteVerification-v1_0.json",
+      "sha256": "79d2d64baed71c2330a82db29c186d3d4efb877376980702693cc9b381daa937",
+      "bytes": 5377
+    },
+    {
+      "file": "CorpusAudit-v2_345/coordination/global_audit/sequential_batch6/paper7d/CanonicalWriteVerification-v1_0.json",
+      "sha256": "0b78b4c16ed0938cd2bad584675314c03bb10e6090f7645dc7963a85794a0c73",
+      "bytes": 5271
+    }
+  ]
+}

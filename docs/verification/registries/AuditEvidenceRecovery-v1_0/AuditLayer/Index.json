@@ -1,0 +1,24 @@
+{
+  "source_release": "Paper00-PapersMinimal-v4_109.zip",
+  "source_release_sha256": "456d0600d153c8707c816163cf9bd3eef785bfc3fba399216955487999937179",
+  "source_manifest_sha256": "35cae03998df16b85317804bf2b9d1f02d573484241d30871121c58f87a3b7b7",
+  "scope": "Scoped technical proofs and historical recovery for framework v4.109.",
+  "physical_occurrence_inferred": false,
+  "version": "v1_0",
+  "proof_routes": "ProofRoutes.json",
+  "typed_edges": "TypedDependencyEdges.json",
+  "claim_ledger": "AuditClaimLedger.json",
+  "issue_registry": "IssueRegistry.json",
+  "recovered_evidence": "HistoricalEvidence.json",
+  "open_interfaces": "OpenInterfaces-v1_0.json",
+  "coverage": "CoverageAndValidation.json",
+  "artifact_hashes": {
+    "AuditClaimLedger.json": "26d7b63872ed3fb83455f9b5231ac7478e2631cbfc6757af0a7a588c8231c301",
+    "CoverageAndValidation.json": "ac82c695b7a948cdec13331fec0784f78cfa5097679ab6a5dd8d82d91a183ca4",
+    "HistoricalEvidence.json": "019508a8af86002a78bb5f5a82620b78f1f66b9a4a181d55cea5116d2ebec038",
+    "IssueRegistry.json": "fef340a83189e08f79b4d036f4112c53847b3487b365f38b85aef123e07ac431",
+    "OpenInterfaces-v1_0.json": "8450ba2833f3bd307a3b31e95ca2353638affbd5a10bf59ff85a27c4c02b8fad",
+    "ProofRoutes.json": "df991d7c0ea89a3f1dd3773708716b0ba3056d7e446f0e1d1e1dd60ea8b3321f",
+    "TypedDependencyEdges.json": "7d1be10c188cd2f24743b2fe0b8eb3eb390d12e53b7e8d8dd81dbc5c6a4d922e"
+  }
+}

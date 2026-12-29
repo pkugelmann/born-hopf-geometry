@@ -16,6 +16,9 @@ MAN = DOC/'manuscripts'
 def digest_bytes(b): return hashlib.sha256(b).hexdigest()
 
 def main(archive):
+    manifest_path = DOC / 'data' / 'manifest.json'
+    if 'parentPapersRelease' in json.loads(manifest_path.read_text(encoding='utf-8')):
+        raise SystemExit('This legacy script cannot update an author edition. Use scripts/refresh_framework.py.')
     m = re.fullmatch(r'Paper00-PapersMinimal-v(\d+)_(\d+)(?:\(\d+\))?\.zip', archive.name)
     if not m: raise ValueError('Expected a versioned Paper00-PapersMinimal-vU_W.zip file')
     version=f'v{m.group(1)}_{m.group(2)}'; pretty=f'v{m.group(1)}.{int(m.group(2)):03d}'

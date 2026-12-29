@@ -1,45 +1,44 @@
-# Publishing Born–Hopf Geometry on the existing GitHub repository
+# Publish Born–Hopf Geometry on GitHub Pages
 
-**Repository:** `https://github.com/pkugelmann/born-hopf-geometry` (branch `main`).
+The existing [Born–Hopf Geometry repository](https://github.com/pkugelmann/born-hopf-geometry) publishes `docs/` from `main`. The v1.6 website presents the v4.119 author edition, dated 29 December 2026.
 
-This is an **update**, not a new repository: `Paper00-GitHubPage-v1_3.zip` contains the complete replacement for the GitHub Pages website and research library, plus an upload script.
+## GitHub Pages setup
 
-## One terminal upload
+In the repository, open **Settings → Pages** and select **GitHub Actions** as the source under **Build and deployment**. The Pages workflow installs the Python dependencies, renders the editable content, runs the site checks and deploys `docs/`. Pull requests run a separate validation workflow.
 
-On macOS, Linux, or Windows with WSL/Git Bash, after downloading the ZIP into `~/Downloads`:
+After the workflow succeeds, check the [published website](https://pkugelmann.github.io/born-hopf-geometry/). If the workflow is missing, verify that `.github/workflows/pages.yml` is present on `main` and enabled in the repository's Actions settings.
 
-```bash
-mkdir -p ~/born-hopf-update && unzip -o ~/Downloads/Paper00-GitHubPage-v1_3.zip -d ~/born-hopf-update && bash ~/born-hopf-update/publish.sh
-```
+## Import the v4.119 edition
 
-The upload script clones the existing `main`, safely replaces only the managed site, content, scripts, workflows and root website metadata, validates hashes and internal links again, commits, and pushes. It **does not reset Git history** or delete unrelated files at the repository root. Your existing Git authentication must allow `git push` to `pkugelmann/born-hopf-geometry`. If GitHub prompts for credentials, authenticate via Git Credential Manager or `gh auth login` followed by `gh auth setup-git` (when GitHub CLI is installed); use a token rather than your GitHub account password for HTTPS.
-
-To inspect changes without committing/pushing, use:
+Run these commands from a checkout of the existing repository. Replace the first two paths with the local author-edition and companion-archive directories. The example uses the author-edition package layout, in which the PDF ZIP is under `output/`.
 
 ```bash
-bash ~/born-hopf-update/publish.sh --dry-run
+publication_dir=/path/to/author-edition
+companion_dir=/path/to/release-archives
+
+python3 -m pip install -r requirements-edit.txt
+python3 scripts/refresh_framework.py \
+  --source "$publication_dir/Born-Hopf-Geometry-v4.119-Source.zip" \
+  --pdfs "$publication_dir/output/Born-Hopf-Geometry-v4.119-PDFs.zip" \
+  --checksums "$publication_dir/Paper00-PublicationSHA256-v4_119.txt" \
+  --papers "$companion_dir/Paper00-PapersMinimal-v4_118.zip" \
+  --audits "$companion_dir/Paper00-ProofChainAudits-v1_169.zip" \
+  --dag "$companion_dir/Paper00-DAGAtlas-v2_113.zip" \
+  --geometry "$companion_dir/Paper00-S3StructureNetwork-v1_53.zip" \
+  --snapshot-date 2026-12-29 \
+  --site-version Paper00-GitHubPage-v1_6
+python3 scripts/render_content.py
+python3 scripts/check_site.py
 ```
 
-For a ZIP saved to another location, substitute its actual path. Only archives you explicitly downloaded locally are accessed; the script does not fetch an unpublished project archive.
+The importer verifies the edition ZIP checksums, all 31 manuscript pairs, current source anchors and original archive bindings. Use the source and PDF packages from the same publication, along with the exact companions named in its manifest. For another edition, check the arguments with `python3 scripts/refresh_framework.py --help` and use the matching dates, versions and original files.
 
-## Enable GitHub Pages once
+## Release asset and deployment
 
-In your repository, open **Settings → Pages**. Under **Build and deployment**, select **GitHub Actions** as the Source. The included `.github/workflows/pages.yml` installs the Markdown renderer, regenerates public HTML, validates the paper and archive hashes and deploys `docs/`. A separate workflow validates pull requests.
+The authenticated `Paper00-PapersMinimal-v4_118.zip` is approximately 162 MiB. Upload it as an asset on the repository's [`v4.119` GitHub Release](https://github.com/pkugelmann/born-hopf-geometry/releases/tag/v4.119) using its original filename. The other five ZIPs are below the regular Git file size limit and are served from `docs/data/`. The [archive record](RELEASE-ORIGINALS.md) lists the versions and their public download locations.
 
-When the Actions workflow succeeds, the expected published address is `https://pkugelmann.github.io/born-hopf-geometry/`. Publishing is performed by GitHub; creating this ZIP alone does not make the site live.
+After reviewing the generated changes, merge them to `main`. Once GitHub Pages deploys, check that the [Downloads page](https://pkugelmann.github.io/born-hopf-geometry/downloads.html) can reach the original Release asset and the five Pages archives.
 
-If the workflow does not appear, check that the hidden `.github/workflows/` directory was committed. The terminal upload includes hidden files automatically.
+## Editorial changes
 
-## Editable text and scientific snapshots
-
-**Replace explanations:** edit `content/site.json`, `content/framework.md`, `content/home.md`, `content/observables.md`, `content/pathways.md`, `content/updates.md` and `content/glossary.md`. Committing to `main` triggers a website rebuild and deployment. The PDF/TeX scientific sources are not rewritten by this editorial step.
-
-**Refresh the current framework later:** supply new versioned ZIPs to `scripts/refresh_framework.py` using `--papers`, `--audits`, `--dag`, and `--geometry`. The script validates all 31 paper pairs and checks that the DAG points to the exact source and audit archive bytes. Then run `python3 scripts/render_content.py` and `python3 scripts/check_site.py`, update public explanatory text and version markers, and commit.
-
-The current full archives are direct site downloads (`docs/data/`): PapersMinimal v3.077, ProofChainAudits v1.83, DAG Atlas v1.223 and S³ Structure Network v1.49. Every single file is under GitHub's 100 MiB normal-blob limit; Git LFS is not required for this release. Future archives may be larger and should be screened before adding them to Git.
-
-**Evidence limitation:** website validation checks file integrity, labels and links. It is not an independent global E3/E4 mathematical audit or a new physical source/measurement certificate.
-
-## Editing the Key ideas page
-
-`content/ideas.md` is the only text source for `docs/ideas.html`. Edit Markdown and commit; the Pages workflow rebuilds it. The main page and navigation link to this guide. The 149 X-post images were not supplied as part of `Paper00-XPosts-v1_12.md`, so they are not included as website assets.
+Edit the Markdown pages and homepage configuration under `content/`. The workflow rebuilds the generated HTML. To preview changes locally, follow the [editorial guide](content/EDITING.md). The [edition overview](https://pkugelmann.github.io/born-hopf-geometry/updates.html) records the source corrections and evidence scope.

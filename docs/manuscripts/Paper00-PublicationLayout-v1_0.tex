@@ -1,0 +1,36 @@
+% Shared A4 typography and navigation for the Born--Hopf publication edition.
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage{fancyhdr}
+\RequirePackage{microtype}
+\geometry{a4paper, left=23mm, right=23mm, top=24mm, bottom=25mm,
+          headheight=14pt, headsep=10pt, footskip=30pt}
+\raggedbottom
+
+% Technical volumes use three-digit section numbers and extended appendix letters.
+\makeatletter
+\renewcommand*{\l@section}[2]{\@dottedtocline{1}{0pt}{3em}{\bfseries #1}{#2}}
+\renewcommand*{\l@subsection}{\@dottedtocline{2}{3em}{4em}}
+\renewcommand*{\l@subsubsection}{\@dottedtocline{3}{7em}{5em}}
+\renewcommand*{\l@paragraph}{\@dottedtocline{4}{12em}{6em}}
+\renewcommand*{\l@subparagraph}{\@dottedtocline{5}{18em}{7em}}
+\makeatother
+
+% Explicit equation tags may repeat a printed number. Assign unique PDF anchors.
+\hypersetup{hypertexnames=false}
+\setlength{\emergencystretch}{3em}
+\setlength{\hfuzz}{0pt}
+
+\newcommand{\BHPublicationPaper}[3]{%
+  \hypersetup{hidelinks, pdftitle={Born--Hopf Geometry #1: #2},
+              pdfauthor={Peter Kugelmann}, pdfsubject={Born--Hopf Geometry, paper #1}}%
+  \fancypagestyle{bhpaper}{%
+    \fancyhf{}%
+    \fancyhead[L]{\small Born--Hopf Geometry}%
+    \fancyhead[R]{\small Paper #1}%
+    \fancyfoot[C]{\small\thepage}%
+    \renewcommand{\headrulewidth}{0.3pt}%
+  }%
+  \pagestyle{bhpaper}%
+  \date{\small Version #3 \enspace\textbar\enspace Framework v4.119}%
+}

@@ -2,7 +2,7 @@
 
 There is a useful way to read Born–Hopf's exceptional geometry: **one common finite core, two different extensions, and several differently typed physical questions**. The same Hurwitz structure participates in elementary-particle response and in the construction of hadronic sources. That does **not** mean every vertex is a particle, or that every geometric edge is a decay channel.
 
-The discussion below uses the current **PapersMinimal v3.077** sources (especially Papers I-B, III-C, V-B, VII-A and VII-B). The 55 latest source additions are integrated into the papers but have **not** been independently E3/E4-certified as a block in DAG Atlas v1.223. Source-level theorems and physical occurrence claims are identified separately.
+This guide links to the **v4.119 author edition**, especially Papers I-B, III-C, V-B, VII-A and VII-B. The cited mathematical constructions apply on the domains given in those papers. Physical occurrence still requires a source, dynamics and an observable readout.
 
 ## The essential picture: 2T, 2O and 2I
 
@@ -74,7 +74,7 @@ The useful role of 2I is **geometric organization and possible source/transition
 
 ![Original S³ structure-network diagram connecting icosahedral action, 600-cell geometry and associated finite comparison structures.](geometry/batch12_A5_600_E8_matrix_coefficient_bridge.svg)
 
-*Figure: original S³ Structure Network v1.49 diagram. The arrows record exact or stated geometric maps; they do not independently assert physical QCD transitions.*
+*Figure from the S³ Structure Network, preserved in v1.53. The arrows record the geometric maps described in the network.*
 
 For 2I's five three-dimensional core sectors, Paper VII-B derives a **15-dimensional mirror-contrast operator**. A single isolated core has zero internal contrast; a coherent two-core support can have nonzero contrast, with extreme magnitude **√15/10** in its declared normalization. That is a nontrivial geometric visibility result. It is **not** a meson mass, baryon mass, or branching fraction.
 
@@ -82,7 +82,7 @@ For 2I's five three-dimensional core sectors, Paper VII-B derives a **15-dimensi
 
 ## The new hadron construction: three faces around one Hurwitz edge
 
-The latest [Paper VII-A](paper.html?paper=Paper7A) contains a concrete finite baryon-source result. The Hurwitz 24-cell has **96 edges** and **96 triangular faces**. Every edge belongs to a special three-face fan: exactly **three distinct triangular faces** provide the minimal compatible **ℤ₃ center-triality cancellation** around that edge. The uniqueness statement is made in the native cellular chain complex; it is not a visual guess.
+[Paper VII-A](paper.html?paper=Paper7A) contains a finite baryon-source result. The Hurwitz 24-cell has **96 edges** and **96 triangular faces**. Every edge belongs to a special three-face fan: exactly **three distinct triangular faces** provide the minimal compatible **ℤ₃ center-triality cancellation** around that edge. The uniqueness statement applies in the native cellular chain complex.
 
 On a specified **homogeneous SU(3) product-heat reference measure**, the baryon edge determinant has the asymptotic expectation
 
@@ -96,9 +96,9 @@ An important downstream result is even more restrictive: after canonical source-
 
 ## How does a finite geometric channel become a measured decay?
 
-The latest strong-sector papers go beyond listing possible channels. They give exact **two-energy Schur/resolvent expressions** and **finite mixed-current moments** that can, once their source and Hamiltonian are fixed, determine matrix elements without inserting arbitrary per-channel weights. The finite symmetry analysis also identifies an octet–decuplet axial tensor structure, with a **relative primitive source-strength pattern 8:3:2:2** on its stated symmetric domain.
+The strong-sector papers give exact **two-energy Schur/resolvent expressions** and **finite mixed-current moments** that can determine matrix elements once their source and Hamiltonian are fixed. The finite symmetry analysis also identifies an octet–decuplet axial tensor structure, with a **relative primitive source-strength pattern 8:3:2:2** on its stated symmetric domain.
 
-Yet the distinction matters: **source-strength ratios are not partial-width ratios**. Physical decay widths depend on the actual action-selected parent/daughter poles, correctly normalized current, accessible final states and phase space, and an outgoing or absorptive dynamical limit. The most recent source-integration update leaves those physical commitments open rather than claiming a complete hadron lifetime theory.
+Turning source strengths into **physical decay widths** still requires the action-selected parent and daughter poles, the correctly normalized current, accessible final states and phase space, and an outgoing or absorptive dynamical limit.
 
 The proposed connection is therefore testable and precise:
 

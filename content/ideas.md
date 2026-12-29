@@ -1,6 +1,6 @@
 # Key ideas, explained through questions
 
-Born–Hopf Geometry is easiest to understand when each mathematical construction is connected to the **physical question it is supposed to answer**. These explanations are adapted from the project's *X Posts v1.12* series, then checked against the **PapersMinimal v3.077** manuscript snapshot. They are a reading guide, not replacements for the hypotheses and proofs in the papers.
+Born–Hopf Geometry is easiest to understand when each mathematical construction is connected to the **physical question it is supposed to answer**. This guide adapts the project's *X Posts v1.12* series and links to the relevant papers in the **v4.119 author edition**.
 
 Three statements must be kept separate: **a mathematical structure exists within the stated assumptions; a physical source or history actually realizes it; an experiment agrees with its predicted readout**. A result can be rigorous at the first level while remaining conditional at the next two.
 
@@ -117,7 +117,7 @@ The scalaron is **not an extra scalar field inserted alongside a gravitational t
 
 At high curvature, the framework has a **Starobinsky-type R²-dominated comparison regime**. The full action nevertheless retains its running response; it is not globally the simple constant-coefficient formula *R + βR²*. Its proposed cyclic start gives slow-roll readouts near **nₛ ≈ 0.96537** and **r ≈ 0.003422** in the manuscript's conventions.
 
-These numbers are **theoretical slow-roll outputs**, not a completed fit of the cosmic microwave background. A measured-amplitude test also needs the closed-S³ mode normalization, observed-pivot identification, perturbation transfer and reheating history. The proposed **complete-cap daughter cosmology** is a more conditional continuation: it describes the renewal of a constituted geometric structure across a source-exhausted causal domain, not the observed rebirth of our Universe or a simple bounce of its scale factor.
+These numbers are **theoretical slow-roll outputs**. A measured-amplitude test still needs the closed-S³ mode normalization, observed-pivot identification, perturbation transfer and reheating history. The v4.119 [Paper VI-C](paper.html?paper=Paper6C) specifies the conversion from the unit-sphere wavenumber to the physical wavenumber at Hubble crossing. The proposed **complete-cap daughter cosmology** describes the conditional renewal of a constituted geometric structure across a source-exhausted causal domain.
 
 **Read:** [Paper III-F](paper.html?paper=Paper3F) · [Paper VI-A](paper.html?paper=Paper6A) · [Paper VI-B](paper.html?paper=Paper6B).
 
@@ -141,7 +141,7 @@ For example, **√7 + √9** is the sum of two support magnitudes, while **√(7
 
 The next step is harder: **a dimensionless operator magnitude is not automatically a measured rest mass or resonance pole**. Raw hierarchy coordinates, finite overlap corrections, source normalization, running quark-mass conventions and scattering-pole definitions must all be treated in their own domains. The papers explicitly distinguish diagnostic near-measurement comparisons from selected absolute branches whose numbers do not coincide.
 
-**Read:** [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C) · [Latest proof obligations](research.html?type=obligations).
+**Read:** [Paper V-B](paper.html?paper=Paper5B) · [Paper V-C](paper.html?paper=Paper5C) · [Recorded proof obligations](research.html?type=obligations).
 
 ## What does the electroweak construction explain—and what is still a test?
 
@@ -162,17 +162,17 @@ This is where a geometry-first theory becomes falsifiable. It must determine **a
 - **Particles:** derive the physical source, pole masses, interaction amplitudes, branching fractions and lifetimes from the same admissible action.
 - **Gravity:** connect the microscopic action normalization to an operationally measured Newton coupling without separately inserting the desired answer.
 
-The latest v3.077 papers add finite comparison operators and hadronic transition structures. They **do not**, by that fact alone, complete those physical steps. The v1.223 dependency atlas explicitly keeps 55 new source labels separate from independent E3/E4 proof promotion.
+The v4.119 edition records targeted corrections and states the hypotheses of its finite comparison and hadron-transition results. The [publication overview](updates.html) describes the scope of those corrections and the physical inputs still needed. The v4.118 Atlas and audit records give the provenance of the inherited results.
 
 For direct inspection use the [31 primary papers](papers.html), [source-label and audit browser](research.html), and [verification records](verification.html).
 
 ---
 
-*Editorial provenance: selected and adapted from **Paper00-XPosts-v1_12** (15 threads, 149 short posts), using the corresponding **current v3.077 manuscripts** for the retained scientific scope. The X-thread PNG cards were not included in that Markdown upload, so this page uses text and links to the website's existing geometry diagrams rather than promising missing images.*
+*Editorial provenance. This guide adapts **Paper00-XPosts-v1_12** (15 threads, 149 short posts). Its original manuscript references used **PapersMinimal v3.077**. The links now point to the **v4.119 author edition**.*
 
 
 ## How does the Hurwitz core connect particles and hadrons?
 
 The complete binary octahedral normalizer **2O** has 48 unit quaternions and is used as the **working elementary-particle response carrier** in the current spectrum paper. The binary icosahedral **2I** has 120 elements—the vertices of the regular **600-cell**—and supplies a separate five-core geometry for hadron-source and spectral comparisons. Both retain the 24-element Hurwitz **2T** subgroup, but **2O is not a subgroup of 2I**.
 
-Read the illustrated [2O/2I matter geometry guide](matter.html) for the explicit 48 = (8 + 16) + (6 + 12 + 6) support, all three Hurwitz particle-split diagrams, the newest finite baryon-source results and the physical-decay obligations.
+Read the illustrated [2O/2I matter geometry guide](matter.html) for the explicit 48 = (8 + 16) + (6 + 12 + 6) support, all three Hurwitz particle-split diagrams, the finite baryon-source results and the physical-decay obligations.

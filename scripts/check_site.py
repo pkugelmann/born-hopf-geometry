@@ -1,129 +1,325 @@
 #!/usr/bin/env python3
-"""Publication integrity check: full current paper corpus, archive provenance,
-search index, audit link targets, source anchors and local HTML links.
+"""Check publication bytes, edition provenance, source indices, and site links.
 
-A PASS is a source/integrity/presentation check, never a proof audit.
+CI checks the external GitHub Release asset against local provenance records.
+It does not download the archive or rerun proof reviews.
 """
-import hashlib,html.parser,json,pathlib,re,sys,zipfile
-from urllib.parse import urlsplit, unquote
-ROOT=pathlib.Path(__file__).resolve().parents[1];DOC=ROOT/'docs'; errors=[]
-sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 
-class HTML(html.parser.HTMLParser):
-    def __init__(self):super().__init__();self.links=[];self.ids=set()
-    def handle_starttag(self,tag,attrs):
-        d=dict(attrs)
-        if 'id' in d:self.ids.add(d['id'])
-        if tag in ('a','link','script','img','iframe','source','base'):
-            val=d.get('href') or d.get('src')
-            if val:self.links.append((tag,val))
+import hashlib
+import html.parser
+import json
+import pathlib
+import re
+import sys
+from urllib.parse import unquote, urlsplit
+import zipfile
 
-def bad(message):errors.append(message)
-def need(ok,msg):
-    if not ok:bad(msg)
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+DOC = ROOT / 'docs'
+errors = []
 
-m=json.loads((DOC/'data/manifest.json').read_text(encoding='utf-8'))
-need(m['site']=='Paper00-GitHubPage-v1_5','Unexpected website package marker')
-need(len(m['papers'])==31 and len({p['code'] for p in m['papers']})==31,'Not 31 distinct primary papers')
-need(len(m['audits'])==45,'Not 45 Markdown audit reports')
-need(len(m['diagrams'])==13,'Not 13 SVG diagrams')
 
-pdf_seen=set();tex_seen=set()
-for p in m['papers']:
-    for kind,hashname,seen in [('pdf','pdfSha256',pdf_seen),('source','sourceSha256',tex_seen)]:
-        path=DOC/p[kind]
-        need(path.exists(),f'Missing {kind}: {path}')
-        if path.exists():need(sha(path)==p[hashname],f'Digest mismatch {path}')
-        need(path.name not in seen,f'Duplicate {kind} filename {path.name}')
-        seen.add(path.name)
-    need(bool(p.get('audit')) and (DOC/p['audit']).is_file(),p['code']+' audit link absent')
-need(len(list((DOC/'manuscripts').glob('Paper*.pdf')))==31,'Unexpected superseded/absent paper PDFs')
-need(len([p for p in (DOC/'manuscripts').glob('Paper*.tex') if re.match(r'Paper[1-7][A-G]-',p.name)])==31,'Unexpected superseded/absent primary paper TeX')
+class SiteHTML(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.ids = set()
 
-for a in m['archives']:
-    f=DOC/a['sitePath']
-    need(f.is_file(),f'Archive missing: {a["name"]}')
-    if f.exists():
-        need(f.stat().st_size==a['bytes'],f'Archive size mismatch: {a["name"]}')
-        need(sha(f)==a['sha256'],f'Archive SHA-256 mismatch: {a["name"]}')
-        need(f.stat().st_size<100*1024*1024,f'Archive exceeds GitHub single-file limit: {a["name"]}')
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if 'id' in attrs:
+            self.ids.add(attrs['id'])
+        if tag in ('a', 'link', 'script', 'img', 'iframe', 'source', 'base'):
+            target = attrs.get('href') or attrs.get('src')
+            if target:
+                self.links.append((tag, target))
 
-for visual in m.get('newVisuals',[]):
-    p=DOC/visual['path']
-    need(p.is_file(),f'Missing authored visual: {visual["path"]}')
-    if p.is_file(): need(sha(p)==visual['sha256'],f'Visual digest mismatch: {p}')
 
-for a in m['audits']:
-    need((DOC/a['href']).is_file(),'Missing report page '+a['href'])
-    need((DOC/'verification/reports'/a['name']).is_file(),'Missing original audit '+a['name'])
-for g in m['diagrams']:
-    need((DOC/'geometry'/g).is_file(),'Missing geometry diagram '+g)
+def need(ok, message):
+    if not ok:
+        errors.append(message)
 
-s=(DOC/'assets/explorer-data.js').read_text(encoding='utf-8')
-prefix='window.BH_EXPLORER='
-try:browser=json.loads(s.split(prefix,1)[1].strip().rstrip(';'))
-except Exception as e:bad(f'Explorer data invalid: {e}');browser={}
-if browser:
-    counts=browser['counts']
-    for field,items in [('anchors','labels'),('canonicalNodes','nodes'),('obligations','obligations'),('reports','audits'),('diagrams','diagrams')]:
-        need(len(browser[items])==counts[field],f'Explorer {field} count mismatch')
-    need(len({x['id'] for x in browser['labels']})==14366,'Duplicated or missing current labels')
-    need(sum(x['new'] for x in browser['labels'])==55,'Latest additions !=55')
-    need(len({x['id'] for x in browser['nodes']})==7667,'Duplicate or missing inherited DAG nodes')
-    need(counts['obligations']==130,'Retained obligation count changed')
-    source_lines={}
-    for x in browser['labels']:
-        filename=x['file']
-        if filename not in source_lines:
-            f=DOC/'manuscripts'/filename
-            if not f.exists():bad('Missing label source '+filename);continue
-            source_lines[filename]=f.read_text(encoding='utf-8').splitlines()
-        lines=source_lines[filename];n=x['line']
-        if not (isinstance(n,int) and 0<n<=len(lines) and x['id'] in lines[n-1]):
-            bad(f'Invalid exact source anchor {x["id"]}: {filename}:{n}')
 
-# Check that the release's active DAG actually identifies the precise papers and audit bytes.
-try:
-    dag_path=next(DOC/'data'/a['name'] for a in m['archives'] if 'DAGAtlas' in a['name'])
-    with zipfile.ZipFile(dag_path) as z:
-        name=f'Paper00-DAGAtlas-{m["dagRelease"]}/DAG/ActiveRelease-{m["dagRelease"]}.json'
-        active=json.loads(z.read(name))
-    papers=next(a for a in m['archives'] if 'PapersMinimal' in a['name'])
-    audits=next(a for a in m['archives'] if 'ProofChainAudits' in a['name'])
-    need(active['source_archive_sha256']==papers['sha256'],'DAG/source ZIP SHA mismatch')
-    need(active['audit_archive_sha256']==audits['sha256'],'DAG/audit ZIP SHA mismatch')
-    need(active['current_source_label_count']==14366,'DAG current anchor count mismatch')
-    need(active['canonical_node_count']==7667,'DAG canonical node count mismatch')
-    need(active['proof_status_promotions_this_release']==0,'Unexpected proof-status promotion')
-    need(active['physical_occurrence_promotions']==0,'Unexpected physical status promotion')
-except Exception as ex:bad('Cannot check current DAG release metadata: '+str(ex))
+def sha(path):
+    with path.open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
 
-files=list(DOC.rglob('*.html')); parsed={}
-for f in files:
-    obj=HTML();obj.feed(f.read_text(encoding='utf-8'))
-    parsed[f.resolve()]=obj
-for f,obj in parsed.items():
-    base=f.parent
-    for tag,link in obj.links:
-        if tag=='base':
-            base=(f.parent/link).resolve()
+
+def check_archives(entries):
+    archives = {entry['kind']: entry for entry in entries}
+    need(len(archives) == len(entries), 'Duplicate archive kinds')
+    need(len({entry['name'] for entry in archives.values()}) == len(archives), 'Duplicate archive names')
+    for kind, entry in archives.items():
+        name = entry['name']
+        need(name == pathlib.Path(name).name and name.endswith('.zip'), f'Invalid archive name: {name}')
+        need(re.fullmatch(r'[a-f0-9]{64}', entry['sha256']), f'Invalid archive digest: {name}')
+        need(entry['bytes'] > 0, f'Invalid archive size: {name}')
+        if kind == 'parent-papers':
+            link = urlsplit(entry['sitePath'])
+            prefix = '/pkugelmann/born-hopf-geometry/releases/download/'
+            path = unquote(link.path)
+            asset = path.removeprefix(prefix).split('/')
+            need(link.scheme == 'https' and link.netloc == 'github.com' and path.startswith(prefix)
+                 and len(asset) == 2 and asset[0] not in ('', '.', '..') and asset[1] == name
+                 and not (link.query or link.fragment), f'Invalid external GitHub Release asset: {name}')
             continue
-        if link.startswith(('http:','https:','mailto:','tel:','javascript:','data:')):continue
-        parts=urlsplit(link);path=unquote(parts.path)
-        dest=(base/path).resolve() if path else f
-        if not dest.exists():bad(f'{f.relative_to(ROOT)}: broken link {link}')
-        elif DOC.resolve() not in dest.parents and dest!=DOC.resolve():bad(f'{f.relative_to(ROOT)}: link escapes site {link}')
-        # Check a local fragment only for public navigation pages. Audit reports
-        # contain original Markdown citation syntax with historical fragment refs.
-        elif parts.fragment and dest.suffix=='.html' and (f.parent==DOC):
-            if dest in parsed and unquote(parts.fragment) not in parsed[dest].ids:
-                bad(f'{f.relative_to(ROOT)}: broken anchor {link}')
+        expected_path = f'data/{name}'
+        need(entry['sitePath'] == expected_path, f'Invalid local archive path: {entry["sitePath"]}')
+        local = DOC / expected_path
+        size = local.stat().st_size
+        need(size == entry['bytes'], f'Archive size mismatch: {name}')
+        need(size <= 100 * 1024 * 1024, f'Archive exceeds GitHub single-file limit: {name}')
+        need(sha(local) == entry['sha256'], f'Archive SHA-256 mismatch: {name}')
+    return archives
 
-for name in ['index.html','ideas.html','matter.html','papers.html','paper.html','framework.html','observables.html','pathways.html','updates.html','research.html','geometry.html','verification.html','downloads.html','about.html','glossary.html','.nojekyll']:
-    need((DOC/name).exists(),'Missing publication entry '+name)
-need((ROOT/'.github/workflows/pages.yml').exists(),'GitHub Pages workflow absent')
-print(f"Checked {len(m['papers'])} current paper pairs, {len(m['audits'])} reports, {len(files)} HTML pages, {len(m['diagrams'])} SVGs, {len(browser.get('labels',[]))} exact label anchors and {len(m['archives'])} archive digests")
-if errors:
-    for e in errors[:100]:print('FAIL:',e)
-    print('TOTAL:',len(errors),'integrity/navigation failures');sys.exit(1)
-print('PASS: source hashes, cross-archive provenance, current source anchors and local links. This is NOT a global E3/E4 proof audit.')
+
+def member_sha(bundle, member):
+    return hashlib.sha256(bundle.read(member)).hexdigest()
+
+
+def verify_papers(papers, book, receipt, source, pdf):
+    by_code = {paper['code']: paper for paper in papers}
+    records = book['active_source_papers']
+    publications = receipt['publications']
+    need(len(by_code) == len(papers), 'Duplicate paper codes in website manifest')
+    need(by_code.keys() == records.keys() == publications.keys(), 'Website, author, and build paper inventories differ')
+    need(receipt['manuscripts'] == len(records), 'Build receipt manuscript count mismatch')
+    need(receipt['pages'] == sum(row['pdf_pages'] for row in records.values()), 'Build receipt total page count mismatch')
+    pdfs = {row['pdf'] for row in records.values()}
+    tex = {row['source_file'] for row in records.values()}
+    need(len(pdfs) == len(tex) == len(records), 'Duplicate filenames in author inventory')
+    need({p.name for p in (DOC / 'manuscripts').glob('Paper*.pdf')} == pdfs,
+         'Unexpected superseded or missing paper PDFs')
+    need({p.name for p in (DOC / 'manuscripts').glob('Paper[1-7][A-G]-*.tex')}
+         - {book['historical_math_import']['file']} == tex, 'Unexpected superseded or missing primary TeX sources')
+    need({name for name in pdf.namelist() if name.endswith('.pdf')} == {f'pdf/{name}' for name in pdfs},
+         'Author PDF bundle contents differ from author inventory')
+    for code, record in records.items():
+        paper, publication = by_code[code], publications[code]
+        for field, web_hash, name, digest, bundle, member in (
+            ('source', 'sourceSha256', record['source_file'], record['source_sha256'], source, record['source_file']),
+            ('pdf', 'pdfSha256', record['pdf'], record['pdf_sha256'], pdf, f'pdf/{record["pdf"]}'),
+        ):
+            path = f'manuscripts/{name}'
+            need(paper[field] == path and paper[web_hash] == digest, f'{code}: website {field} differs from author manifest')
+            need(member_sha(bundle, member) == digest, f'{code}: {field} author ZIP digest mismatch')
+            need(sha(DOC / path) == digest, f'{code}: published {field} differs from author ZIP')
+        need(publication['file'] == record['pdf'] and publication['pages'] == paper['pages'] == record['pdf_pages'],
+             f'{code}: build receipt or website PDF page count mismatch')
+        audit = paper.get('audit')
+        if audit:
+            need((DOC / audit).is_file(), f'{code}: missing companion audit page')
+
+
+def verify_author_edition(manifest, archives):
+    release = manifest['papersRelease']
+    prefix = f'Born-Hopf-Geometry-{release.replace("_", ".")}'
+    source_entry, pdf_entry = archives['author-source'], archives['author-pdfs']
+    need(source_entry['name'] == f'{prefix}-Source.zip' and pdf_entry['name'] == f'{prefix}-PDFs.zip',
+         'Website names different author bundle editions')
+    need(manifest['sourceReleaseSha256'] == source_entry['sha256'], 'Website author source digest mismatch')
+    with zipfile.ZipFile(DOC / source_entry['sitePath']) as source, zipfile.ZipFile(DOC / pdf_entry['sitePath']) as pdf:
+        book_name = f'Paper00-CurrentSourceManifest-{release}.json'
+        values = []
+        for key, name in (
+            ('sourceManifest', book_name),
+            ('sourceAnchorMap', f'Paper00-CurrentSourceAnchorMap-{release}.json'),
+            ('buildVerification', f'Paper00-BuildVerification-{release}.json'),
+        ):
+            raw = source.read(name)
+            need((DOC / manifest[key]).read_bytes() == raw, f'Published metadata differs from author ZIP: {name}')
+            values.append(json.loads(raw))
+        book, anchor_map, receipt = values
+        need(book['release'] == anchor_map['release'] == receipt['edition'] == release,
+             'Author manifest, anchor map, and build receipt identify different editions')
+        need(receipt['source_manifest_sha256'] == member_sha(source, book_name),
+             'Build receipt does not bind the author source manifest')
+        verify_papers(manifest['papers'], book, receipt, source, pdf)
+        active, imported, source_lines = {}, {}, {}
+        records = book['active_source_papers']
+        historical = book['historical_math_import']
+        need(member_sha(source, historical['file']) == historical['sha256'], 'Historical mathematics import digest mismatch')
+        need(sha(DOC / 'manuscripts' / historical['file']) == historical['sha256'], 'Published historical import differs from author ZIP')
+        for label, anchor in anchor_map['claims'].items():
+            filename = anchor['source_file']
+            if anchor['scope'] == 'active':
+                need(records[anchor['paper']]['source_file'] == filename, f'{label}: wrong current paper file')
+                active[label] = anchor
+            elif anchor['scope'] == 'historical_math_import':
+                need(filename == historical['file'], f'{label}: wrong historical import source file')
+                imported[label] = anchor
+            else:
+                need(False, f'{label}: unknown author anchor scope {anchor["scope"]}')
+            if filename not in source_lines:
+                source_lines[filename] = source.read(filename).decode('utf-8').splitlines()
+            lines = source_lines[filename]
+            line = anchor['line']
+            need(isinstance(line, int) and 0 < line <= len(lines) and f'\\label{{{label}}}' in lines[line - 1],
+                 f'Invalid exact source anchor {label}: {filename}:{line}')
+        need(len(active) == book['source_label_count'] == receipt['source_labels'], 'Author active anchor count mismatch')
+        need(len(imported) == receipt['historical_import_labels'] == manifest['explorerCounts']['historicalImportLabels'],
+             'Author historical import anchor count mismatch')
+    return book, active
+
+
+def verify_companions(manifest, archives, book):
+    parent, atlas, audits, network = (archives[kind] for kind in ('parent-papers', 'dag', 'proof-audits', 'geometry'))
+    parent_name = f'Paper00-PapersMinimal-{manifest["parentPapersRelease"]}.zip'
+    need(parent['name'] == book['parent_archive'] == parent_name and
+         parent['sha256'] == book['parent_archive_sha256'] == manifest['parentPapersSha256'],
+         'Author edition parent PapersMinimal archive mismatch')
+    need(atlas['name'] == book['historical_atlas'] and atlas['sha256'] == book['historical_atlas_sha256'],
+         'Author edition atlas archive mismatch')
+    need(audits['name'] == book['historical_proof_audit'] and audits['sha256'] == book['historical_proof_audit_sha256'],
+         'Author edition audit archive mismatch')
+    with zipfile.ZipFile(DOC / atlas['sitePath']) as dag:
+        release = json.loads(dag.read(f'DAG/ActiveRelease-{manifest["dagRelease"]}.json'))
+        need(release['release'] == manifest['dagRelease'] and release['archive'] == atlas['name'],
+             'Website names a different DAG edition from the archive')
+        need(release['source_release'] == parent['name'] and release['source_archive_sha256'] == parent['sha256'],
+             'DAG release does not bind the authenticated PapersMinimal parent')
+        audit_archive = release['proof_audit_archive']
+        need(audit_archive['archive'] == audits['name'] and audit_archive['sha256'] == audits['sha256'],
+             'DAG release does not bind the companion audit archive')
+        registry = release['current_registered_audit_layers']
+        need(member_sha(dag, registry) == release['current_registered_audit_layers_sha256'],
+             'DAG audit layer registry digest mismatch')
+        layers = json.loads(dag.read(registry))
+        need(layers['proofchain_audits_external'] == audits['name'] and layers['proofchain_audits_sha256'] == audits['sha256'],
+             'DAG audit layer registry binds a different audit archive')
+        graph = release['historical_canonical_graph']
+        need(member_sha(dag, graph) == release['historical_canonical_sha256'], 'Inherited canonical graph digest mismatch')
+        nodes = json.loads(dag.read(graph))['nodes']
+    audit_root = f'Paper00-ProofChainAudits-{manifest["auditRelease"]}'
+    need(audits['name'] == f'{audit_root}.zip', 'Website audit edition differs from the companion audit archive')
+    with zipfile.ZipFile(DOC / audits['sitePath']) as bundle:
+        index = json.loads(bundle.read(f'{audit_root}/{audit_archive["current_index"]}'))
+        need(index['release'] == audits['name'] and index['paired_atlas'] == atlas['name'] and
+             index['source_release'] == parent['name'] and index['source_release_sha256'] == parent['sha256'] and
+             index['source_manifest_sha256'] == release['external_source_manifest_sha256'],
+             'Audit index identifies a different source or paired atlas')
+        for audit in manifest['audits']:
+            need((DOC / audit['href']).is_file(), f'Missing report page {audit["href"]}')
+            original = DOC / 'verification/reports' / audit['name']
+            need(sha(original) == member_sha(bundle, f'{audit_root}/{audit["name"]}'),
+                 f'Published audit differs from archive: {audit["name"]}')
+    geometry_root = f'Paper00-S3StructureNetwork-{manifest["geometryRelease"]}'
+    need(network['name'] == f'{geometry_root}.zip', 'Website geometry edition differs from the companion network')
+    with zipfile.ZipFile(DOC / network['sitePath']) as bundle:
+        data = json.loads(bundle.read(f'{geometry_root}/MANIFEST.json'))
+        geometry_source = f'Paper00-PapersMinimal-{manifest["geometrySourceRelease"]}.zip'
+        need(data['archive_root'] == geometry_root and data['paper_owner_snapshot'] == geometry_source,
+             'Geometry network has a different edition or paper-owner snapshot')
+        diagrams = {pathlib.Path(row['path']).name: row for row in data['files'] if row['path'].endswith('.svg')}
+        need(set(manifest['diagrams']) == diagrams.keys(), 'Geometry network diagram inventory mismatch')
+        for name, row in diagrams.items():
+            need(sha(DOC / 'geometry' / name) == row['sha256'] == member_sha(bundle, f'{geometry_root}/{row["path"]}'),
+                 f'Published geometry diagram differs from archive: {name}')
+    return {node['id'] for node in nodes if node.get('id')}
+
+
+def read_js(name, assignment):
+    contents = (DOC / 'assets' / name).read_text(encoding='utf-8')
+    return json.loads(contents.split(assignment, 1)[1].strip().rstrip(';'))
+
+
+def check_indices(manifest, active_anchors, canonical_nodes):
+    browser = read_js('explorer-data.js', 'window.BH_EXPLORER=')
+    catalog = read_js('catalog.js', 'window.BH_CATALOG=')
+    counts = browser['counts']
+    need(counts == manifest['explorerCounts'], 'Website and explorer counts differ')
+    need(catalog['papers'] == manifest['papers'] and catalog['archives'] == manifest['archives'],
+         'Browser catalog differs from the publication inventory')
+    need(catalog['release'] == manifest['papersRelease'].replace('_', '.'), 'Browser catalog edition mismatch')
+    for browser_key, manifest_key in (
+        ('sourceRelease', 'papersRelease'), ('integrationRelease', 'parentPapersRelease'),
+        ('dagRelease', 'dagRelease'), ('auditsRelease', 'auditRelease'),
+    ):
+        need(browser[browser_key] == manifest[manifest_key], f'Explorer {browser_key} edition mismatch')
+    need(counts['papers'] == len(manifest['papers']), 'Explorer paper count mismatch')
+    for count_field, item_field in (
+        ('anchors', 'labels'), ('canonicalNodes', 'nodes'), ('obligations', 'obligations'),
+        ('reports', 'audits'), ('diagrams', 'diagrams'),
+    ):
+        need(counts[count_field] == len(browser[item_field]), f'Explorer {count_field} count mismatch')
+    labels = {row['id']: row for row in browser['labels']}
+    nodes = {row['id']: row for row in browser['nodes']}
+    need(len(labels) == len(browser['labels']) and labels.keys() == active_anchors.keys(),
+         'Explorer source labels differ from the active author anchor map')
+    need(len(nodes) == len(browser['nodes']) and nodes.keys() == canonical_nodes,
+         'Explorer canonical nodes differ from the inherited DAG graph')
+    need(sum(bool(row['new']) for row in labels.values()) == counts['newLabels'], 'Explorer integration label count mismatch')
+    for label in labels.keys() & active_anchors.keys():
+        row, expected = labels[label], active_anchors[label]
+        need((row['paper'], row['file'], row['line']) == (expected['paper'], expected['source_file'], expected['line']),
+             f'Explorer label points to the wrong edition location: {label}')
+    for label, node in nodes.items():
+        current = active_anchors.get(label)
+        need(bool(node['current_anchor']) == bool(current), f'DAG node anchor state mismatch: {label}')
+        if current:
+            need((node['source_file'], node['source_line']) == (current['source_file'], current['line']),
+                 f'DAG node points to the wrong current source: {label}')
+
+
+
+def check_html_links():
+    parsed = {}
+    for path in DOC.rglob('*.html'):
+        page = SiteHTML()
+        page.feed(path.read_text(encoding='utf-8'))
+        parsed[path.resolve()] = page
+    for path, page in parsed.items():
+        base = path.parent
+        for tag, link in page.links:
+            if tag == 'base':
+                base = (path.parent / link).resolve()
+                continue
+            parts = urlsplit(link)
+            if parts.scheme or parts.netloc:
+                continue
+            relative = unquote(parts.path)
+            dest = (base / relative).resolve() if relative else path
+            location = path.relative_to(ROOT)
+            if not dest.exists():
+                need(False, f'{location}: broken link {link}')
+            elif DOC not in dest.parents and dest != DOC:
+                need(False, f'{location}: link escapes site {link}')
+            elif parts.fragment and dest in parsed and path.parent == DOC:
+                # Audit transcriptions may contain historical Markdown fragment references.
+                need(unquote(parts.fragment) in parsed[dest].ids, f'{location}: broken anchor {link}')
+    return len(parsed)
+
+
+def main():
+    manifest = json.loads((DOC / 'data/manifest.json').read_text(encoding='utf-8'))
+    archives = check_archives(manifest['archives'])
+    book, active_anchors = verify_author_edition(manifest, archives)
+    canonical_nodes = verify_companions(manifest, archives, book)
+    check_indices(manifest, active_anchors, canonical_nodes)
+    for visual in manifest.get('newVisuals', []):
+        path = DOC / visual['path']
+        need(sha(path) == visual['sha256'], f'Visual digest mismatch: {path}')
+    html_pages = check_html_links()
+    for name in (
+        'index.html', 'ideas.html', 'matter.html', 'papers.html', 'paper.html', 'framework.html',
+        'observables.html', 'pathways.html', 'updates.html', 'research.html', 'geometry.html',
+        'verification.html', 'downloads.html', 'about.html', 'glossary.html', '.nojekyll',
+    ):
+        need((DOC / name).is_file(), f'Missing publication entry {name}')
+    need((ROOT / '.github/workflows/pages.yml').is_file(), 'GitHub Pages workflow absent')
+    print(f"Checked {len(manifest['papers'])} current paper pairs, {len(manifest['audits'])} reports, "
+          f"{html_pages} HTML pages, {len(manifest['diagrams'])} SVGs, {len(active_anchors)} exact active anchors "
+          f"and {len(archives)} archive records")
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (OSError, KeyError, ValueError, zipfile.BadZipFile) as exc:
+        need(False, f'Cannot read or validate publication data: {exc}')
+    if errors:
+        for error in errors[:100]:
+            print('FAIL:', error)
+        print('TOTAL:', len(errors), 'integrity/navigation failures')
+        sys.exit(1)
+    print('PASS: author edition bytes, edition-specific archive provenance, source anchors, and site links.')

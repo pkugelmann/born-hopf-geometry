@@ -16,11 +16,35 @@ MANIFEST = json.loads((DOC/'data/manifest.json').read_text(encoding='utf-8'))
 PAPER_RELEASE = MANIFEST['papersRelease'].replace('_', '.')
 DAG_RELEASE = MANIFEST['dagRelease'].replace('_','.')
 AUDIT_RELEASE = MANIFEST['auditRelease'].replace('_','.')
+PARENT_RELEASE = MANIFEST['parentPapersRelease'].replace('_', '.')
+INTEGRATION_RELEASE = MANIFEST['integrationRelease'].replace('_', '.')
+GEOMETRY_RELEASE = MANIFEST['geometryRelease'].replace('_', '.')
+PAPER_COUNT = len(MANIFEST['papers'])
 E = lambda x: html.escape(str(x), quote=True)
-pretty = lambda version: version.replace('_','.')
 MARKDOWN = mistune.create_markdown(escape=True, plugins=['table','strikethrough','url'])
-STYLE_VERSION = hashlib.sha256((DOC / 'assets' / 'styles.css').read_bytes()).hexdigest()[:12]
-STYLE_LINK = re.compile(r'(href="assets/styles\.css)(?:\?v=[0-9a-f]+)?(")')
+ASSET_NAMES = ('styles.css', 'catalog.js', 'main.js', 'explorer-data.js', 'explorer.js')
+ASSET_VERSIONS = {name: hashlib.sha256((DOC / 'assets' / name).read_bytes()).hexdigest()[:12]
+                  for name in ASSET_NAMES}
+ASSET_LINK = re.compile(r'((?:href|src)="assets/)(' + '|'.join(map(re.escape, ASSET_NAMES)) + r')(?:\?v=[0-9a-f]+)?(")')
+SOCIAL_IMAGE = 'https://pkugelmann.github.io/born-hopf-geometry/assets/social-preview.png'
+
+
+def versioned_assets(markup):
+    # Keep generated pages, scripts and their versioned data in sync across caches.
+    return ASSET_LINK.sub(
+        lambda match: f'{match[1]}{match[2]}?v={ASSET_VERSIONS[match[2]]}{match[3]}', markup
+    )
+
+
+def social_card(markup):
+    if '<meta property="og:image"' in markup:
+        return markup
+    image_tags = (f'<meta property="og:image" content="{E(SOCIAL_IMAGE)}">'
+                  '<meta property="og:image:width" content="1280">'
+                  '<meta property="og:image:height" content="640">'
+                  '<meta property="og:image:alt" content="Born–Hopf Geometry. From geometry to measurement.">'
+                  '<meta name="twitter:card" content="summary_large_image">')
+    return markup.replace('</head>', image_tags+'</head>', 1)
 
 # Use an existing generated homepage as the common visual shell. The HTML is
 # committed, so markdown changes need no import at site runtime.
@@ -60,8 +84,8 @@ def make_footer():
 <p>A geometry-first research programme working from mathematical structures to specific questions about measurable physics.</p>
 <p class="foot-muted">Author: {E(DATA['author'])} · Source snapshot: {E(MANIFEST['snapshotDate'])}</p></div><div>
 <h3>Understand</h3><a href="index.html">Start here</a><a href="framework.html">The framework explained</a><a href="ideas.html">Key ideas in plain language</a><a href="matter.html">2O / 2I: particles &amp; hadrons</a><a href="pathways.html">Reading pathways</a><a href="observables.html">Observable questions</a><a href="updates.html">What changed</a><a href="glossary.html">Key terms</a></div><div>
-<h3>Research archive</h3><a href="research.html">Browse theorem labels &amp; issues</a><a href="papers.html">31 manuscripts</a><a href="geometry.html">Geometry diagrams</a><a href="verification.html">Verification records</a><a href="downloads.html">Downloads &amp; provenance</a><a href="about.html">About &amp; citation</a></div></div>
-<div class="container footer-bottom"><span>Paper corpus: {E(PAPER_RELEASE)} · DAG atlas: {E(DAG_RELEASE)} · Audits: {E(AUDIT_RELEASE)}</span><span>Mathematical construction, physical realization, and observation are distinct claims.</span></div></footer>'''
+<h3>Research archive</h3><a href="research.html">Browse theorem labels &amp; issues</a><a href="papers.html">{PAPER_COUNT} manuscripts</a><a href="geometry.html">Geometry diagrams</a><a href="verification.html">Verification records</a><a href="downloads.html">Downloads &amp; provenance</a><a href="about.html">About &amp; citation</a></div></div>
+<div class="container footer-bottom"><span>Author edition {E(PAPER_RELEASE)} · Companion DAG {E(DAG_RELEASE)} and audits {E(AUDIT_RELEASE)}</span><span>Mathematical construction, physical realization, and observation are distinct claims.</span></div></footer>'''
 
 def slug(text):
     text = html.unescape(re.sub(r'<[^>]+>', '', text)).split(':', 1)[0]
@@ -87,8 +111,6 @@ def render_markdown(name):
 
 def shell(title, main, active, description):
     head = re.sub(r'<title>.*?</title>', '<title>'+E(title)+' · Born–Hopf Geometry</title>', HEAD)
-    # Generated layouts must reach returning visitors with their matching stylesheet.
-    head = STYLE_LINK.sub(r'\g<1>?v='+STYLE_VERSION+r'\g<2>', head)
     head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>'+E(description), head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>'+E(title+' — Born–Hopf Geometry'), head)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>'+E(description), head)
@@ -96,7 +118,7 @@ def shell(title, main, active, description):
     head = re.sub(r'<body data-page="[^"]*"', '<body data-page="'+E(active)+'"', head)
     if active=='research': head=head.replace('</head>','<script src="assets/explorer-data.js" defer></script><script src="assets/explorer.js" defer></script></head>')
     foot = re.sub(r'<footer class="site-footer">.*?</footer>', make_footer(), FOOT, flags=re.S)
-    return '<!-- GENERATED by scripts/render_content.py; edit files in content/ -->\n'+head+'<main id="main">'+main+'</main>'+foot
+    return '<!-- GENERATED by scripts/render_content.py; edit files in content/ -->\n'+versioned_assets(social_card(head))+'<main id="main">'+main+'</main>'+foot
 
 def anchor_button(text,href,variant):
     return f'<a class="btn btn-{variant}" href="{E(href)}">{E(text)} <span aria-hidden="true">→</span></a>'
@@ -122,7 +144,7 @@ def render_home():
 {anchor_button(o['secondary_link']['title'],o['secondary_link']['href'],'secondary')}
 <a class="btn btn-channel" href="{E(o['video_link']['href'])}"><span class="play-icon" aria-hidden="true"></span>{E(o['video_link']['title'])}</a>
 </div>
-<div class="hero-meta"><span><strong>Author</strong> {E(DATA['author'])}</span><span><strong>Manuscripts</strong> 31</span><span><strong>Source edition</strong> {E(PAPER_RELEASE)}</span></div></div>{ART}</div></div></section>
+<div class="hero-meta"><span><strong>Author</strong> {E(DATA['author'])}</span><span><strong>Manuscripts</strong> {PAPER_COUNT}</span><span><strong>Author edition</strong> {E(PAPER_RELEASE)}</span></div></div>{ART}</div></div></section>
 <div class="stats"><div class="container stat-grid"><div class="stat"><div class="stat-value">S³</div><div class="stat-label">Compact geometry</div></div><div class="stat"><div class="stat-value">M₈</div><div class="stat-label">Reciprocal construction</div></div><div class="stat"><div class="stat-value">I–VII</div><div class="stat-label">Research series</div></div><div class="stat"><div class="stat-value">31</div><div class="stat-label">Primary manuscripts</div></div></div></div>
 <section class="section section-alt"><div class="container"><div class="eyebrow">Questions that lead into the theory</div><div class="section-head"><h2>Start with what deserves an explanation.</h2><p>Short scientific introductions adapted from the project's 149-post question-led series, with the current papers and status boundaries.</p></div><div class="route-cards">{featured}</div><a class="micro-link" href="ideas.html">Explore all key ideas →</a></div></section>
 <section class="section"><div class="container"><div class="eyebrow">The working idea</div><div class="section-head"><h2>Geometry as a source of constraints.</h2><p>Not a metaphor for physics, but an attempt to make physics follow from operators that geometry allows.</p></div><div class="concept-grid">{concepts}</div></div></section>
@@ -138,7 +160,7 @@ INTRO={
  'observables':('From geometry to observables','The measured questions the theory must answer—and the exact links that remain to be established.','What has to be explained?'),
  'glossary':('Glossary','Clear definitions of the geometry and physics terminology used across the research.','The language of the framework'),
  'pathways':('Choose a route through the research','Understand how the mathematical layers connect to the physical questions.','Guided reading'),
- 'updates':('What changed in the current framework','A source-grounded explanation of the newest finite mathematical constructions and their scope.','Framework v3.077')
+ 'updates':('What changed in the current framework','Edition revisions, their source evidence and the open physical requirements.',f'Author edition {PAPER_RELEASE}')
 }
 
 def render_reader(key):
@@ -150,55 +172,66 @@ def render_reader(key):
     (DOC/(key+'.html')).write_text(shell(title,main,key,description),encoding='utf-8')
 
 def replace_other_page_nav_and_footer():
-    excludes={'index.html','ideas.html','matter.html','framework.html','observables.html','glossary.html','pathways.html','updates.html','research.html','geometry.html','downloads.html','verification.html','about.html'}
+    excludes={'index.html','ideas.html','matter.html','framework.html','observables.html','glossary.html','pathways.html','updates.html','research.html','geometry.html','downloads.html','verification.html','about.html','papers.html'}
     for page in DOC.rglob('*.html'):
         if page.parent==DOC and page.name in excludes:continue
         txt=page.read_text(encoding='utf-8')
         active='papers' if page.name in ('paper.html','papers.html') else 'verification' if 'verification' in page.parts else None
         txt = re.sub(r'<nav class="main-nav".*?</nav>',navbar(active),txt,flags=re.S)
         txt = re.sub(r'<footer class="site-footer">.*?</footer>',make_footer(),txt,flags=re.S)
-        page.write_text(txt,encoding='utf-8')
-
-def update_footers_without_repeating():
-    pass
+        page.write_text(versioned_assets(social_card(txt)),encoding='utf-8')
 
 
 def page_hero(eyebrow,title,desc):
     return f'<section class="page-hero"><div class="container"><div class="eyebrow">{E(eyebrow)}</div><h1>{E(title)}</h1><p>{E(desc)}</p></div></section>'
 
+def render_papers():
+    description = f'Search the {PAPER_COUNT} manuscripts in the {PAPER_RELEASE} author edition. Open each complete PDF or inspect its exact LaTeX source.'
+    main = page_hero('Papers I–VII', 'Research manuscript library', description)
+    main += f'''<div class="container page-section">
+<div class="catalog-tools"><label class="search-box" for="paper-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 5 5"/></svg><input id="paper-search" type="search" placeholder="Search topics, titles or paper codes" autocomplete="off"></label><span class="count-label" id="paper-count" aria-live="polite">{PAPER_COUNT} manuscripts</span></div>
+<div id="paper-filters" class="filter-row" role="group" aria-label="Filter by volume"></div>
+<div id="paper-catalog" class="paper-list" aria-live="polite"></div>
+<p class="muted-small" style="margin-top:26px">The PDFs and sources retain the author edition’s filenames and bytes. <a href="downloads.html">Download complete bundles and checksums</a>.</p></div>'''
+    (DOC/'papers.html').write_text(shell('Manuscripts', main, 'papers', description), encoding='utf-8')
+
 def render_research():
     c=MANIFEST['explorerCounts']
     cards=[('Follow a reading route','Start with a physical question, then trace the mathematical steps.','pathways.html'),
-           ('What is new?','Understand the v3.077 additions and their precise limitations.','updates.html'),
-           ('Proof and evidence','Read versioned audit records, not a single framework-wide verdict.','verification.html')]
+           ('What changed?',f'Read the corrections and open requirements in the {PAPER_RELEASE} author edition.','updates.html'),
+           ('Proof and evidence','Read audit records with their source versions and stated scope.','verification.html')]
     routes=''.join(f'<a class="route-card" href="{E(url)}"><strong>{E(t)}</strong><p>{E(body)}</p><span>Open →</span></a>' for t,body,url in cards)
     main=(page_hero('Source-backed research navigator','Explore the Born–Hopf archive',
                      'Choose a reading path or search the current papers, theorem labels, inherited DAG nodes, historical proof obligations, and geometry diagrams.')+
        f'<div class="container page-section"><div class="route-cards">{routes}</div>'+
-       f'<div class="metric-row"><div class="metric"><strong>{c["anchors"]:,}</strong><span>Current source labels</span></div><div class="metric"><strong>{c["canonicalNodes"]:,}</strong><span>Inherited DAG nodes</span></div><div class="metric"><strong>{c["obligations"]}</strong><span>Retained obligation rows</span></div><div class="metric"><strong>{c["newLabels"]}</strong><span>New source labels, pending audit</span></div></div>'+
+       f'<div class="metric-row"><div class="metric"><strong>{c["anchors"]:,}</strong><span>Current source labels</span></div><div class="metric"><strong>{c["canonicalNodes"]:,}</strong><span>Inherited DAG nodes</span></div><div class="metric"><strong>{c["obligations"]}</strong><span>Indexed evidence and obligations</span></div><div class="metric"><strong>{c["newLabels"]}</strong><span>Labels added in {E(INTEGRATION_RELEASE)}</span></div></div>'+
        '<section style="margin-top:48px" aria-label="Explore research records"><div class="eyebrow">Find the exact source</div><h2>Search the research index</h2><p class="subtext">Select a collection, filter by paper or use words, IDs and theorem labels. Search runs in your browser; no external service is used.</p>'+
        '<div id="explore-types" class="filter-row" role="group" aria-label="Which records to browse"></div>'+
-       '<div class="explorer-shell"><div class="explorer-controls"><label class="search-box" for="explore-q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 5 5"/></svg><input id="explore-q" type="search" autocomplete="off" placeholder="Search title, theorem ID, keyword or status"></label><select id="explore-paper" aria-label="Filter by paper"><option>All papers</option></select><label class="explorer-check" id="explore-latest-box" for="explore-latest"><input id="explore-latest" type="checkbox"> New in v3.077 only</label><button id="explore-clear" type="button">Clear filters</button></div>'+
+       f'<div class="explorer-shell"><div class="explorer-controls"><label class="search-box" for="explore-q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 5 5"/></svg><input id="explore-q" type="search" autocomplete="off" placeholder="Search title, theorem ID, keyword or status"></label><select id="explore-paper" aria-label="Filter by paper"><option>All papers</option></select><label class="explorer-check" id="explore-latest-box" for="explore-latest"><input id="explore-latest" type="checkbox"> Added in {E(INTEGRATION_RELEASE)} only</label><button id="explore-clear" type="button">Clear filters</button></div>'+
        '<div class="catalog-tools"><span id="explore-count" class="count-label" aria-live="polite">Loading index</span><span class="count-label">Results capped at 80 per query — refine to find an exact record</span></div><div class="notice" id="explore-source-note" aria-live="polite">All statuses are source-specific.</div><div id="explore-results" aria-live="polite"></div></div></section></div>')
-    (DOC/'research.html').write_text(shell('Research explorer',main,'research','Search 14,366 source labels, 7,667 inherited DAG nodes, audit records and outstanding proof obligations.'),encoding='utf-8')
+    description = f'Search {c["anchors"]:,} current source labels, {c["canonicalNodes"]:,} inherited DAG nodes, audit records and proof obligations.'
+    (DOC/'research.html').write_text(shell('Research explorer',main,'research',description),encoding='utf-8')
 
 def render_geometry():
     ds=MANIFEST['diagrams']
     cards=''.join(f'<div class="diagram-card"><a href="geometry/{E(n)}" target="_blank" rel="noopener"><img src="geometry/{E(n)}" loading="lazy" alt="{E(n.replace("_"," ").replace(".svg",""))}"></a><div class="diagram-label"><span>{E(n.replace("_"," ").replace(".svg",""))}</span><a href="geometry/{E(n)}" target="_blank" rel="noopener">Open ↗</a></div></div>' for n in ds)
-    main=page_hero('S³ geometry network','Geometric structures, drawn','Original diagrams from the current S³ structure network. Browse each diagram in full size, or download the original network with its graph data and scripts.')
-    main+=(f'<div class="container page-section"><div class="notice"><strong>Scope:</strong> Diagrams illustrate finite geometric constructions. A diagram alone does not certify its physical interpretation. Original network: v{E(MANIFEST["geometryRelease"][1:].replace("_","."))}.</div>'
+    main=page_hero('S³ geometry network','Geometric structures, drawn','Browse the original diagrams in full size or download the network with its graph data and scripts.')
+    geometry_source = MANIFEST['geometrySourceRelease'].replace('_', '.')
+    main+=(f'<div class="container page-section"><div class="notice">Structure Network {E(GEOMETRY_RELEASE)} records the {E(geometry_source)} paper-owner snapshot. Its diagrams illustrate finite geometric constructions and retain that historical scope.</div>'
            f'<div class="diagram-grid" style="margin-top:25px">{cards}</div><div class="actions"><a class="btn btn-primary" href="data/Paper00-S3StructureNetwork-{E(MANIFEST["geometryRelease"])}.zip" download>Original geometry network ↓</a><a class="btn btn-secondary" href="research.html?type=diagrams">Search diagrams →</a></div></div>')
-    (DOC/'geometry.html').write_text(shell('Geometry diagrams',main,'research','13 source-preserved diagrams from S3 Structure Network v1.49.'),encoding='utf-8')
+    (DOC/'geometry.html').write_text(shell('Geometry diagrams',main,'research',f'{len(ds)} source-preserved diagrams from S³ Structure Network {GEOMETRY_RELEASE}.'),encoding='utf-8')
 
 def render_downloads():
-    names={'PapersMinimal':'Complete manuscript archive','ProofChainAudits':'Full proof-chain records','DAGAtlas':'Canonical graph and current source overlays','S3StructureNetwork':'Exact finite geometry network'}
+    names = {'author-pdfs': 'Complete manuscript PDFs', 'author-source': 'LaTeX sources and build files',
+             'parent-papers': 'Authenticated parent paper archive', 'proof-audits': 'Full proof-chain records',
+             'dag': 'Inherited graph and source overlays', 'geometry': 'Finite geometry network'}
     def cell(a):
-        label=next((t for k,t in names.items() if k in a['name']),a['version'])
+        label = names[a['kind']]
         return (f'<article class="download-panel"><span class="kicker">{E(a["version"])}</span><h3>{E(label)}</h3>'
-                f'<p>{a["bytes"]/(1024*1024):.1f} MiB · Original archive supplied by the framework project. SHA-256 below verifies the exact bundle.</p>'
+                f'<p>{a["bytes"]/(1024*1024):.1f} MiB · {E(a["name"])}</p>'
                 f'<p class="id-string mono-break"><code>{E(a["sha256"])}</code></p><a class="btn btn-secondary" href="{E(a["sitePath"])}" download>Download ZIP ↓</a></article>')
-    main=page_hero('Reproducible source archives','The actual files','Download the exact current source, audits, dependency atlas and geometry network. The paper PDF and TeX files can also be read individually on this website.')
-    main+=f'<div class="container page-section"><div class="download-grid">{"".join(cell(x) for x in MANIFEST["archives"])}</div><div class="notice" style="margin-top:32px"><strong>What is and is not checked.</strong> Site validation checks that the current source/PDF hashes agree with the published inventory and that archive SHA-256 values match these files. That does not independently prove every theorem, physical occurrence or measurement comparison. <a href="verification.html">Read the audit record →</a></div><div class="actions"><a class="btn btn-secondary" href="papers.html">Read individual papers →</a><a class="btn btn-secondary" href="research.html">Browse labels and obligations →</a></div></div>'
+    main=page_hero('Source archives and SHA-256 checksums','Download the research files',f'Download the {PAPER_RELEASE} author edition and its versioned evidence. The DAG and proof-chain audit archives are companions to the authenticated {PARENT_RELEASE} release.')
+    main+=f'<div class="container page-section"><div class="download-grid">{"".join(cell(x) for x in MANIFEST["archives"])}</div><div class="notice" style="margin-top:32px">Keep the downloaded PDFs together under their supplied filenames so cross-paper links can resolve. The source bundle contains build instructions, shared files and the current source map.</div><div class="actions"><a class="btn btn-secondary" href="papers.html">Read individual papers →</a><a class="btn btn-secondary" href="verification.html">Check the evidence and its scope →</a></div></div>'
     (DOC/'downloads.html').write_text(shell('Downloads',main,'research','Current original versioned scientific archives with SHA-256 provenance.'),encoding='utf-8')
 
 def render_verification():
@@ -206,23 +239,24 @@ def render_verification():
     reports=''.join(f'<div class="audit-card"><span class="paper-code">{E(p["label"])}</span><strong>{E(p["title"])}</strong><p>{E(Path(p["audit"]).name) if p.get("audit") else "No matching audit"}</p><a href="{E(p["audit"])}">Read report ↗</a></div>' for p in papers if p.get('audit'))
     protocol_links=[('Proof-chain audit protocol','Paper00-ProofChainAuditProtocol-v1_1.html'),('Rigorous verification DAG protocol','Paper00-RigorousVerificationDAGWorkProtocol-v2_4.html'),('Clean main-paper analysis method','Paper00-CleanMainPaperAnalysisMethod-v1_1.html')]
     prs=''.join(f'<div class="download-panel"><span class="kicker">Methodology</span><h3>{E(t)}</h3><a class="micro-link" href="verification/protocols/{E(p)}">Read protocol →</a></div>' for t,p in protocol_links)
-    main=page_hero('Versioned proof chain','Read the evidence, not a single status label','Source statements, audited dependencies, observed physical occurrence and experimental validation are separate levels of evidence. The records below retain their original version-specific scope.')
-    main+=(f'<div class="container page-section"><div class="metric-row"><div class="metric"><strong>{a["sourceLabels"]:,}</strong><span>Current source anchors</span></div><div class="metric"><strong>{a["nodes"]:,}</strong><span>Inherited DAG nodes</span></div><div class="metric"><strong>{a["newLabelCount"]}</strong><span>New source labels</span></div><div class="metric"><strong>{a["proofPromotions"]}</strong><span>New proof-status promotions</span></div></div>'
-          '<div class="notice" style="margin-top:30px"><strong>What v1.223 says:</strong> The current source anchor map is refreshed to PapersMinimal v3.077, but the canonical proof graph is frozen. No new global E3/E4 audit or physical-occurrence promotion is claimed for the 55 source-integrated labels. The v1.83 audits have older source bases in places. See each report for its exact statement scope.</div>'
-          '<div class="route-cards" style="margin-top:28px"><a class="route-card" href="research.html?type=obligations"><strong>Historical proof obligations</strong><p>Search 130 retained rows with IDs and source-specific constraints.</p><span>Browse issues →</span></a><a class="route-card" href="research.html?type=nodes"><strong>Canonical DAG index</strong><p>Look up inherited graph nodes, current anchors and their papers.</p><span>Find nodes →</span></a><a class="route-card" href="research.html?type=labels&latest=1"><strong>Latest source additions</strong><p>Inspect the 55 newly integrated source labels, pending independent review.</p><span>Browse additions →</span></a></div>'
+    main=page_hero('Versioned proof chain','Verification and open requirements','Read the production checks for the author edition and the source-specific mathematical evidence from its companion releases.')
+    main+=(f'<div class="container page-section"><div class="metric-row"><div class="metric"><strong>{a["sourceLabels"]:,}</strong><span>Current source anchors</span></div><div class="metric"><strong>{a["nodes"]:,}</strong><span>Inherited DAG nodes</span></div><div class="metric"><strong>{len(audits)}</strong><span>Versioned Markdown reports</span></div></div>'
+          f'<div class="notice" style="margin-top:30px">The <a href="{E(MANIFEST["buildVerification"])}">{E(PAPER_RELEASE)} build record</a> verifies source and PDF structure. DAG Atlas {E(DAG_RELEASE)} and Proof Chain Audits {E(AUDIT_RELEASE)} accompany the authenticated {E(PARENT_RELEASE)} archive and retain the scope of each recorded source. The current source index supplies {E(PAPER_RELEASE)} line locations.</div>'
+          f'<div class="route-cards" style="margin-top:28px"><a class="route-card" href="research.html?type=obligations"><strong>Open interfaces and reviewed issues</strong><p>Find edition-specific requirements and their evidence records.</p><span>Browse issues →</span></a><a class="route-card" href="research.html?type=nodes"><strong>Canonical DAG index</strong><p>Look up inherited graph nodes, current anchors and their papers.</p><span>Find nodes →</span></a><a class="route-card" href="research.html?type=labels&latest=1"><strong>Labels added in {E(INTEGRATION_RELEASE)}</strong><p>Inspect their author-edition source positions.</p><span>Browse additions →</span></a></div>'
           '<section class="section" style="padding-bottom:20px"><div class="eyebrow">Audit methods</div><h2>Protocols used for verification</h2><div class="download-grid">'+prs+'</div></section>'
-          '<section class="section" style="padding-bottom:20px"><div class="eyebrow">Read the original reports</div><h2>Paper-by-paper audits</h2><p>These are 31 versioned records; they are not automatically revised when a newer manuscript is published. The additional cross-paper reports are in <a class="micro-link" href="research.html?type=audits">the searchable report browser</a>.</p><div class="audit-list">'+reports+'</div></section>'
-          '<div class="actions"><a class="btn btn-primary" href="research.html?type=audits">All 45 audit reports →</a><a class="btn btn-secondary" href="downloads.html">Download full audit archive ↓</a></div></div>')
+          '<section class="section" style="padding-bottom:20px"><h2>Paper-by-paper audits</h2><p>Check the source version recorded in each report. The searchable report browser also includes cross-paper audits.</p><div class="audit-list">'+reports+'</div></section>'
+          f'<div class="actions"><a class="btn btn-primary" href="research.html?type=audits">Browse {len(audits)} reports →</a><a class="btn btn-secondary" href="downloads.html">Download full audit archive ↓</a></div></div>')
     (DOC/'verification.html').write_text(shell('Verification',main,'verification','Current paper audits, source scope conditions, DAG and verification protocols.'),encoding='utf-8')
 
 def render_about():
     main=page_hero('About the research programme','Born–Hopf Geometry','A geometry-first mathematical physics programme by Peter Kugelmann, examining whether intrinsic finite constructions can explain measurable physical structure.')
-    main+=(f'<div class="container page-section"><div class="reader-layout"><article class="prose readable-prose"><h2>What this website is for</h2><p>The site provides a readable account, the exact manuscripts and source code, original proof-chain audits, the current dependency atlas, and an explicit record of what remains conditional. The entry pages are summaries; they never replace mathematical hypotheses in the papers.</p><h2>Current release</h2><p>PapersMinimal {E(pretty(MANIFEST["papersRelease"]))}; ProofChainAudits {E(pretty(MANIFEST["auditRelease"]))}; DAG Atlas {E(pretty(MANIFEST["dagRelease"]))}; geometry network {E(pretty(MANIFEST["geometryRelease"]))}. Public site package {E(MANIFEST["site"])}.</p><h2>Using and citing the work</h2><p>Use the exact paper and released version when citing a mathematical result, and check any source-specific conditions in the proof-chain report. Citation metadata is provided in the repository <a href="https://github.com/pkugelmann/born-hopf-geometry/blob/main/CITATION.cff">CITATION.cff</a>. No reuse licence is implied unless a separate licence is published.</p><p><a href="downloads.html">Exact bundle provenance →</a></p></article><aside class="reader-aside"><div class="reader-note"><strong>Maintainer</strong><p>Peter Kugelmann</p><a href="https://github.com/pkugelmann/born-hopf-geometry">GitHub repository →</a></div><div class="reader-note"><strong>Read more</strong><a href="pathways.html">Guided paper pathways →</a><p><a href="updates.html">Newest framework updates →</a></p></div></aside></div></div>')
+    main+=(f'<div class="container page-section"><div class="reader-layout"><article class="prose readable-prose"><h2>What this website is for</h2><p>The site presents the exact manuscripts and source files, explanatory guides, versioned proof-chain audits and open research requirements.</p><h2>Current edition</h2><p>The {E(PAPER_RELEASE)} author edition contains {PAPER_COUNT} manuscripts. Its authenticated parent is PapersMinimal {E(PARENT_RELEASE)}, with DAG Atlas {E(DAG_RELEASE)} and Proof Chain Audits {E(AUDIT_RELEASE)}. The geometry archive is S³ Structure Network {E(GEOMETRY_RELEASE)}.</p><h2>Using and citing the work</h2><p>Use the exact manuscript and version when citing a result. The repository provides <a href="https://github.com/pkugelmann/born-hopf-geometry/blob/main/CITATION.cff">citation metadata</a>. Check the supplied licence terms before reuse.</p><p><a href="downloads.html">Exact bundle provenance →</a></p></article><aside class="reader-aside"><div class="reader-note"><strong>Maintainer</strong><p>Peter Kugelmann</p><a href="https://github.com/pkugelmann/born-hopf-geometry">GitHub repository →</a></div><div class="reader-note"><strong>Read more</strong><a href="pathways.html">Guided paper pathways →</a><p><a href="updates.html">Newest framework updates →</a></p></div></aside></div></div>')
     (DOC/'about.html').write_text(shell('About',main,'home','Research programme, source version and how to cite the work.'),encoding='utf-8')
 
 render_home()
 for key in ('ideas','matter','framework','observables','glossary','pathways','updates'):
     render_reader(key)
+render_papers()
 render_research()
 render_geometry()
 render_downloads()

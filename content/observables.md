@@ -26,7 +26,7 @@ A symmetry group describes possible transformations. To explain a measured inter
 
 The gravitational test is not simply whether a curvature expression can be written down. It is whether one native action yields the correct weak-field response and the observed gravitational coupling, with the same normalization used elsewhere. The cosmological extension must then account for expansion, perturbations, structure growth and other astronomical data.
 
-[Paper VI-A](paper.html?paper=Paper6A) uses a specified working action and studies its geometric consequences. The latest source release keeps the **microscopic action identification and physical Newton-coupling match open**. [Paper VI-B](paper.html?paper=Paper6B) contains observational pushforwards on their declared branches and source conditions.
+[Paper VI-A](paper.html?paper=Paper6A) uses a specified working action and studies its geometric consequences. The **microscopic action identification and physical Newton-coupling match remain open**. [Paper VI-B](paper.html?paper=Paper6B) contains observational pushforwards on their declared branches and source conditions. Inferring a CMB angular band also requires a source-to-mode map and a sky-transfer map, with physical wavenumber evaluated at Hubble crossing as specified in [Paper VI-C](paper.html?paper=Paper6C).
 
 ## Hadrons, confinement and quantum fields
 
@@ -36,9 +36,9 @@ The strong-interaction challenge concerns measured hadron masses, binding energi
 
 ## New transition results: what they do and do not determine
 
-The most recent [Paper VII–B](paper.html?paper=Paper7B) source contains an exact symmetry chart for decuplet–octet axial comparisons. It also states conditional restrictions on threshold and P-wave channels and makes explicit why a scalar overlap or mass hierarchy alone cannot determine the full physical transition strength. The geometric structure is more restrictive than an arbitrary channel-by-channel weight table, but **observed branching ratios and lifetimes still require a dynamically selected current and open-channel calculation**.
+[Paper VII–B](paper.html?paper=Paper7B) gives an exact symmetry chart for decuplet–octet axial comparisons and states conditional restrictions on threshold and P-wave channels. **Observed branching ratios and lifetimes still require a dynamically selected current and open-channel calculation.**
 
-This is a useful place to see the programme's methodological distinction in action. Search the [55 new source labels](research.html?type=labels&latest=1) and compare the precise statements with the [retained audit obligations](research.html?type=obligations).
+Consult the [current source labels](research.html?type=labels) for the precise statements and the [recorded audit obligations](research.html?type=obligations) for their review history.
 
 ## What would make a result especially convincing?
 

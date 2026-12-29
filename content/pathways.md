@@ -28,7 +28,7 @@ The matter sequence asks how charge, chirality, gauge roles, family structure an
 
 ## 5. What decides decay channels and lifetimes?
 
-The five-core, 600-cell, Clifford and Hurwitz constructions provide finite transition structures. Read [Paper I–B](paper.html?paper=Paper1B), [Paper VII–A](paper.html?paper=Paper7A), and [Paper VII–B](paper.html?paper=Paper7B). The latest source adds conditional axial comparison strengths, but warns against treating mass differences or scalar overlap as full decay couplings.
+The five-core, 600-cell, Clifford and Hurwitz constructions provide finite transition structures. Read [Paper I–B](paper.html?paper=Paper1B), [Paper VII–A](paper.html?paper=Paper7A), and [Paper VII–B](paper.html?paper=Paper7B). The axial comparison strengths apply under the stated symmetry and source assumptions.
 
 **Question to track:** what selects the source-owned current and open-channel response from which a *partial width* would follow?
 

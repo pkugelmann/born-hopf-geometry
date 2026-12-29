@@ -1,0 +1,197 @@
+{
+  "current_framework": "v4_119",
+  "macro": "Macros-v2_249.tex",
+  "current_papers": [
+    "Paper1A-Geometry-v5_216.tex",
+    "Paper1B-ExceptionalGeometry-v1_79.tex",
+    "Paper1C-FLACGeometry-v1_110.tex",
+    "Paper1D-TechnicalMaterial-v1_113.tex",
+    "Paper2A-GeometricConstitution-v3_289.tex",
+    "Paper2B-MomentumCarrier-v2_184.tex",
+    "Paper2C-ReciprocalLocalization-v2_216.tex",
+    "Paper2D-SymmetrySpectra-v2_178.tex",
+    "Paper2E-KinematicExports-v3_173.tex",
+    "Paper2F-TechnicalMaterial-v1_107.tex",
+    "Paper3A-GeneratedDynamics-v1_228.tex",
+    "Paper3B-SpectralAction-v1_237.tex",
+    "Paper3C-ProtectedHierarchy-v1_240.tex",
+    "Paper3D-RunningResponse-v1_203.tex",
+    "Paper3E-GravityAction-v1_260.tex",
+    "Paper3F-CompleteDynamics-v1_375.tex",
+    "Paper3G-TechnicalMaterial-v1_119.tex",
+    "Paper4A-FiniteQuantumMechanics-v4_259.tex",
+    "Paper4B-QuantumResponse-v1_120.tex",
+    "Paper4C-TechnicalMaterial-v1_89.tex",
+    "Paper5A-FiniteMatterGeometry-v3_272.tex",
+    "Paper5B-TerminalSpectrum-v5_250.tex",
+    "Paper5C-InteractionResponse-v2_249.tex",
+    "Paper5D-TechnicalMaterial-v1_99.tex",
+    "Paper6A-GravityCosmology-v2_333.tex",
+    "Paper6B-CosmologyReadouts-v1_272.tex",
+    "Paper6C-TechnicalMaterial-v1_103.tex",
+    "Paper7A-QCDKernel-v1_247.tex",
+    "Paper7B-QCDReadouts-v1_222.tex",
+    "Paper7C-ContinuousQFT-v2_255.tex",
+    "Paper7D-TechnicalMaterial-v1_110.tex"
+  ],
+  "historical_M8_physical_premise": false,
+  "source_macro_registry_compatibility": "Logical IDs resolve through generated current stems. No active compatibility aliases.",
+  "current_source_aliases": [],
+  "entries": [
+    {
+      "xref_name": "Paper1A-Geometry-v5_216.aux",
+      "sha256": "f8dda1e74d403a270352bf83b613925092641c71c6d54c85d1fdbdb38e5e5066",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper1B-ExceptionalGeometry-v1_79.aux",
+      "sha256": "df207a3efde442c607694de4afb53bf5fe7e813310e156594c2aeb33760374ef",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper1C-FLACGeometry-v1_110.aux",
+      "sha256": "0455cdf8c59f3ba90e50e5666cbd7e707d2ffd03577c2978945c661aa6a09b9f",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper1D-TechnicalMaterial-v1_113.aux",
+      "sha256": "5b043b413299fefd924e2eaa5f9dde3ddc94c6fad747fa7d457b07ed5022ec87",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper2A-GeometricConstitution-v3_289.aux",
+      "sha256": "9d44ba6c61a19ae540c59cb7c147c26e4c6180c0fefe1fdd6eb21bf8affd53f9",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper2B-MomentumCarrier-v2_184.aux",
+      "sha256": "b512e371711517eeac623e8297e471989847ac27ed5fd8f5f7a41ad1b7e2251e",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper2C-ReciprocalLocalization-v2_216.aux",
+      "sha256": "a1c5cb53b243dd2bc1036697efae743f6788ad1df148247e6ebc5f09473012df",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper2D-SymmetrySpectra-v2_178.aux",
+      "sha256": "dd51d9c279ebb93fdd58a3ec227d873eecd21aa068bbc9925d91c62ffa03e3f0",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper2E-KinematicExports-v3_173.aux",
+      "sha256": "4c6ace7eb37db796a8ac174a89d7c3dadd14960b2451a76eb8b2aee2292a0816",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper2F-TechnicalMaterial-v1_107.aux",
+      "sha256": "13eafad94af4d08ed8c92a35df086274cb3598756a416aaf08a83cb2c48f934e",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3A-GeneratedDynamics-v1_228.aux",
+      "sha256": "2e6b5f8c918317d4d4742ba0caa1138c7d1a4944e5c5e88d4c389b5d5ec4b594",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3B-SpectralAction-v1_237.aux",
+      "sha256": "7f298aee1e1fb412225e184bd5737f8e3ab726f3b188085bb5111327593a1462",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3C-ProtectedHierarchy-v1_240.aux",
+      "sha256": "1b96e93e6416f50c2c640fbe9eda8d7492a3112917e83918a997d4d4fe0dad11",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3D-RunningResponse-v1_203.aux",
+      "sha256": "71785a425aa48c9978ee655dbb1b52fc93610869585a8384212b672e10e67f3c",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3E-GravityAction-v1_260.aux",
+      "sha256": "e0f5657faa767ebd399c82c1c4df42a5fd99de9e4b127d399f279ab08b761f1f",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3F-CompleteDynamics-v1_375.aux",
+      "sha256": "0d13ef251d54aca041e398eb69c1f6ff82d518d58b29599a0bab3a4b87fcf7f8",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper3G-TechnicalMaterial-v1_119.aux",
+      "sha256": "c30b6a960f945a3656fd0d40a14e1af286dea8f23e2c63c30193cd208f26fdd9",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper4A-FiniteQuantumMechanics-v4_259.aux",
+      "sha256": "83bb04ee51da5f3fc7177bb4799658777818a3321feb6feeec9d7cc60706e00c",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper4B-QuantumResponse-v1_120.aux",
+      "sha256": "31156217078af16e904e3ca5fe73b93e81b8fd71dad59139d49c58c59311f29d",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper4C-TechnicalMaterial-v1_89.aux",
+      "sha256": "7124220717dff1993958003507cc2b1999feea134ab879c6e2348d25457657eb",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper5A-FiniteMatterGeometry-v3_272.aux",
+      "sha256": "797fe2726a2853af94988c44e984318be4c93097e74064469e59d814c73740ba",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper5B-TerminalSpectrum-v5_250.aux",
+      "sha256": "bf59bebb3e063438bf8014c8445f77ea7c5d1694769879b2091127cd4a6227d6",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper5C-InteractionResponse-v2_249.aux",
+      "sha256": "0f9323a81bbcf23d863e9c62cae528924bf7e9820281cf12ab50ad76a4f5a36a",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper5D-TechnicalMaterial-v1_99.aux",
+      "sha256": "282255589ca059e7cb670d54ed672177cc3fbd4f55e6a21d1e69fad4a69ee8c6",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper6A-GravityCosmology-v2_333.aux",
+      "sha256": "9e44ba0064b14d8924907288983e5a52800168d8b1a8259b7b42e28869be09e1",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper6B-CosmologyReadouts-v1_272.aux",
+      "sha256": "21ae87a95c72c27726aa7f51c498bee7fcb135a5e4672109bf41ceaf74f419ff",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper6C-TechnicalMaterial-v1_103.aux",
+      "sha256": "95c7d013716ce8137f41fb0e12dda1ac91237aca1504c2b41c907e7fa3e51ea0",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper7A-QCDKernel-v1_247.aux",
+      "sha256": "dee01cb53bf863fc01850b80ab8f35349463e01ea5e28b52085e540c3a23a50a",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper7B-QCDReadouts-v1_222.aux",
+      "sha256": "e24c7aa8a6934b60dafd175f191b8926d457f74afeb7fcfd759c00cf60eda0c2",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper7C-ContinuousQFT-v2_255.aux",
+      "sha256": "454ec95e4abf34441aee3b8265f700ebdbf2d86cc9cbfad3034a08d4c2960a9d",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    },
+    {
+      "xref_name": "Paper7D-TechnicalMaterial-v1_110.aux",
+      "sha256": "608ead9c24d6284e6da0a7870f0b623e53c070a6a8bc416ac3d6e708a74dc926",
+      "scope": "CURRENT_GENERATED_FILTERED_AUX"
+    }
+  ]
+}

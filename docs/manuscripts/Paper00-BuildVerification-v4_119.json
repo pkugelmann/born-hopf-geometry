@@ -1,0 +1,295 @@
+{
+  "edition": "v4_119",
+  "source_manifest_sha256": "23655f56ae91b58ae244f5fb84176083853ba9cc977cfe9e4c8860ff701fc16c",
+  "manuscripts": 31,
+  "source_labels": 17198,
+  "historical_import_labels": 18,
+  "pages": 5002,
+  "local_pdf_links": 14464,
+  "cross_paper_pdf_links": 5789,
+  "publications": {
+    "Paper1A": {
+      "pages": 100,
+      "links": {
+        "local": 527,
+        "web": 30
+      },
+      "file": "Paper1A-Geometry-v5_216.pdf"
+    },
+    "Paper1B": {
+      "pages": 318,
+      "links": {
+        "local": 846,
+        "cross_paper": 46,
+        "web": 16
+      },
+      "file": "Paper1B-ExceptionalGeometry-v1_79.pdf"
+    },
+    "Paper1C": {
+      "pages": 366,
+      "links": {
+        "cross_paper": 73,
+        "local": 1281,
+        "web": 2
+      },
+      "file": "Paper1C-FLACGeometry-v1_110.pdf"
+    },
+    "Paper1D": {
+      "pages": 343,
+      "links": {
+        "cross_paper": 51,
+        "local": 1990,
+        "web": 7
+      },
+      "file": "Paper1D-TechnicalMaterial-v1_113.pdf"
+    },
+    "Paper2A": {
+      "pages": 179,
+      "links": {
+        "local": 572,
+        "cross_paper": 224,
+        "web": 15
+      },
+      "file": "Paper2A-GeometricConstitution-v3_289.pdf"
+    },
+    "Paper2B": {
+      "pages": 48,
+      "links": {
+        "cross_paper": 78,
+        "local": 131,
+        "web": 1
+      },
+      "file": "Paper2B-MomentumCarrier-v2_184.pdf"
+    },
+    "Paper2C": {
+      "pages": 114,
+      "links": {
+        "cross_paper": 131,
+        "local": 271,
+        "web": 1
+      },
+      "file": "Paper2C-ReciprocalLocalization-v2_216.pdf"
+    },
+    "Paper2D": {
+      "pages": 54,
+      "links": {
+        "cross_paper": 69,
+        "local": 112,
+        "web": 2
+      },
+      "file": "Paper2D-SymmetrySpectra-v2_178.pdf"
+    },
+    "Paper2E": {
+      "pages": 30,
+      "links": {
+        "cross_paper": 121,
+        "local": 66
+      },
+      "file": "Paper2E-KinematicExports-v3_173.pdf"
+    },
+    "Paper2F": {
+      "pages": 117,
+      "links": {
+        "cross_paper": 189,
+        "local": 271,
+        "web": 4
+      },
+      "file": "Paper2F-TechnicalMaterial-v1_107.pdf"
+    },
+    "Paper3A": {
+      "pages": 83,
+      "links": {
+        "cross_paper": 174,
+        "local": 204
+      },
+      "file": "Paper3A-GeneratedDynamics-v1_228.pdf"
+    },
+    "Paper3B": {
+      "pages": 92,
+      "links": {
+        "cross_paper": 134,
+        "local": 243,
+        "web": 10
+      },
+      "file": "Paper3B-SpectralAction-v1_237.pdf"
+    },
+    "Paper3C": {
+      "pages": 103,
+      "links": {
+        "cross_paper": 142,
+        "local": 364,
+        "web": 2
+      },
+      "file": "Paper3C-ProtectedHierarchy-v1_240.pdf"
+    },
+    "Paper3D": {
+      "pages": 52,
+      "links": {
+        "cross_paper": 100,
+        "local": 133
+      },
+      "file": "Paper3D-RunningResponse-v1_203.pdf"
+    },
+    "Paper3E": {
+      "pages": 110,
+      "links": {
+        "cross_paper": 223,
+        "local": 340,
+        "web": 5
+      },
+      "file": "Paper3E-GravityAction-v1_260.pdf"
+    },
+    "Paper3F": {
+      "pages": 448,
+      "links": {
+        "cross_paper": 562,
+        "local": 1250,
+        "web": 13
+      },
+      "file": "Paper3F-CompleteDynamics-v1_375.pdf"
+    },
+    "Paper3G": {
+      "pages": 190,
+      "links": {
+        "cross_paper": 284,
+        "local": 386,
+        "web": 10
+      },
+      "file": "Paper3G-TechnicalMaterial-v1_119.pdf"
+    },
+    "Paper4A": {
+      "pages": 108,
+      "links": {
+        "cross_paper": 163,
+        "local": 204
+      },
+      "file": "Paper4A-FiniteQuantumMechanics-v4_259.pdf"
+    },
+    "Paper4B": {
+      "pages": 262,
+      "links": {
+        "cross_paper": 315,
+        "local": 554,
+        "web": 10
+      },
+      "file": "Paper4B-QuantumResponse-v1_120.pdf"
+    },
+    "Paper4C": {
+      "pages": 147,
+      "links": {
+        "cross_paper": 137,
+        "local": 322,
+        "web": 13
+      },
+      "file": "Paper4C-TechnicalMaterial-v1_89.pdf"
+    },
+    "Paper5A": {
+      "pages": 141,
+      "links": {
+        "local": 521,
+        "cross_paper": 227,
+        "web": 3
+      },
+      "file": "Paper5A-FiniteMatterGeometry-v3_272.pdf"
+    },
+    "Paper5B": {
+      "pages": 132,
+      "links": {
+        "cross_paper": 207,
+        "local": 338,
+        "web": 5
+      },
+      "file": "Paper5B-TerminalSpectrum-v5_250.pdf"
+    },
+    "Paper5C": {
+      "pages": 175,
+      "links": {
+        "cross_paper": 323,
+        "local": 448,
+        "web": 13
+      },
+      "file": "Paper5C-InteractionResponse-v2_249.pdf"
+    },
+    "Paper5D": {
+      "pages": 135,
+      "links": {
+        "cross_paper": 158,
+        "local": 324,
+        "web": 2
+      },
+      "file": "Paper5D-TechnicalMaterial-v1_99.pdf"
+    },
+    "Paper6A": {
+      "pages": 258,
+      "links": {
+        "cross_paper": 411,
+        "local": 601,
+        "web": 9
+      },
+      "file": "Paper6A-GravityCosmology-v2_333.pdf"
+    },
+    "Paper6B": {
+      "pages": 123,
+      "links": {
+        "cross_paper": 241,
+        "local": 243,
+        "web": 7
+      },
+      "file": "Paper6B-CosmologyReadouts-v1_272.pdf"
+    },
+    "Paper6C": {
+      "pages": 160,
+      "links": {
+        "cross_paper": 197,
+        "local": 388,
+        "web": 5
+      },
+      "file": "Paper6C-TechnicalMaterial-v1_103.pdf"
+    },
+    "Paper7A": {
+      "pages": 209,
+      "links": {
+        "cross_paper": 228,
+        "local": 503,
+        "web": 17
+      },
+      "file": "Paper7A-QCDKernel-v1_247.pdf"
+    },
+    "Paper7B": {
+      "pages": 149,
+      "links": {
+        "cross_paper": 235,
+        "local": 311,
+        "web": 13
+      },
+      "file": "Paper7B-QCDReadouts-v1_222.pdf"
+    },
+    "Paper7C": {
+      "pages": 123,
+      "links": {
+        "cross_paper": 158,
+        "local": 435,
+        "web": 26
+      },
+      "file": "Paper7C-ContinuousQFT-v2_255.pdf"
+    },
+    "Paper7D": {
+      "pages": 133,
+      "links": {
+        "cross_paper": 188,
+        "local": 285,
+        "web": 5
+      },
+      "file": "Paper7D-TechnicalMaterial-v1_110.pdf"
+    }
+  },
+  "inherited_printed_numbers_verified": 17215,
+  "pdf_text_pages_checked": 5002,
+  "out_of_page_text_boxes": 0,
+  "title_pages_visually_reviewed": 31,
+  "converged_cross_reference_exports_changed": 0,
+  "unresolved_references_or_citations": 0,
+  "overfull_boxes": 0,
+  "duplicate_pdf_destinations": 0,
+  "pinned_v4_117_files_verified": 3123
+}

@@ -1,6 +1,6 @@
 # Edit the public explanations without rewriting the science
 
-The editable source is `content/` — **not** the generated `docs/*.html` pages.
+Edit the sources in `content/`. The renderer regenerates the HTML pages in `docs/`.
 
 | File | What it controls |
 | --- | --- |
@@ -11,15 +11,15 @@ The editable source is `content/` — **not** the generated `docs/*.html` pages.
 | `framework.md` | Main plain-language technical explanation |
 | `pathways.md` | The six guided routes through the papers |
 | `observables.md` | What measurements and predictions must ultimately be explained |
-| `updates.md` | Current source integration, its scope and remaining obligations |
+| `updates.md` | Author-edition changes, evidence lineage and remaining obligations |
 | `glossary.md` | Definition of terms for scientifically curious readers |
 | `protocols/*.md` | Original verification protocol sources (not rewritten by website editing) |
 
-The new **2O/2I matter geometry** page is generated from `content/matter.md`, with images in `docs/figures/`. The 600-cell illustration can be recreated with `python scripts/build_polyhedral_figure.py` from the exact Paper I-B quaternions.
+The **2O/2I matter geometry** page is generated from `content/matter.md`, with images in `docs/figures/`. The 600-cell illustration can be recreated with `python scripts/build_polyhedral_figure.py` from the exact Paper I-B quaternions.
 
 The **Key ideas** page is generated directly from `content/ideas.md`. Headings become browseable anchors automatically. Three source-provided Hurwitz particle-split PNGs are included in `docs/figures/` with the original attribution and a clear diagnostic-vs-physical-reading note. The other X-post images remain outside the repository.
 
-All other site material (paper catalog, audit browser, source-label anchors, geometry network, PDF files, full archives) comes from a versioned research release and should not be rewritten editorially.
+The paper catalog, audit browser, source anchors, geometry network, PDF series and archive downloads are generated from the versioned inputs by `scripts/refresh_framework.py`.
 
 ## Publish text edits on GitHub
 
@@ -38,8 +38,8 @@ Then browse `http://localhost:8000/`.
 
 ## Future scientific updates
 
-A new source snapshot requires **all matching archive versions**. Use `scripts/refresh_framework.py` with four ZIP paths; the script checks the new manuscript inventory, verifies 31 active source/PDF hashes, matches the DAG's source/audit archive hashes and regenerates browser indices. It preserves the original files byte-for-byte. It does not rewrite these explanatory Markdown files: **revise explanations separately based on the new release notes, then increment the website filename to v1_W+1.**
+Use the author-edition source and PDF ZIPs, the publication checksums, and the original PapersMinimal, Proof Chain Audits, DAG Atlas and geometry archives. The importer validates their bindings and rebuilds the manuscript library, release manifest and search indexes. See the [complete import command](../GITHUB-SETUP.md#import-the-v4119-edition) and the [archive record](../RELEASE-ORIGINALS.md).
 
-The current site uses PapersMinimal v3.077 / ProofChainAudits v1.83 / DAG v1.223 / S³ network v1.49. The 55 newly added v3.077 labels are only source-integrated; they are not globally E3/E4 certified by the matching atlas.
+The v1.6 website uses the **v4.119 author edition** for manuscript references. PapersMinimal v4.118, Proof Chain Audits v1.169 and DAG Atlas v2.113 provide the version-specific evidence lineage. S³ Structure Network v1.53 retains its historical source bindings. Update the editorial text using the new publication notes and preserve the source scope of the audit records.
 
-**Writing standard:** accessible and precise, neither inaccessible academic shorthand nor childish analogy. Ask which observable is explained by an operator; preserve the theorem's domain, action/source gates and independent status. Never call a decay rate or Newton coupling 'derived' when only a conditional finite comparison has been established.
+Use accessible, precise language. Describe the observable, state the theorem's domain, and retain the conditions on the source, action and measurement. Report any independent review with its version and scope.

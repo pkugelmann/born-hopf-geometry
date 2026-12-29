@@ -1,3 +1,11 @@
+# Paper00-GitHubPage-v1_6 — v4.119 author edition (29 December 2026)
+
+- Published the v4.119 author-edition library with 31 PDF/TeX pairs, 5,002 pages and 17,198 active source anchors.
+- Updated the research index to 7,706 inherited DAG nodes, 53 archive documents, 13 diagrams and 57 issue records, including 15 open interfaces and 42 inherited reviewed-graph issues.
+- Linked the original PapersMinimal v4.118 archive from the `v4.119` GitHub Release. GitHub Pages serves the author-edition source and PDF ZIPs, Proof Chain Audits v1.169, DAG Atlas v2.113 and S³ Structure Network v1.53. The evidence records retain their versioned source bindings.
+- Updated the public release summary with the manuscript corrections and outstanding physical requirements. The publication record documents production verification and the scope of the targeted mathematical review.
+- Brought the repository README and website into the YouTube channel's visual design and added the shared preview image to the website's page metadata.
+
 # Paper00-GitHubPage-v1_5 — hierarchy curvatures and Einstein–Hilbert bridge
 
 - Expanded the seven-rung Key Ideas hierarchy table with C_j curvature coordinates in m⁻² alongside existing energy coordinates, preserving all seven physical-role labels.

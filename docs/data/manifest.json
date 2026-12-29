@@ -1,27 +1,27 @@
 {
-  "site": "Paper00-GitHubPage-v1_5",
-  "snapshotDate": "2026-11-20",
+  "site": "Paper00-GitHubPage-v1_6",
+  "snapshotDate": "2026-12-29",
   "author": "Peter Kugelmann",
-  "papersRelease": "v3_077",
-  "auditRelease": "v1_83",
-  "dagRelease": "v1_223",
-  "geometryRelease": "v1_49",
+  "papersRelease": "v4_119",
+  "auditRelease": "v1_169",
+  "dagRelease": "v2_113",
+  "geometryRelease": "v1_53",
   "papers": [
     {
       "code": "Paper1A",
       "label": "Paper I–A",
-      "title": "The S³ Compendium",
+      "title": "The Three-Sphere Compendium",
       "description": "Intrinsic geometry, analysis, topology and representations of the round three-sphere.",
       "volume": "I",
       "volumeIndex": 1,
-      "pages": 105,
-      "source": "manuscripts/Paper1A-Geometry-v5_181.tex",
-      "pdf": "manuscripts/Paper1A-Geometry-v5_181.pdf",
-      "pdfVersion": "5.181",
-      "sourceSha256": "d27ed084e7d0b11e8e6a6f6b7937573476449d4282fab6a1714cfc71fb23ea87",
-      "pdfSha256": "210e0892c22cd7792fbbfac1a1eed31f70f154a5b8f2aed784d68c2e56a665a6",
-      "audit": "verification/reports/Paper1A-ProofChainAudit-v1_9.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 100,
+      "source": "manuscripts/Paper1A-Geometry-v5_216.tex",
+      "pdf": "manuscripts/Paper1A-Geometry-v5_216.pdf",
+      "pdfVersion": "5.216",
+      "sourceSha256": "550ff4403671f2147f17bf263743d517d77c3e2984f17f86b6e1b29c0be3bcb6",
+      "pdfSha256": "fe224adda787e46e2aeb187384fa9cc24a6471909abe7b97a6028f0e140d5252",
+      "audit": "verification/reports/Paper1A-ProofChainAudit-v1_13.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper1B",
@@ -30,254 +30,254 @@
       "description": "Binary exceptional groups, 600-cell, Clifford, finite spectral and cubature constructions.",
       "volume": "I",
       "volumeIndex": 1,
-      "pages": 304,
-      "source": "manuscripts/Paper1B-ExceptionalGeometry-v1_27.tex",
-      "pdf": "manuscripts/Paper1B-ExceptionalGeometry-v1_27.pdf",
-      "pdfVersion": "1.27",
-      "sourceSha256": "c908291ac05e0aab8b3c7de8a298aa362011766e9b63baed7a32995be5502183",
-      "pdfSha256": "c74b3d4306d7563e22f3f23b3047befb9af9dbd6c6a4b364630c9e6e1dba3a6e",
-      "audit": "verification/reports/Paper1B-ExceptionalGeometryProofChainAudit-v1_5.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 318,
+      "source": "manuscripts/Paper1B-ExceptionalGeometry-v1_79.tex",
+      "pdf": "manuscripts/Paper1B-ExceptionalGeometry-v1_79.pdf",
+      "pdfVersion": "1.79",
+      "sourceSha256": "e223cb0734f421e59a1e3813b8e89c9f46aa0cce16e512a1ee575b8db555a122",
+      "pdfSha256": "c7fbeb44bc0f56188a8df2a1ccc01f41c3d303ed03369fc589aa70e30096ee68",
+      "audit": "verification/reports/Paper1B-ExceptionalGeometryProofChainAudit-v1_11.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper1C",
       "label": "Paper I–C",
-      "title": "Reciprocal M₈ Geometry",
+      "title": "FLAC Geometry and the Projective Clock",
       "description": "The reciprocal product, bi-Hopf structure, topology, transport and finite carriers.",
       "volume": "I",
       "volumeIndex": 1,
-      "pages": 359,
-      "source": "manuscripts/Paper1C-M8Geometry-v1_146.tex",
-      "pdf": "manuscripts/Paper1C-M8Geometry-v1_146.pdf",
-      "pdfVersion": "1.146",
-      "sourceSha256": "be135865467120cb8d98c81f688a2ece0c3ff34592a796e69e40d709f4b95f3f",
-      "pdfSha256": "5207f1b6015c0a9a449c9c047cdc2e4612e281c330ef6c52256441e393fcf644",
-      "audit": "verification/reports/Paper1C-ProofChainAudit-v1_7.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 366,
+      "source": "manuscripts/Paper1C-FLACGeometry-v1_110.tex",
+      "pdf": "manuscripts/Paper1C-FLACGeometry-v1_110.pdf",
+      "pdfVersion": "1.110",
+      "sourceSha256": "513e44be5c7f18c3a4203184af99115f098289fb5300fcf7edfe1be58b5a93d5",
+      "pdfSha256": "809ff1629661299688c0f41888ac24e0d763ad54a192b29019574b6458d2f852",
+      "audit": "verification/reports/Paper1C-ProofChainAudit-v1_10.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper1D",
       "label": "Paper I–D",
-      "title": "Mathematical Certificates",
+      "title": "Technical Material for Geometry",
       "description": "Technical proofs, calculations and computational certificates for Papers I-A–I-C.",
       "volume": "I",
       "volumeIndex": 1,
-      "pages": 313,
-      "source": "manuscripts/Paper1D-TechnicalMaterial-v1_69.tex",
-      "pdf": "manuscripts/Paper1D-TechnicalMaterial-v1_69.pdf",
-      "pdfVersion": "1.69",
-      "sourceSha256": "7bc4cf5121dcdc8fb7b1d938ae882e77f694752e76a75f60cf4eaf0e1f40197e",
-      "pdfSha256": "4f3b25f8d4d67ba6c2a625ab72011fd35b06808715db61ace6e6d5d713a9cec3",
-      "audit": "verification/reports/Paper1D-ProofChainAudit-v1_5.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 343,
+      "source": "manuscripts/Paper1D-TechnicalMaterial-v1_113.tex",
+      "pdf": "manuscripts/Paper1D-TechnicalMaterial-v1_113.pdf",
+      "pdfVersion": "1.113",
+      "sourceSha256": "a34c8690009b1ce71cdbf4edf8f467838c35824ef816b22bb09b618fc55d0244",
+      "pdfSha256": "16abfb8a4c7c9e5f773cb9fd7174fa9d6b525cdc0d7bbcc217be2f01c6ea3268",
+      "audit": "verification/reports/Paper1D-ProofChainAudit-v1_10.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper2A",
       "label": "Paper II–A",
-      "title": "Geometric Constitution",
+      "title": "Geometric Constitution and Selection",
       "description": "Geometric primacy, selection principles, physical occurrence and G0/GP1–GP3.",
       "volume": "II",
       "volumeIndex": 2,
-      "pages": 171,
-      "source": "manuscripts/Paper2A-GeometricConstitution-v3_227.tex",
-      "pdf": "manuscripts/Paper2A-GeometricConstitution-v3_227.pdf",
-      "pdfVersion": "3.227",
-      "sourceSha256": "863d7e2efde76d8156ddd384cb9febd81b53cc1d5f0fd7911968508c346128a9",
-      "pdfSha256": "79e37ad924347f49a325c70c4668e9753942b6b76b34c2eaeb1485acbc7498f0",
-      "audit": "verification/reports/Paper2A-ProofChainAudit-v1_56.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 179,
+      "source": "manuscripts/Paper2A-GeometricConstitution-v3_289.tex",
+      "pdf": "manuscripts/Paper2A-GeometricConstitution-v3_289.pdf",
+      "pdfVersion": "3.289",
+      "sourceSha256": "50303e03caff638af3f875f195cdff57bfc8a8d0223b829d8e99ce14b1551cb3",
+      "pdfSha256": "156371e09726b52133eee7b8aad77e985720e5710276a5e6dae55d754a1446c6",
+      "audit": "verification/reports/Paper2A-ProofChainAudit-v1_60.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper2B",
       "label": "Paper II–B",
-      "title": "Momentum Carrier",
+      "title": "The Generated Momentum Carrier",
       "description": "The finite level-one momentum representation and its exact selection hypotheses.",
       "volume": "II",
       "volumeIndex": 2,
-      "pages": 45,
-      "source": "manuscripts/Paper2B-MomentumCarrier-v2_147.tex",
-      "pdf": "manuscripts/Paper2B-MomentumCarrier-v2_147.pdf",
-      "pdfVersion": "2.147",
-      "sourceSha256": "bb6157cd0f9db87624f1af0ea322116c7fcc08cd273871399e4662244596939c",
-      "pdfSha256": "88896dcecaf07d6589429a7ab8746095751d574172240b2aa062b22641136ef6",
-      "audit": "verification/reports/Paper2B-ProofChainAudit-v1_8.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 48,
+      "source": "manuscripts/Paper2B-MomentumCarrier-v2_184.tex",
+      "pdf": "manuscripts/Paper2B-MomentumCarrier-v2_184.pdf",
+      "pdfVersion": "2.184",
+      "sourceSha256": "d9401cc061ee276971967d0e364b48558fe2fce97185fe77581ae2cbdadbd0aa",
+      "pdfSha256": "1b29051198955333e4ad7b2b0530a657b4283428acfcf98be255fa3b7086f89b",
+      "audit": "verification/reports/Paper2B-ProofChainAudit-v1_11.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper2C",
       "label": "Paper II–C",
-      "title": "Reciprocal Operators",
+      "title": "Reciprocal Operators and Localization",
       "description": "Localization, reciprocal observables and the generated position–momentum role.",
       "volume": "II",
       "volumeIndex": 2,
-      "pages": 124,
-      "source": "manuscripts/Paper2C-ReciprocalLocalization-v2_177.tex",
-      "pdf": "manuscripts/Paper2C-ReciprocalLocalization-v2_177.pdf",
-      "pdfVersion": "2.177",
-      "sourceSha256": "bf9b9dec2df27d1964d6b031b2ebe4c13af306c695bc2edead7b2f416fb9d843",
-      "pdfSha256": "0d319aaf4bba787be315ade58c1f938c7a56bfdf0e103cecd770c2ac8e4b509d",
+      "pages": 114,
+      "source": "manuscripts/Paper2C-ReciprocalLocalization-v2_216.tex",
+      "pdf": "manuscripts/Paper2C-ReciprocalLocalization-v2_216.pdf",
+      "pdfVersion": "2.216",
+      "sourceSha256": "7a60d9e5e963ca8875bb19e822125ef600ed3e02480a0bdf3768690a0eb70b3a",
+      "pdfSha256": "1f11bcea2c3360babb8af63111692aba88b9ef82f65f0a86f28019cb1c9b859e",
       "audit": "verification/reports/Paper2C-ProofChainAudit-v1_3.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper2D",
       "label": "Paper II–D",
-      "title": "Symmetries & Spectra",
+      "title": "Symmetries and Spectral Kinematics",
       "description": "Algebraic symmetry, spectra and topological consequences of finite kinematics.",
       "volume": "II",
       "volumeIndex": 2,
-      "pages": 56,
-      "source": "manuscripts/Paper2D-SymmetrySpectra-v2_145.tex",
-      "pdf": "manuscripts/Paper2D-SymmetrySpectra-v2_145.pdf",
-      "pdfVersion": "2.145",
-      "sourceSha256": "a8643016cb403220a25a345539a52b3b0648e35060f1fadd2b5c67c9276e18a1",
-      "pdfSha256": "ff1c006f18b5dccea9432f1c1346dd1278fea8e78c5a9e72abb6aa3971fe66c7",
+      "pages": 54,
+      "source": "manuscripts/Paper2D-SymmetrySpectra-v2_178.tex",
+      "pdf": "manuscripts/Paper2D-SymmetrySpectra-v2_178.pdf",
+      "pdfVersion": "2.178",
+      "sourceSha256": "94329994c73ad45de72763eb534824a7503d581c65ca7551d4db91a7f549ea9f",
+      "pdfSha256": "ab0c8114335a6d65be927675117a49c5de8b69871c970544b1e2624056c4a41e",
       "audit": "verification/reports/Paper2D-ProofChainAudit-v1_2.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper2E",
       "label": "Paper II–E",
-      "title": "Kinematic Exports",
+      "title": "Geometric Exports and Finite Constraints",
       "description": "Geometric exports, flat cone and finite constraints on their stated domains.",
       "volume": "II",
       "volumeIndex": 2,
-      "pages": 32,
-      "source": "manuscripts/Paper2E-KinematicExports-v3_140.tex",
-      "pdf": "manuscripts/Paper2E-KinematicExports-v3_140.pdf",
-      "pdfVersion": "3.140",
-      "sourceSha256": "17fbc2547f59fff323b12327dffacd8146c4c2d732a71801fcde6382b5d213e7",
-      "pdfSha256": "990ea34907218242cafb93da1b1f06ce04580aa9ed14a94b61f4c8e5ae82a79a",
-      "audit": "verification/reports/Paper2E-ProofChainAudit-v1_5.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 30,
+      "source": "manuscripts/Paper2E-KinematicExports-v3_173.tex",
+      "pdf": "manuscripts/Paper2E-KinematicExports-v3_173.pdf",
+      "pdfVersion": "3.173",
+      "sourceSha256": "a80c7b969882ecc24544547637a78f3281549d78bf7dd99dd0a5eea42a3bf10e",
+      "pdfSha256": "01572e329b07d96e332bed3b88bf819b09ae70beb15f7d83217a1182854d6aa3",
+      "audit": "verification/reports/Paper2E-ProofChainAudit-v1_6.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper2F",
       "label": "Paper II–F",
-      "title": "Constitution: Technical Material",
+      "title": "Technical Material for Kinematics",
       "description": "Supplementary proofs, calculations and explicit counterexamples for Paper II.",
       "volume": "II",
       "volumeIndex": 2,
-      "pages": 116,
-      "source": "manuscripts/Paper2F-TechnicalMaterial-v1_71.tex",
-      "pdf": "manuscripts/Paper2F-TechnicalMaterial-v1_71.pdf",
-      "pdfVersion": "1.71",
-      "sourceSha256": "a7d091ce67c74dc3ddb5a477a99a68d7e02d2e9805ccad4472b3be27f8ee8a8c",
-      "pdfSha256": "332e6dfda2831d385eded55a875f8087a3a8d1c2b5579f527556fb68b8a4ef74",
-      "audit": "verification/reports/Paper2F-ProofChainAudit-v1_8.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 117,
+      "source": "manuscripts/Paper2F-TechnicalMaterial-v1_107.tex",
+      "pdf": "manuscripts/Paper2F-TechnicalMaterial-v1_107.pdf",
+      "pdfVersion": "1.107",
+      "sourceSha256": "d89b75f47ce44308c9333905dec243cdfb0bceab10788ee4d1d403aa1453b4b0",
+      "pdfSha256": "e7f83cb4778acba6eafaef3ba26f94cb9fb16d9c76eec286aae2391355626ee8",
+      "audit": "verification/reports/Paper2F-ProofChainAudit-v1_9.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3A",
       "label": "Paper III–A",
-      "title": "Generated Dynamics",
+      "title": "Generated Dynamics and Clocked Reciprocal Constitution",
       "description": "Clocked reciprocal constitution and the distinction between laws and realized histories.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 80,
-      "source": "manuscripts/Paper3A-GeneratedDynamics-v1_181.tex",
-      "pdf": "manuscripts/Paper3A-GeneratedDynamics-v1_181.pdf",
-      "pdfVersion": "1.181",
-      "sourceSha256": "0aa086369ba879a8a65c46041b0fa7d4d64ec70f3eea111d74d7aec7d9fbb7e6",
-      "pdfSha256": "c748ce6868803e45b4844863bdff0308eddb77527605484d32aeb8549cb510d9",
+      "pages": 83,
+      "source": "manuscripts/Paper3A-GeneratedDynamics-v1_228.tex",
+      "pdf": "manuscripts/Paper3A-GeneratedDynamics-v1_228.pdf",
+      "pdfVersion": "1.228",
+      "sourceSha256": "de1905e3ec242e9d1eaf86636a37f95a39a7809057a1a4e2ab32b36fef165d52",
+      "pdfSha256": "062672ec234d1263a1e9a1a3c13f3cf1f1fc71eba63d09319394aefa73c04496",
       "audit": "verification/reports/Paper3A-ProofChainAudit-v1_7.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3B",
       "label": "Paper III–B",
-      "title": "Spectral Action",
+      "title": "Spectral Operators and the Common Action Class",
       "description": "Spectral operators, finite-module constructions and the common action class.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 88,
-      "source": "manuscripts/Paper3B-SpectralAction-v1_192.tex",
-      "pdf": "manuscripts/Paper3B-SpectralAction-v1_192.pdf",
-      "pdfVersion": "1.192",
-      "sourceSha256": "259f948ba4a0e4c7f7c6512b772713dd9336d7f07ad707ecbc70bcca62715e02",
-      "pdfSha256": "44551e013a8be481e55c673b43e7f2170ecf4c99a305b648cdbf7bc9ba3abbaf",
-      "audit": "verification/reports/Paper3B-ProofChainAudit-v1_5.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 92,
+      "source": "manuscripts/Paper3B-SpectralAction-v1_237.tex",
+      "pdf": "manuscripts/Paper3B-SpectralAction-v1_237.pdf",
+      "pdfVersion": "1.237",
+      "sourceSha256": "ec96ea58d3e0b4c49aa0820feb09c399a8d31796baaa5eea93c3a47d9e3ae15e",
+      "pdfSha256": "02615cf2d9b99f620565c8ba0a364b74ac18f6310dfb407b22848eb42a7ee763",
+      "audit": "verification/reports/Paper3B-ProofChainAudit-v1_6.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3C",
       "label": "Paper III–C",
-      "title": "Protected Hierarchy",
+      "title": "Protected Hopf–Clifford Hierarchy and Determinants",
       "description": "Hopf–Clifford hierarchy, finite-carrier ancestry and determinant characters.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 93,
-      "source": "manuscripts/Paper3C-ProtectedHierarchy-v1_196.tex",
-      "pdf": "manuscripts/Paper3C-ProtectedHierarchy-v1_196.pdf",
-      "pdfVersion": "1.196",
-      "sourceSha256": "f5f813b3cd69f6a3e0279863b021e582e9e02560e473068850e0e193a2c7470a",
-      "pdfSha256": "36c8994636588449e3c0a3d5b121e9b2a2f0ae37b4d2cbcc416d2951bdbddce6",
+      "pages": 103,
+      "source": "manuscripts/Paper3C-ProtectedHierarchy-v1_240.tex",
+      "pdf": "manuscripts/Paper3C-ProtectedHierarchy-v1_240.pdf",
+      "pdfVersion": "1.240",
+      "sourceSha256": "61b84aeb6fcec5a63088eb92f8a13c8942a80e68d24836088b62fc5c2affc499",
+      "pdfSha256": "516315bcadaee1b4a1d8fae50ff50176fe4155d006f3650664966159fd9e6c3f",
       "audit": "verification/reports/Paper3C-ProofChainAudit-v1_3.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3D",
       "label": "Paper III–D",
-      "title": "Running Response",
+      "title": "Rank Valuation, Running Response, and Laurent Jets",
       "description": "Rank valuation, running response and reciprocal Laurent-jet relations.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 51,
-      "source": "manuscripts/Paper3D-RunningResponse-v1_168.tex",
-      "pdf": "manuscripts/Paper3D-RunningResponse-v1_168.pdf",
-      "pdfVersion": "1.168",
-      "sourceSha256": "7a14737e722346cd9b2912ac4f0630a421e81ca27ababa96e952b9f9da1da869",
-      "pdfSha256": "412fac3ab3635fec3a0ec7f1960ec9627d22624ffc48a21ba9727bebf5f09fdd",
+      "pages": 52,
+      "source": "manuscripts/Paper3D-RunningResponse-v1_203.tex",
+      "pdf": "manuscripts/Paper3D-RunningResponse-v1_203.pdf",
+      "pdfVersion": "1.203",
+      "sourceSha256": "d6951ef6ecf28665358796ad27ab06a436ae3ea3b709819038cb32a25b4bf8ab",
+      "pdfSha256": "9c39b036ca6e62240b6b89e2302545afd9549f4b77213aa74b36d846047bbd37",
       "audit": "verification/reports/Paper3D-ProofChainAudit-v1_3.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3E",
       "label": "Paper III–E",
-      "title": "Gravity Action",
+      "title": "Spectral Gravity and Conditional Scalaron Branches",
       "description": "Spectral gravitational functionals and explicitly conditional scalar branches.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 91,
-      "source": "manuscripts/Paper3E-GravityAction-v1_204.tex",
-      "pdf": "manuscripts/Paper3E-GravityAction-v1_204.pdf",
-      "pdfVersion": "1.204",
-      "sourceSha256": "b76d35f9d9a46ff0cdbdaa826b8c270c10a60422d3db1688d1be79624bc73fb5",
-      "pdfSha256": "4e147c8941987eee348b4a4c40aab82055274fe2f352ab3d10b1b1857da838a5",
+      "pages": 110,
+      "source": "manuscripts/Paper3E-GravityAction-v1_260.tex",
+      "pdf": "manuscripts/Paper3E-GravityAction-v1_260.pdf",
+      "pdfVersion": "1.260",
+      "sourceSha256": "122bc9a8eda8fe37257eb1465b64ebf58612d5436dd960865a5f7c91719d28b2",
+      "pdfSha256": "3b817aed31aa14ac57cbb441f911e9668867731198a017f2e2fab4230ef2a4a3",
       "audit": "verification/reports/Paper3E-ProofChainAudit-v1_3.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3F",
       "label": "Paper III–F",
-      "title": "Complete Local Dynamics",
+      "title": "Complete Local Dynamics, Sources, and Boundary Response",
       "description": "Action, sources, variations, causal evolution and conditional physical response.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 336,
-      "source": "manuscripts/Paper3F-CompleteDynamics-v1_281.tex",
-      "pdf": "manuscripts/Paper3F-CompleteDynamics-v1_281.pdf",
-      "pdfVersion": "1.281",
-      "sourceSha256": "33e57bc94a18c8b9d0104b4592b02308bb27b08ed6c8b4834a4e5f353f1ed14c",
-      "pdfSha256": "af8f0e071358ebc29cfc99d80bb9e118ad180a2e03426a68a1f6ac8366f719c0",
-      "audit": "verification/reports/Paper3F-ProofChainAudit-v1_5.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 448,
+      "source": "manuscripts/Paper3F-CompleteDynamics-v1_375.tex",
+      "pdf": "manuscripts/Paper3F-CompleteDynamics-v1_375.pdf",
+      "pdfVersion": "1.375",
+      "sourceSha256": "cbc6b89b5b0d2b1a12a4b80378503e7b42f3fffb3f6ee920ac5a59a94598d9bf",
+      "pdfSha256": "1df74c888d9969f67b26125fb166975da7ab75719a0a11cbb8bd00ffd3a762d8",
+      "audit": "verification/reports/Paper3F-ProofChainAudit-v1_8.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper3G",
       "label": "Paper III–G",
-      "title": "Dynamics: Technical Material",
+      "title": "Technical Material for Dynamics",
       "description": "Auxiliary mathematical proof chains and optional branches for Paper III.",
       "volume": "III",
       "volumeIndex": 3,
-      "pages": 115,
-      "source": "manuscripts/Paper3G-TechnicalMaterial-v1_58.tex",
-      "pdf": "manuscripts/Paper3G-TechnicalMaterial-v1_58.pdf",
-      "pdfVersion": "1.58",
-      "sourceSha256": "1c6a431f1aefcf16c133550cd0064d8db8485ffdb94bb4647b38c219ebcf1537",
-      "pdfSha256": "7c833e4b5b4c9a54f2cf7f238214efe5eff2fa9df1d846352a4b3f05757757ca",
-      "audit": "verification/reports/Paper3G-ProofChainAudit-v1_8.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 190,
+      "source": "manuscripts/Paper3G-TechnicalMaterial-v1_119.tex",
+      "pdf": "manuscripts/Paper3G-TechnicalMaterial-v1_119.pdf",
+      "pdfVersion": "1.119",
+      "sourceSha256": "404a8a86eff080b7ac9ad4c5889577907d205ab8bd04f51aa22e767dca15fc00",
+      "pdfSha256": "2cd6cbc5230ae1cb109b65ef0787ac1742a1d30dfd93bc959bac702d08340f99",
+      "audit": "verification/reports/Paper3G-ProofChainAudit-v1_9.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper4A",
@@ -286,158 +286,158 @@
       "description": "Finite test algebra, states, effects and composition of quantum processes.",
       "volume": "IV",
       "volumeIndex": 4,
-      "pages": 109,
-      "source": "manuscripts/Paper4A-FiniteQuantumMechanics-v4_217.tex",
-      "pdf": "manuscripts/Paper4A-FiniteQuantumMechanics-v4_217.pdf",
-      "pdfVersion": "4.217",
-      "sourceSha256": "4b50334ca1677dd08f1ab493fb30096f1deaa2623ca180b642bd453a5624d053",
-      "pdfSha256": "97e8af208b72488a5a2281bcf5aff310b2910e1ed7d8d33690d62925a819f54b",
-      "audit": "verification/reports/Paper4A-ProofChainAudit-v1_2.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 108,
+      "source": "manuscripts/Paper4A-FiniteQuantumMechanics-v4_259.tex",
+      "pdf": "manuscripts/Paper4A-FiniteQuantumMechanics-v4_259.pdf",
+      "pdfVersion": "4.259",
+      "sourceSha256": "39eb0c8e2343095ee53a33d98ecf22f85ea21ac3bd1cf3e17a4cddbbf2869eb0",
+      "pdfSha256": "2b61df937aaf177bffe4e75498c57ab9a4a6d83c87217b1de3f927f711476cc4",
+      "audit": "verification/reports/Paper4A-ProofChainAudit-v1_3.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper4B",
       "label": "Paper IV–B",
-      "title": "Quantum Response",
+      "title": "Quantum Processes and Observable Response",
       "description": "Finite quantum processes, sources, cyclic poles and observable readout contracts.",
       "volume": "IV",
       "volumeIndex": 4,
-      "pages": 168,
-      "source": "manuscripts/Paper4B-QuantumResponse-v1_55.tex",
-      "pdf": "manuscripts/Paper4B-QuantumResponse-v1_55.pdf",
-      "pdfVersion": "1.55",
-      "sourceSha256": "699da7522504ee3fb989a2955b3ccf60d59e86c62e1aa087f2ed084e739e4ad3",
-      "pdfSha256": "f59000dfbea7cb5da6f474158d0f3134e8666375078adc4674e8bb0b7a32a435",
-      "audit": "verification/reports/Paper4B-ProofChainAudit-v1_4.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 262,
+      "source": "manuscripts/Paper4B-QuantumResponse-v1_120.tex",
+      "pdf": "manuscripts/Paper4B-QuantumResponse-v1_120.pdf",
+      "pdfVersion": "1.120",
+      "sourceSha256": "dae9d2a7d7d0bf35c149fca663fced73565a2fa51ea7be8e69e7264f8e03711f",
+      "pdfSha256": "2547c9a102d7e54d4389926d21d8c1b0319677cd8e0633197e60fb1bb9141ba5",
+      "audit": "verification/reports/Paper4B-ProofChainAudit-v1_5.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper4C",
       "label": "Paper IV–C",
-      "title": "Quantum: Technical Material",
+      "title": "Technical Material for Quantum Mechanics",
       "description": "Supporting algebraic, spectral and finite source-response calculations.",
       "volume": "IV",
       "volumeIndex": 4,
-      "pages": 149,
-      "source": "manuscripts/Paper4C-TechnicalMaterial-v1_50.tex",
-      "pdf": "manuscripts/Paper4C-TechnicalMaterial-v1_50.pdf",
-      "pdfVersion": "1.50",
-      "sourceSha256": "9f666cdef99146ba380b845ce337a5ad9662f9511d46b7a367b49ee7744fd871",
-      "pdfSha256": "90d87e34f6916465f656822df43c2137f4f7bccb75f33d2ec36ee92fdd5735cf",
-      "audit": "verification/reports/Paper4C-ProofChainAudit-v1_3.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 147,
+      "source": "manuscripts/Paper4C-TechnicalMaterial-v1_89.tex",
+      "pdf": "manuscripts/Paper4C-TechnicalMaterial-v1_89.pdf",
+      "pdfVersion": "1.89",
+      "sourceSha256": "60ded205159fa61ed64ab3fe5ed4db8f8cc9d25cd3c184b49ab45eaddeb145c9",
+      "pdfSha256": "9f241fdfbac49ebbe7dfd3dcc7444ce855e6c613ce1e81f1a03d09d717aba335",
+      "audit": "verification/reports/Paper4C-ProofChainAudit-v1_4.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper5A",
       "label": "Paper V–A",
-      "title": "Finite Matter Geometry",
+      "title": "Finite Matter Geometry, Charges and Source Constitution",
       "description": "Finite charge and chiral carriers, family transport, source and gauge structure.",
       "volume": "V",
       "volumeIndex": 5,
-      "pages": 132,
-      "source": "manuscripts/Paper5A-FiniteMatterGeometry-v3_219.tex",
-      "pdf": "manuscripts/Paper5A-FiniteMatterGeometry-v3_219.pdf",
-      "pdfVersion": "3.219",
-      "sourceSha256": "4d4842bb0f13261c348cb33f8ed8489e079684591cb031f260b132c5a4d2acc0",
-      "pdfSha256": "ce2094d4e89b9397478415580fdd18e6b35b46353c15175926f8fc7b781a61a7",
-      "audit": "verification/reports/Paper5A-ProofChainAudit-v1_8.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 141,
+      "source": "manuscripts/Paper5A-FiniteMatterGeometry-v3_272.tex",
+      "pdf": "manuscripts/Paper5A-FiniteMatterGeometry-v3_272.pdf",
+      "pdfVersion": "3.272",
+      "sourceSha256": "8cad2b72ed19ab8bb14bdc02a927630e6be511285d77fa207022d0e0517c2e26",
+      "pdfSha256": "c87d69615b2105f723fb52f7ca66712850e03455685aad56493affe3153b4c90",
+      "audit": "verification/reports/Paper5A-ProofChainAudit-v1_9.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper5B",
       "label": "Paper V–B",
-      "title": "Terminal Spectrum & Flavor",
+      "title": "Terminal Spectrum, Flavor and Physical Source Readouts",
       "description": "Intrinsic energy grammar, generations and conditional mass and flavor readouts.",
       "volume": "V",
       "volumeIndex": 5,
-      "pages": 130,
-      "source": "manuscripts/Paper5B-TerminalSpectrum-v5_202.tex",
-      "pdf": "manuscripts/Paper5B-TerminalSpectrum-v5_202.pdf",
-      "pdfVersion": "5.202",
-      "sourceSha256": "afa44c046fe92c8b00ff7d32609f36bcbff50ef6b32516d5122efe629e94bd6c",
-      "pdfSha256": "930914dc4bc1114ac42d1348e6bf72b68b4b36a7ab44a9d779e713fd6ca99950",
+      "pages": 132,
+      "source": "manuscripts/Paper5B-TerminalSpectrum-v5_250.tex",
+      "pdf": "manuscripts/Paper5B-TerminalSpectrum-v5_250.pdf",
+      "pdfVersion": "5.250",
+      "sourceSha256": "838f236e8eeb48bb9d73ec86f87eabdd6d64ee21d3d16b3ac0cb59531a149a00",
+      "pdfSha256": "a96bbc3f1d95154446e2e74f685aa36b00bf7c3a15f05b4509ccf270ed298fdc",
       "audit": "verification/reports/Paper5B-ProofChainAudit-v1_3.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper5C",
       "label": "Paper V–C",
-      "title": "Interaction Response",
+      "title": "Finite Interactions and Observable Response",
       "description": "Electromagnetic, weak, strong and scalar responses and their observability requirements.",
       "volume": "V",
       "volumeIndex": 5,
-      "pages": 112,
-      "source": "manuscripts/Paper5C-InteractionResponse-v2_185.tex",
-      "pdf": "manuscripts/Paper5C-InteractionResponse-v2_185.pdf",
-      "pdfVersion": "2.185",
-      "sourceSha256": "6401bd8ff1db21a6e623e5c343bdc6300e7e36c1d1c5d06cf52cb4378e955e69",
-      "pdfSha256": "f76bec436fab83c9f0e318079d40d4d7ce5e6df34c0c73b5b22335c825fbc827",
+      "pages": 175,
+      "source": "manuscripts/Paper5C-InteractionResponse-v2_249.tex",
+      "pdf": "manuscripts/Paper5C-InteractionResponse-v2_249.pdf",
+      "pdfVersion": "2.249",
+      "sourceSha256": "6462ecf35a9555827d0fe312f32415f6642f1b7d5fbd92f54fbdca86855b1c29",
+      "pdfSha256": "1947809f7ca38a713c1edfb0a2b62dfb67e47dd340a16ac23a79e59fa761b6b1",
       "audit": "verification/reports/Paper5C-ProofChainAudit-v1_4.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper5D",
       "label": "Paper V–D",
-      "title": "Matter: Technical Material",
+      "title": "Technical Material for Matter",
       "description": "Proofs and calculations supporting the matter and interaction manuscripts.",
       "volume": "V",
       "volumeIndex": 5,
-      "pages": 103,
-      "source": "manuscripts/Paper5D-TechnicalMaterial-v1_58.tex",
-      "pdf": "manuscripts/Paper5D-TechnicalMaterial-v1_58.pdf",
-      "pdfVersion": "1.58",
-      "sourceSha256": "a8a6fe24ffac2fc47d0b6ea4acf75f13be9d52207ce9dcc472d816b3556f4a8e",
-      "pdfSha256": "3d7187454e6420aca7821f69d2a4ff818b2e1dce61c376c0a0b71d48187d0aaa",
+      "pages": 135,
+      "source": "manuscripts/Paper5D-TechnicalMaterial-v1_99.tex",
+      "pdf": "manuscripts/Paper5D-TechnicalMaterial-v1_99.pdf",
+      "pdfVersion": "1.99",
+      "sourceSha256": "92de18fdd393202835eb606fba0e78b50f4eb9731be93eb13d8fe286a41186ae",
+      "pdfSha256": "e07e595e7d5fd156cd3615c4f25103eb55847148889ee298af3215d00b0714f6",
       "audit": "verification/reports/Paper5D-ProofChainAudit-v1_7.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper6A",
       "label": "Paper VI–A",
-      "title": "Gravity & Cosmological Dynamics",
+      "title": "Gravity and Closed Cosmological Dynamics",
       "description": "Closed-universe gravitational dynamics, curvature response and working action.",
       "volume": "VI",
       "volumeIndex": 6,
-      "pages": 248,
-      "source": "manuscripts/Paper6A-GravityCosmology-v2_268.tex",
-      "pdf": "manuscripts/Paper6A-GravityCosmology-v2_268.pdf",
-      "pdfVersion": "2.268",
-      "sourceSha256": "ea72d07db6078fb907790c685b097ad9c80b4c3e74058f325d2a25f76368d87f",
-      "pdfSha256": "3d67fcb56549f7e547c2665cd67ddee89d5ea77f853820022fee20002b029a75",
+      "pages": 258,
+      "source": "manuscripts/Paper6A-GravityCosmology-v2_333.tex",
+      "pdf": "manuscripts/Paper6A-GravityCosmology-v2_333.pdf",
+      "pdfVersion": "2.333",
+      "sourceSha256": "52bb3c7fde7a26664d86dcfb8d88d9e84d73ea8f226e69b9291d866dc7ef10df",
+      "pdfSha256": "f0b7cd598ea9b5175264874908e7996eb685b02cba6de51abfcaddc585e2dd2c",
       "audit": "verification/reports/Paper6A-ProofChainAudit-v1_17.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper6B",
       "label": "Paper VI–B",
-      "title": "Cosmological Observables",
+      "title": "Cosmological Observables and Tests",
       "description": "Cosmological histories, spectra, growth, reheating and physical measurement maps.",
       "volume": "VI",
       "volumeIndex": 6,
-      "pages": 92,
-      "source": "manuscripts/Paper6B-CosmologyReadouts-v1_215.tex",
-      "pdf": "manuscripts/Paper6B-CosmologyReadouts-v1_215.pdf",
-      "pdfVersion": "1.215",
-      "sourceSha256": "84169370e6477e7cd7bcb5de3b8d2ac2c80d4592185320d886f02ea1476bff94",
-      "pdfSha256": "34d42fe0fcc032155889d579b8ca573661a375bb3d5d628785a31fca4520bf34",
+      "pages": 123,
+      "source": "manuscripts/Paper6B-CosmologyReadouts-v1_272.tex",
+      "pdf": "manuscripts/Paper6B-CosmologyReadouts-v1_272.pdf",
+      "pdfVersion": "1.272",
+      "sourceSha256": "961654daf2569418af3fffc356244ef24cc9e05be1b16bb50fb7cc2f4cc68218",
+      "pdfSha256": "3ac072c9eb799ab833cab0584f7eb4d3f1eece0bdd6c7be459e07a6f01ec189d",
       "audit": "verification/reports/Paper6B-ProofChainAudit-v1_11.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper6C",
       "label": "Paper VI–C",
-      "title": "Cosmology: Technical Material",
+      "title": "Technical Material for Gravity and Cosmology",
       "description": "Extended conditional calculations and comparison branches for Paper VI.",
       "volume": "VI",
       "volumeIndex": 6,
-      "pages": 149,
-      "source": "manuscripts/Paper6C-TechnicalMaterial-v1_53.tex",
-      "pdf": "manuscripts/Paper6C-TechnicalMaterial-v1_53.pdf",
-      "pdfVersion": "1.53",
-      "sourceSha256": "76be07e4e2b835f19693aa91fddb6fe70b64db13086b6efc13f1ec02c4fb68f3",
-      "pdfSha256": "f2d488630c5198b6c6a0ea5c16fbf1274ac73239ac5880db8f029bcb11f626d8",
+      "pages": 160,
+      "source": "manuscripts/Paper6C-TechnicalMaterial-v1_103.tex",
+      "pdf": "manuscripts/Paper6C-TechnicalMaterial-v1_103.pdf",
+      "pdfVersion": "1.103",
+      "sourceSha256": "06c4b3e22971c3c45b36d4dc6bcceed02f75e30da1158b130d8feb80041a83cb",
+      "pdfSha256": "2be02abfa96a7a88ea2112cf8d093925079cbf70486958ffae469ba81666f918",
       "audit": "verification/reports/Paper6C-ProofChainAudit-v1_4.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper7A",
@@ -446,323 +446,438 @@
       "description": "Finite color, Hurwitz geometry, source dynamics and strong-interaction operators.",
       "volume": "VII",
       "volumeIndex": 7,
-      "pages": 168,
-      "source": "manuscripts/Paper7A-QCDKernel-v1_185.tex",
-      "pdf": "manuscripts/Paper7A-QCDKernel-v1_185.pdf",
-      "pdfVersion": "1.185",
-      "sourceSha256": "c13dcca9574c140d6c4441f25e5ce535380db27e87833d16076e0dfd27e8a5fb",
-      "pdfSha256": "827db212a367094a276b2727869da2de5a579c386bace236291042dd609015ff",
+      "pages": 209,
+      "source": "manuscripts/Paper7A-QCDKernel-v1_247.tex",
+      "pdf": "manuscripts/Paper7A-QCDKernel-v1_247.pdf",
+      "pdfVersion": "1.247",
+      "sourceSha256": "40bcac36a435a8646c37728b82823f6ab4ba2233bb6696a7f26030b454a2ec2f",
+      "pdfSha256": "3ff5211bc98759b5ab992f645922e690e121850b08c9ba3643f3cdb2d2b9b34b",
       "audit": "verification/reports/Paper7A-ProofChainAudit-v1_8.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper7B",
       "label": "Paper VII–B",
-      "title": "Hadronic Readouts",
+      "title": "Hadronic and Strong-Interaction Readouts",
       "description": "Hadron poles, distributions, thermal and nuclear observable response.",
       "volume": "VII",
       "volumeIndex": 7,
-      "pages": 121,
-      "source": "manuscripts/Paper7B-QCDReadouts-v1_169.tex",
-      "pdf": "manuscripts/Paper7B-QCDReadouts-v1_169.pdf",
-      "pdfVersion": "1.169",
-      "sourceSha256": "f97fb939c854b57540321d4dbf1ece0ef96c6444e157308ccb1630c4c8908a99",
-      "pdfSha256": "ae7fefdfad9862a3342c8c0eea87f9f43e3c62184e1acee5ef6859a2efc5bf23",
-      "audit": "verification/reports/Paper7B-ProofChainAudit-v1_6.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 149,
+      "source": "manuscripts/Paper7B-QCDReadouts-v1_222.tex",
+      "pdf": "manuscripts/Paper7B-QCDReadouts-v1_222.pdf",
+      "pdfVersion": "1.222",
+      "sourceSha256": "7ed6ce82a64f008a64977781300d2bf71ce101dfee5cf2a1ba18235aa274402b",
+      "pdfSha256": "37397bbaf64aeda6cb8701cabb456afef29a1cea3d6c7d6d2b457956a72c5d32",
+      "audit": "verification/reports/Paper7B-ProofChainAudit-v1_8.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper7C",
       "label": "Paper VII–C",
-      "title": "Bounded-Momentum QFT",
+      "title": "Bounded-Momentum Continuous QFT",
       "description": "Conditional continuum-QFT reconstruction at a fixed ultraviolet momentum ceiling.",
       "volume": "VII",
       "volumeIndex": 7,
       "pages": 123,
-      "source": "manuscripts/Paper7C-ContinuousQFT-v2_208.tex",
-      "pdf": "manuscripts/Paper7C-ContinuousQFT-v2_208.pdf",
-      "pdfVersion": "2.208",
-      "sourceSha256": "5ef752dff3626a01a771af3d4965bc61c952e4d3c14a3fa8dd4485b7ea03015b",
-      "pdfSha256": "4d6787afed57cb2830e2183410d3ec30ce1b01f59ee0003f2d9b47ca016bc9b7",
+      "source": "manuscripts/Paper7C-ContinuousQFT-v2_255.tex",
+      "pdf": "manuscripts/Paper7C-ContinuousQFT-v2_255.pdf",
+      "pdfVersion": "2.255",
+      "sourceSha256": "d5be6e81b7bcbaf3ff9f1647deca6e4bbe18d376b4fdf9d7b243b58739523e18",
+      "pdfSha256": "1dc5390168a3b7c8fd5914c29b2e38b06483feba8fc1154fc47f48b6c9294a20",
       "audit": "verification/reports/Paper7C-ProofChainAudit-v1_7.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "rebuildStatus": "Author publication edition. See the production verification record."
     },
     {
       "code": "Paper7D",
       "label": "Paper VII–D",
-      "title": "QCD: Technical Material",
+      "title": "Technical Material for QCD and QFT",
       "description": "Auxiliary exact, finite and conditional calculations for Paper VII.",
       "volume": "VII",
       "volumeIndex": 7,
-      "pages": 106,
-      "source": "manuscripts/Paper7D-TechnicalMaterial-v1_60.tex",
-      "pdf": "manuscripts/Paper7D-TechnicalMaterial-v1_60.pdf",
-      "pdfVersion": "1.60",
-      "sourceSha256": "ca68af848c1267a6ef0ecafdb59889b996a3ae7245fbb6177f4c1ed93590d580",
-      "pdfSha256": "11e6295faa1bb4ae7c965e36bae8d466df0f10714e26263cd4c5fca0ea33fabb",
-      "audit": "verification/reports/Paper7D-ProofChainAudit-v1_8.html",
-      "rebuildStatus": "See current release notes: individual PDFs have different rebuild status."
+      "pages": 133,
+      "source": "manuscripts/Paper7D-TechnicalMaterial-v1_110.tex",
+      "pdf": "manuscripts/Paper7D-TechnicalMaterial-v1_110.pdf",
+      "pdfVersion": "1.110",
+      "sourceSha256": "d09e5b8ff13c604b64a67d0aa7fab731f06c337caab1eb6b4e2ac945ad98cda2",
+      "pdfSha256": "d79295ea0d11627a248bf30fe0195edf76f71522e75508bff434af988c1a2ba2",
+      "audit": "verification/reports/Paper7D-ProofChainAudit-v1_9.html",
+      "rebuildStatus": "Author publication edition. See the production verification record."
     }
   ],
   "archives": [
     {
-      "name": "Paper00-PapersMinimal-v3_077.zip",
-      "version": "PapersMinimal v3.077",
-      "bytes": 51296996,
-      "sha256": "7251579625c16732bae925b2e77062820c65607edbf9f62d7cd1ba378997971a",
-      "sitePath": "data/Paper00-PapersMinimal-v3_077.zip",
-      "publishing": "Downloadable on this site"
+      "kind": "author-source",
+      "name": "Born-Hopf-Geometry-v4.119-Source.zip",
+      "version": "Author edition v4.119 · LaTeX source",
+      "bytes": 7233405,
+      "sha256": "db5dd58f6cbaa22df06903ee765fb918aa69c53d07c8ae8a982e08a5818a45a2",
+      "sitePath": "data/Born-Hopf-Geometry-v4.119-Source.zip",
+      "publishing": "Direct site download"
     },
     {
-      "name": "Paper00-ProofChainAudits-v1_83.zip",
-      "version": "ProofChainAudits v1.83",
-      "bytes": 3235109,
-      "sha256": "f7511816b9854b1a158c306cf849380aee2f80a636399b2ca28f87340a193ce1",
-      "sitePath": "data/Paper00-ProofChainAudits-v1_83.zip",
-      "publishing": "Downloadable on this site"
+      "kind": "author-pdfs",
+      "name": "Born-Hopf-Geometry-v4.119-PDFs.zip",
+      "version": "Author edition v4.119 · PDF series",
+      "bytes": 44216903,
+      "sha256": "82d83f7279b0e06d6c3760ad3cce2f5c0071327dc45d457546c591c7d4a88476",
+      "sitePath": "data/Born-Hopf-Geometry-v4.119-PDFs.zip",
+      "publishing": "Direct site download"
     },
     {
-      "name": "Paper00-DAGAtlas-v1_223.zip",
-      "version": "DAGAtlas v1.223",
-      "bytes": 29736495,
-      "sha256": "4db89138573b02d6852ca87bd24f77684d28906592887135dd326972b1de3443",
-      "sitePath": "data/Paper00-DAGAtlas-v1_223.zip",
-      "publishing": "Downloadable on this site"
+      "kind": "parent-papers",
+      "name": "Paper00-PapersMinimal-v4_118.zip",
+      "version": "PapersMinimal v4.118",
+      "bytes": 168950587,
+      "sha256": "393027ef9ded2323d6f6de92369877540a148d45685c45740ea42f2b43ce18b4",
+      "sitePath": "https://github.com/pkugelmann/born-hopf-geometry/releases/download/v4.119/Paper00-PapersMinimal-v4_118.zip",
+      "publishing": "GitHub Release asset"
     },
     {
-      "name": "Paper00-S3StructureNetwork-v1_49.zip",
-      "version": "S3StructureNetwork v1.49",
-      "bytes": 2176595,
-      "sha256": "cf07944aadf938f9371a785254e8cdb8c6b3ecf593e9a5b890c4860a6679eaf5",
-      "sitePath": "data/Paper00-S3StructureNetwork-v1_49.zip",
-      "publishing": "Downloadable on this site"
+      "kind": "proof-audits",
+      "name": "Paper00-ProofChainAudits-v1_169.zip",
+      "version": "ProofChainAudits v1.169",
+      "bytes": 65276661,
+      "sha256": "5606a2724faa895424b4ee4dfccd7a04059f11a214021621121124d1542ec53c",
+      "sitePath": "data/Paper00-ProofChainAudits-v1_169.zip",
+      "publishing": "Direct site download"
+    },
+    {
+      "kind": "dag",
+      "name": "Paper00-DAGAtlas-v2_113.zip",
+      "version": "DAG Atlas v2.113",
+      "bytes": 41472938,
+      "sha256": "c88f602561eaabfffeac550e7a4593a31e4c78fc1b6188747aa53147b4c2a11f",
+      "sitePath": "data/Paper00-DAGAtlas-v2_113.zip",
+      "publishing": "Direct site download"
+    },
+    {
+      "kind": "geometry",
+      "name": "Paper00-S3StructureNetwork-v1_53.zip",
+      "version": "S³ Structure Network v1.53",
+      "bytes": 3304757,
+      "sha256": "5ba10302bd6d096675db62c42d4e6d35a16d85bc28aafec6379cc35f56077416",
+      "sitePath": "data/Paper00-S3StructureNetwork-v1_53.zip",
+      "publishing": "Direct site download"
     }
   ],
   "audits": [
     {
-      "name": "Paper00-ActionIncidenceSourceIntegration-v1_0.md",
+      "name": "Paper00-AuditFollowupReconciliation-v1_1.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-ActionIncidenceSourceIntegration-v1_0.html"
+      "href": "verification/reports/Paper00-AuditFollowupReconciliation-v1_1.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-AuditMigrationStatus-v1_11.md",
+      "name": "Paper00-CUCSResponseScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-AuditMigrationStatus-v1_11.html"
+      "href": "verification/reports/Paper00-CUCSResponseScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-BergerAuditSourceImpact-v1_17.md",
+      "name": "Paper00-FlagCollectorAndMaterialMetricScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-BergerAuditSourceImpact-v1_17.html"
+      "href": "verification/reports/Paper00-FlagCollectorAndMaterialMetricScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-ChargedActionOriginReconciliation-v1_1.md",
+      "name": "Paper00-FullFlagAndTraceScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-ChargedActionOriginReconciliation-v1_1.html"
+      "href": "verification/reports/Paper00-FullFlagAndTraceScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-ClosedGapReconciliationAudit-v1_5.md",
+      "name": "Paper00-HistoricalRunsAndNativeInputs-v1_1.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-ClosedGapReconciliationAudit-v1_5.html"
+      "href": "verification/reports/Paper00-HistoricalRunsAndNativeInputs-v1_1.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-EvidenceIntegrityBatch4-v1_1.md",
+      "name": "Paper00-JointSourceAndChargeScopedReview-v1_1.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-EvidenceIntegrityBatch4-v1_1.html"
+      "href": "verification/reports/Paper00-JointSourceAndChargeScopedReview-v1_1.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-FrontierOccurrenceSourceIntegration-v1_1.md",
+      "name": "Paper00-K32ThermalResponseScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-FrontierOccurrenceSourceIntegration-v1_1.html"
+      "href": "verification/reports/Paper00-K32ThermalResponseScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-GapReconciliationReport-v1_5.md",
+      "name": "Paper00-MomentumStrongWeakSourceScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-GapReconciliationReport-v1_5.html"
+      "href": "verification/reports/Paper00-MomentumStrongWeakSourceScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-GeometryBridgeSourceImpactAudit-v1_1.md",
+      "name": "Paper00-OperationCenteredScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-GeometryBridgeSourceImpactAudit-v1_1.html"
+      "href": "verification/reports/Paper00-OperationCenteredScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-MathematicalRepairBatch3-v1_1.md",
+      "name": "Paper00-ReciprocalGeometricMomentumScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-MathematicalRepairBatch3-v1_1.html"
+      "href": "verification/reports/Paper00-ReciprocalGeometricMomentumScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-MultiDomainReverificationBatch2-v1_1.md",
+      "name": "Paper00-ReciprocalRotationalResponseScopedReview-v1_0.md",
       "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-MultiDomainReverificationBatch2-v1_1.html"
+      "href": "verification/reports/Paper00-ReciprocalRotationalResponseScopedReview-v1_0.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper00-PlanckCurvatureConsistency-v1_5.md",
-      "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-PlanckCurvatureConsistency-v1_5.html"
-    },
-    {
-      "name": "Paper00-ProofChainAuditsRelease-v1_83.md",
-      "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-ProofChainAuditsRelease-v1_83.html"
-    },
-    {
-      "name": "Paper00-QCDReverificationBatch1-v1_1.md",
-      "paper": "Cross-paper",
-      "href": "verification/reports/Paper00-QCDReverificationBatch1-v1_1.html"
-    },
-    {
-      "name": "Paper1A-ProofChainAudit-v1_9.md",
+      "name": "Paper1A-ProofChainAudit-v1_13.md",
       "paper": "Paper1A",
-      "href": "verification/reports/Paper1A-ProofChainAudit-v1_9.html"
+      "href": "verification/reports/Paper1A-ProofChainAudit-v1_13.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper1B-ExceptionalGeometryProofChainAudit-v1_5.md",
+      "name": "Paper1B-ExceptionalGeometryProofChainAudit-v1_11.md",
       "paper": "Paper1B",
-      "href": "verification/reports/Paper1B-ExceptionalGeometryProofChainAudit-v1_5.html"
+      "href": "verification/reports/Paper1B-ExceptionalGeometryProofChainAudit-v1_11.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper1C-ProofChainAudit-v1_7.md",
+      "name": "Paper1C-ProofChainAudit-v1_10.md",
       "paper": "Paper1C",
-      "href": "verification/reports/Paper1C-ProofChainAudit-v1_7.html"
+      "href": "verification/reports/Paper1C-ProofChainAudit-v1_10.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper1D-ProofChainAudit-v1_5.md",
+      "name": "Paper1D-ProofChainAudit-v1_10.md",
       "paper": "Paper1D",
-      "href": "verification/reports/Paper1D-ProofChainAudit-v1_5.html"
+      "href": "verification/reports/Paper1D-ProofChainAudit-v1_10.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper2A-ProofChainAudit-v1_56.md",
+      "name": "Paper2A-ProofChainAudit-v1_60.md",
       "paper": "Paper2A",
-      "href": "verification/reports/Paper2A-ProofChainAudit-v1_56.html"
+      "href": "verification/reports/Paper2A-ProofChainAudit-v1_60.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper2B-ProofChainAudit-v1_8.md",
+      "name": "Paper2B-ProofChainAudit-v1_11.md",
       "paper": "Paper2B",
-      "href": "verification/reports/Paper2B-ProofChainAudit-v1_8.html"
+      "href": "verification/reports/Paper2B-ProofChainAudit-v1_11.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper2C-ProofChainAudit-v1_3.md",
       "paper": "Paper2C",
-      "href": "verification/reports/Paper2C-ProofChainAudit-v1_3.html"
+      "href": "verification/reports/Paper2C-ProofChainAudit-v1_3.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper2D-ProofChainAudit-v1_2.md",
       "paper": "Paper2D",
-      "href": "verification/reports/Paper2D-ProofChainAudit-v1_2.html"
+      "href": "verification/reports/Paper2D-ProofChainAudit-v1_2.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper2E-ProofChainAudit-v1_5.md",
+      "name": "Paper2E-ProofChainAudit-v1_6.md",
       "paper": "Paper2E",
-      "href": "verification/reports/Paper2E-ProofChainAudit-v1_5.html"
+      "href": "verification/reports/Paper2E-ProofChainAudit-v1_6.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper2F-ProofChainAudit-v1_8.md",
+      "name": "Paper2F-ProofChainAudit-v1_9.md",
       "paper": "Paper2F",
-      "href": "verification/reports/Paper2F-ProofChainAudit-v1_8.html"
+      "href": "verification/reports/Paper2F-ProofChainAudit-v1_9.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper3A-ProofChainAudit-v1_7.md",
       "paper": "Paper3A",
-      "href": "verification/reports/Paper3A-ProofChainAudit-v1_7.html"
+      "href": "verification/reports/Paper3A-ProofChainAudit-v1_7.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper3B-ProofChainAudit-v1_5.md",
+      "name": "Paper3B-ProofChainAudit-v1_6.md",
       "paper": "Paper3B",
-      "href": "verification/reports/Paper3B-ProofChainAudit-v1_5.html"
+      "href": "verification/reports/Paper3B-ProofChainAudit-v1_6.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper3C-ProofChainAudit-v1_3.md",
       "paper": "Paper3C",
-      "href": "verification/reports/Paper3C-ProofChainAudit-v1_3.html"
+      "href": "verification/reports/Paper3C-ProofChainAudit-v1_3.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper3D-ProofChainAudit-v1_3.md",
       "paper": "Paper3D",
-      "href": "verification/reports/Paper3D-ProofChainAudit-v1_3.html"
+      "href": "verification/reports/Paper3D-ProofChainAudit-v1_3.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper3E-ProofChainAudit-v1_3.md",
       "paper": "Paper3E",
-      "href": "verification/reports/Paper3E-ProofChainAudit-v1_3.html"
+      "href": "verification/reports/Paper3E-ProofChainAudit-v1_3.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper3F-ProofChainAudit-v1_5.md",
+      "name": "Paper3F-ProofChainAudit-v1_8.md",
       "paper": "Paper3F",
-      "href": "verification/reports/Paper3F-ProofChainAudit-v1_5.html"
+      "href": "verification/reports/Paper3F-ProofChainAudit-v1_8.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper3G-ProofChainAudit-v1_8.md",
+      "name": "Paper3G-ProofChainAudit-v1_9.md",
       "paper": "Paper3G",
-      "href": "verification/reports/Paper3G-ProofChainAudit-v1_8.html"
+      "href": "verification/reports/Paper3G-ProofChainAudit-v1_9.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper4A-ProofChainAudit-v1_2.md",
+      "name": "Paper4A-ProofChainAudit-v1_3.md",
       "paper": "Paper4A",
-      "href": "verification/reports/Paper4A-ProofChainAudit-v1_2.html"
+      "href": "verification/reports/Paper4A-ProofChainAudit-v1_3.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper4B-ProofChainAudit-v1_4.md",
+      "name": "Paper4B-ProofChainAudit-v1_5.md",
       "paper": "Paper4B",
-      "href": "verification/reports/Paper4B-ProofChainAudit-v1_4.html"
+      "href": "verification/reports/Paper4B-ProofChainAudit-v1_5.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper4C-ProofChainAudit-v1_3.md",
+      "name": "Paper4C-ProofChainAudit-v1_4.md",
       "paper": "Paper4C",
-      "href": "verification/reports/Paper4C-ProofChainAudit-v1_3.html"
+      "href": "verification/reports/Paper4C-ProofChainAudit-v1_4.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper5A-ProofChainAudit-v1_8.md",
+      "name": "Paper5A-ProofChainAudit-v1_9.md",
       "paper": "Paper5A",
-      "href": "verification/reports/Paper5A-ProofChainAudit-v1_8.html"
+      "href": "verification/reports/Paper5A-ProofChainAudit-v1_9.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper5B-ProofChainAudit-v1_3.md",
       "paper": "Paper5B",
-      "href": "verification/reports/Paper5B-ProofChainAudit-v1_3.html"
+      "href": "verification/reports/Paper5B-ProofChainAudit-v1_3.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper5C-ProofChainAudit-v1_4.md",
       "paper": "Paper5C",
-      "href": "verification/reports/Paper5C-ProofChainAudit-v1_4.html"
+      "href": "verification/reports/Paper5C-ProofChainAudit-v1_4.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper5D-ProofChainAudit-v1_7.md",
       "paper": "Paper5D",
-      "href": "verification/reports/Paper5D-ProofChainAudit-v1_7.html"
+      "href": "verification/reports/Paper5D-ProofChainAudit-v1_7.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper6A-ProofChainAudit-v1_17.md",
       "paper": "Paper6A",
-      "href": "verification/reports/Paper6A-ProofChainAudit-v1_17.html"
+      "href": "verification/reports/Paper6A-ProofChainAudit-v1_17.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper6B-ProofChainAudit-v1_11.md",
       "paper": "Paper6B",
-      "href": "verification/reports/Paper6B-ProofChainAudit-v1_11.html"
+      "href": "verification/reports/Paper6B-ProofChainAudit-v1_11.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper6C-ProofChainAudit-v1_4.md",
       "paper": "Paper6C",
-      "href": "verification/reports/Paper6C-ProofChainAudit-v1_4.html"
+      "href": "verification/reports/Paper6C-ProofChainAudit-v1_4.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper7A-ProofChainAudit-v1_8.md",
       "paper": "Paper7A",
-      "href": "verification/reports/Paper7A-ProofChainAudit-v1_8.html"
+      "href": "verification/reports/Paper7A-ProofChainAudit-v1_8.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper7B-ProofChainAudit-v1_6.md",
+      "name": "Paper7B-ProofChainAudit-v1_8.md",
       "paper": "Paper7B",
-      "href": "verification/reports/Paper7B-ProofChainAudit-v1_6.html"
+      "href": "verification/reports/Paper7B-ProofChainAudit-v1_8.html",
+      "release": "v1_169"
     },
     {
       "name": "Paper7C-ProofChainAudit-v1_7.md",
       "paper": "Paper7C",
-      "href": "verification/reports/Paper7C-ProofChainAudit-v1_7.html"
+      "href": "verification/reports/Paper7C-ProofChainAudit-v1_7.html",
+      "release": "v1_169"
     },
     {
-      "name": "Paper7D-ProofChainAudit-v1_8.md",
+      "name": "Paper7D-ProofChainAudit-v1_9.md",
       "paper": "Paper7D",
-      "href": "verification/reports/Paper7D-ProofChainAudit-v1_8.html"
+      "href": "verification/reports/Paper7D-ProofChainAudit-v1_9.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_159.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_159.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_160.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_160.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_161.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_161.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_162.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_162.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_163.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_163.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_164.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_164.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_165.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_165.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_166.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_166.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_167.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_167.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_168.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_168.html",
+      "release": "v1_169"
+    },
+    {
+      "name": "README-v1_169.md",
+      "paper": "Cross-paper",
+      "href": "verification/reports/README-v1_169.html",
+      "release": "v1_169"
     }
   ],
   "diagrams": [
@@ -780,27 +895,28 @@
     "batch9_common_axis_quotient_diagram.svg",
     "hopf_quotient_cover_tower.svg"
   ],
-  "statusNote": "Source-integrated 55 new labels in v3.077; independent global E3/E4 and physical occurrence not promoted. The v1.83 audit obligations are historical source-versioned records.",
+  "statusNote": "The current reader edition is v4.119. The audit and DAG companions retain their v4.118 source binding. The production record verifies publication integrity. Physical claims retain their original scope and open inputs.",
   "explorerCounts": {
     "papers": 31,
-    "anchors": 14366,
-    "canonicalNodes": 7667,
-    "obligations": 130,
-    "reports": 45,
+    "anchors": 17198,
+    "canonicalNodes": 7706,
+    "obligations": 57,
+    "reports": 53,
     "diagrams": 13,
-    "newLabels": 55
+    "newLabels": 86,
+    "historicalImportLabels": 18
   },
   "atlasStatus": {
-    "nodes": 7667,
+    "nodes": 7706,
     "proofEdges": 1983,
     "strictEdges": 67,
-    "sourceLabels": 14366,
-    "newLabelCount": 55,
-    "newProofEdges": 0,
+    "sourceLabels": 17198,
+    "newLabelCount": 86,
     "proofPromotions": 0,
-    "occurrencePromotions": 0
+    "occurrencePromotions": 0,
+    "scopedRoutes": 56
   },
-  "sourceReleaseSha256": "7251579625c16732bae925b2e77062820c65607edbf9f62d7cd1ba378997971a",
+  "sourceReleaseSha256": "db5dd58f6cbaa22df06903ee765fb918aa69c53d07c8ae8a982e08a5818a45a2",
   "newVisuals": [
     {
       "path": "figures/exceptional-fork-2o-2i.svg",
@@ -818,5 +934,13 @@
       "path": "figures/hurwitz-light.png",
       "sha256": "ebdd1d8d5661cd045f1ec944a70dae14d2cd79559aed6e6631bac4fe9a1df387"
     }
-  ]
+  ],
+  "parentPapersRelease": "v4_118",
+  "parentPapersSha256": "393027ef9ded2323d6f6de92369877540a148d45685c45740ea42f2b43ce18b4",
+  "integrationRelease": "v4_118",
+  "geometrySourceRelease": "v4_035",
+  "sourceManifest": "manuscripts/Paper00-CurrentSourceManifest-v4_119.json",
+  "sourceAnchorMap": "manuscripts/Paper00-CurrentSourceAnchorMap-v4_119.json",
+  "buildVerification": "manuscripts/Paper00-BuildVerification-v4_119.json",
+  "publicationReview": "manuscripts/Paper00-PublicationReview-v1_0.md"
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publish the already-validated v1.5 website to the existing main branch.
+# Publish the website package to the existing GitHub repository.
 # Requires git + Python 3 and push authentication for the GitHub account.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -37,7 +37,7 @@ if [[ "$DRY_RUN" == 1 ]]; then
   exit 0
 fi
 printf '\nCommitting and pushing to %s...\n' "$BRANCH"
-git -C "$REPO" commit -m 'Expand hierarchy curvatures and EH-to-R² explanation in website v1.5'
+git -C "$REPO" commit -m 'Update the Born–Hopf Geometry website'
 git -C "$REPO" push origin "$BRANCH"
 printf '\nPUSHED. Check GitHub Actions and Settings > Pages (source: GitHub Actions).\n'
 printf 'Repository: https://github.com/pkugelmann/born-hopf-geometry\n'
