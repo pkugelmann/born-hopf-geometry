@@ -5,7 +5,7 @@ Only content/site.json and content/*.md are editorial source files.  All other
 HTML is a generated display; manuscript PDF/TeX files are untouched.
 """
 from pathlib import Path
-import json, re, html, sys, unicodedata
+import hashlib, json, re, html, sys, unicodedata
 import mistune
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +19,8 @@ AUDIT_RELEASE = MANIFEST['auditRelease'].replace('_','.')
 E = lambda x: html.escape(str(x), quote=True)
 pretty = lambda version: version.replace('_','.')
 MARKDOWN = mistune.create_markdown(escape=True, plugins=['table','strikethrough','url'])
+STYLE_VERSION = hashlib.sha256((DOC / 'assets' / 'styles.css').read_bytes()).hexdigest()[:12]
+STYLE_LINK = re.compile(r'(href="assets/styles\.css)(?:\?v=[0-9a-f]+)?(")')
 
 # Use an existing generated homepage as the common visual shell. The HTML is
 # committed, so markdown changes need no import at site runtime.
@@ -85,6 +87,8 @@ def render_markdown(name):
 
 def shell(title, main, active, description):
     head = re.sub(r'<title>.*?</title>', '<title>'+E(title)+' · Born–Hopf Geometry</title>', HEAD)
+    # Generated layouts must reach returning visitors with their matching stylesheet.
+    head = STYLE_LINK.sub(r'\g<1>?v='+STYLE_VERSION+r'\g<2>', head)
     head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>'+E(description), head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>'+E(title+' — Born–Hopf Geometry'), head)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>'+E(description), head)
