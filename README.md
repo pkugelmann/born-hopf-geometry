@@ -1,6 +1,10 @@
 # Born–Hopf Geometry
 
-**A geometry-first mathematical physics research programme: from admissible structure to measurable observables.**
+![Cyan and gold geometric forms with the words “From geometry to measurement”](docs/assets/born-hopf-banner.jpg)
+
+**[Explore the research website](https://pkugelmann.github.io/born-hopf-geometry/)** · **[Watch on YouTube](https://www.youtube.com/@Born-Hopf-Geometry)**
+
+**A geometry-first mathematical physics research programme.**
 
 Author: **Peter Kugelmann**. This repository hosts both the public research website and byte-preserved primary sources, so scientific claims can be traced from an accessible explanation to a specific manuscript and its versioned audit record.
 
@@ -18,14 +22,14 @@ The v3.077 source adds **55 scoped mathematical source labels** across five pape
 
 ## Read and browse
 
-- [Start](docs/index.html) — the research question in clear, technically serious language.
-- [Framework explained](docs/framework.html) — from G0/GP1–3 to S³, M₈, dynamics, particles, gravity and QCD.
-- [Guided reading paths](docs/pathways.html) — follow a question to the relevant proofs and physical bridges.
-- [Search the research index](docs/research.html) — all 14,366 current source labels; 7,667 inherited DAG nodes; 130 retained proof obligations; 45 reports; 13 diagrams.
-- [31-paper library](docs/papers.html) — searchable, each paper viewable as an embedded PDF, with TeX and related audit.
-- [Verification](docs/verification.html) — source-specific evidence, protocols, formal scope and audit records.
-- [Current updates](docs/updates.html) — mathematical additions and unclosed source-action/measurement bridges.
-- [Original archive downloads](docs/downloads.html) — four released ZIPs and SHA-256 hashes.
+- [Start](https://pkugelmann.github.io/born-hopf-geometry/) — the research question in clear, technically serious language.
+- [Framework explained](https://pkugelmann.github.io/born-hopf-geometry/framework.html) — from G0/GP1–3 to S³, M₈, dynamics, particles, gravity and QCD.
+- [Guided reading paths](https://pkugelmann.github.io/born-hopf-geometry/pathways.html) — follow a question to the relevant proofs and physical bridges.
+- [Search the research index](https://pkugelmann.github.io/born-hopf-geometry/research.html) — all 14,366 current source labels; 7,667 inherited DAG nodes; 130 retained proof obligations; 45 reports; 13 diagrams.
+- [31-paper library](https://pkugelmann.github.io/born-hopf-geometry/papers.html) — searchable, each paper viewable as an embedded PDF, with TeX and related audit.
+- [Verification](https://pkugelmann.github.io/born-hopf-geometry/verification.html) — source-specific evidence, protocols, formal scope and audit records.
+- [Current updates](https://pkugelmann.github.io/born-hopf-geometry/updates.html) — mathematical additions and unclosed source-action/measurement bridges.
+- [Original archive downloads](https://pkugelmann.github.io/born-hopf-geometry/downloads.html) — four released ZIPs and SHA-256 hashes.
 
 ## Updating the site
 
@@ -43,9 +47,9 @@ Citation metadata: `CITATION.cff`. No open-source licence is implied unless the 
 
 ## Key ideas
 
-[Question-led research explanations](docs/ideas.html) adapted from Paper00-XPosts-v1_12. Edit `content/ideas.md` to revise the public prose without altering the scientific manuscripts.
+[Question-led research explanations](https://pkugelmann.github.io/born-hopf-geometry/ideas.html) adapted from Paper00-XPosts-v1_12. Edit `content/ideas.md` to revise the public prose without altering the scientific manuscripts.
 
 
 ## Exceptional particle and hadron geometry (v1.4)
 
-Open [2O / 2I and the geometry of matter](docs/matter.html). The explanatory source lives in `content/matter.md` and the reproducible exact-coordinate SVG generator is `scripts/build_polyhedral_figure.py`. Mathematical splits, working physical roles, and remaining hadron-current/pole obligations are kept distinct.
+Open [2O / 2I and the geometry of matter](https://pkugelmann.github.io/born-hopf-geometry/matter.html). The explanatory source lives in `content/matter.md` and the reproducible exact-coordinate SVG generator is `scripts/build_polyhedral_figure.py`. Mathematical splits, working physical roles, and remaining hadron-current/pole obligations are kept distinct.

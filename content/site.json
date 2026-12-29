@@ -3,9 +3,8 @@
   "author": "Peter Kugelmann",
   "tagline": "A research programme in which geometric structure is asked to explain physical observables.",
   "home": {
-    "eyebrow": "A geometry-first approach to fundamental physics",
+    "banner_tagline": "From geometry to measurement",
     "headline": "Can the structure of nature emerge from geometry?",
-    "accent": "From geometry to observables.",
     "lead": "Born–Hopf Geometry asks whether compact geometry, a finite reciprocal carrier and its native operators can determine quantum states, particles, interactions and cosmology. Explore how the shared Hurwitz core underlies distinct 2O particle-response and 2I hadron-geometry branches, and which observable bridges remain open.",
     "primary_link": {
       "title": "Understand the idea",
@@ -14,6 +13,10 @@
     "secondary_link": {
       "title": "Explore key ideas",
       "href": "ideas.html"
+    },
+    "video_link": {
+      "title": "Watch on YouTube",
+      "href": "https://www.youtube.com/@Born-Hopf-Geometry"
     },
     "concepts": [
       {

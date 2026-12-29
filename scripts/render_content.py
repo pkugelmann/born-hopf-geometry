@@ -107,10 +107,18 @@ def render_home():
     concepts=''.join(card(x) for x in o['concepts'])
     featured=''.join(f'<a class="route-card" href="{E(x["href"])}"><strong>{E(x["title"])}</strong><p>{E(x["text"])}</p><span>Read the explanation →</span></a>' for x in o.get('featured_ideas',[]))
     path=''.join(f'''<a href="{E(x['href'])}" class="path-step"><span class="path-index">0{i+1}</span><h3>{E(x['title'])}</h3><p>{E(x['text'])}</p></a>''' for i,x in enumerate(o['path']))
-    main=f'''<section class="hero"><div class="container hero-inner"><div class="hero-copy"><div class="eyebrow">{E(o['eyebrow'])}</div>
-<h1>{E(o['headline'])}<br><em>{E(o['accent'])}</em></h1><p class="lead">{E(o['lead'])}</p>
-<div class="hero-actions">{anchor_button(o['primary_link']['title'],o['primary_link']['href'],'primary')}{anchor_button(o['secondary_link']['title'],o['secondary_link']['href'],'secondary')}</div>
-<div class="hero-meta"><span><strong>Author</strong> {E(DATA['author'])}</span><span><strong>Manuscripts</strong> 31</span><span><strong>Source edition</strong> {E(PAPER_RELEASE)}</span></div></div>{ART}</div></section>
+    main=f'''<section class="hero"><div class="container">
+<div class="channel-banner"><div class="channel-banner-inner"><div>
+<h1>{E(DATA['site_name'])}</h1><p>{E(o['banner_tagline'])}</p></div>
+<img src="assets/born-hopf-monogram.jpg" width="160" height="160" alt=""></div></div>
+<div class="hero-inner"><div class="hero-copy">
+<h2>{E(o['headline'])}</h2><p class="lead">{E(o['lead'])}</p>
+<div class="hero-actions">
+{anchor_button(o['primary_link']['title'],o['primary_link']['href'],'primary')}
+{anchor_button(o['secondary_link']['title'],o['secondary_link']['href'],'secondary')}
+<a class="btn btn-channel" href="{E(o['video_link']['href'])}"><span class="play-icon" aria-hidden="true"></span>{E(o['video_link']['title'])}</a>
+</div>
+<div class="hero-meta"><span><strong>Author</strong> {E(DATA['author'])}</span><span><strong>Manuscripts</strong> 31</span><span><strong>Source edition</strong> {E(PAPER_RELEASE)}</span></div></div>{ART}</div></div></section>
 <div class="stats"><div class="container stat-grid"><div class="stat"><div class="stat-value">S³</div><div class="stat-label">Compact geometry</div></div><div class="stat"><div class="stat-value">M₈</div><div class="stat-label">Reciprocal construction</div></div><div class="stat"><div class="stat-value">I–VII</div><div class="stat-label">Research series</div></div><div class="stat"><div class="stat-value">31</div><div class="stat-label">Primary manuscripts</div></div></div></div>
 <section class="section section-alt"><div class="container"><div class="eyebrow">Questions that lead into the theory</div><div class="section-head"><h2>Start with what deserves an explanation.</h2><p>Short scientific introductions adapted from the project's 149-post question-led series, with the current papers and status boundaries.</p></div><div class="route-cards">{featured}</div><a class="micro-link" href="ideas.html">Explore all key ideas →</a></div></section>
 <section class="section"><div class="container"><div class="eyebrow">The working idea</div><div class="section-head"><h2>Geometry as a source of constraints.</h2><p>Not a metaphor for physics, but an attempt to make physics follow from operators that geometry allows.</p></div><div class="concept-grid">{concepts}</div></div></section>
